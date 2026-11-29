@@ -1,5 +1,20 @@
 [
     {
+        "artist": "YABANCI",
+        "title": "GRAMOPHONEDZIE – WHY DON’T YOU",
+        "time": "2026-11-29 05:58:44"
+    },
+    {
+        "artist": "Oman Chali, Alejandro Gabriel Seoane",
+        "title": "Reflection",
+        "time": "2026-11-29 05:56:03"
+    },
+    {
+        "artist": "I'm Mady",
+        "title": "Verrücktes Rumgehüpfe",
+        "time": "2026-11-29 05:48:41"
+    },
+    {
         "artist": "Seoan, Manuel Moreno, Alejandro Gabriel Seoane",
         "title": "Milagrosa",
         "time": "2026-11-29 05:46:10"
@@ -33,20 +48,5 @@
         "artist": "ALEX GAUDINO Feat. SHENA NARI",
         "title": "Watch Out (Nari And Milani Remix)",
         "time": "2026-11-29 05:20:24"
-    },
-    {
-        "artist": "Home",
-        "title": "Resonance",
-        "time": "2026-11-29 05:16:45"
-    },
-    {
-        "artist": "Borrtex, Borrtex",
-        "title": "Reflections",
-        "time": "2026-11-29 05:14:39"
-    },
-    {
-        "artist": "Bonobo",
-        "title": "Rippling",
-        "time": "2026-11-29 05:12:39"
     }
 ]
