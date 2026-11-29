@@ -1,5 +1,20 @@
 [
     {
+        "artist": "Techno Paraná",
+        "title": "HOF(DE) - Tiger Claw (Extended Mix)",
+        "time": "2026-11-29 23:05:47"
+    },
+    {
+        "artist": "Tiesto",
+        "title": "Bend It Like You Don't Care",
+        "time": "2026-11-29 23:02:27"
+    },
+    {
+        "artist": "Dj Crack",
+        "title": "The Access Of Trance (Dj Dean Remix) (Full Version)",
+        "time": "2026-11-29 22:54:30"
+    },
+    {
         "artist": "Paul Oakenfold",
         "title": "This Is Trance",
         "time": "2026-11-29 22:47:34"
@@ -33,20 +48,5 @@
         "artist": "Charlotte De Witte",
         "title": "Malina",
         "time": "2026-11-29 22:14:29"
-    },
-    {
-        "artist": "Max Styler， Three Drives， Three Drives On A Vinyl",
-        "title": "Greece 2000 (Max Styler Extended Rework)",
-        "time": "2026-11-29 22:09:02"
-    },
-    {
-        "artist": "DT8 Project, Simon Gregory",
-        "title": "Now & Forever (Club)",
-        "time": "2026-11-29 22:01:43"
-    },
-    {
-        "artist": "Emrah Turken & SUER",
-        "title": "OMG! (Original Mix)",
-        "time": "2026-11-29 21:57:41"
     }
 ]
