@@ -1,5 +1,15 @@
 [
     {
+        "artist": "David Forbes, Paul Denton",
+        "title": "Future (Extended Mix)",
+        "time": "2026-11-30 19:44:54"
+    },
+    {
+        "artist": "DT8 Project, Simon Gregory",
+        "title": "Now & Forever (Club)",
+        "time": "2026-11-30 19:37:14"
+    },
+    {
         "artist": "LUSU",
         "title": "The Great Reset",
         "time": "2026-11-30 19:31:40"
@@ -38,15 +48,5 @@
         "artist": "A.D.H.S.",
         "title": "Hyena",
         "time": "2026-11-30 18:54:39"
-    },
-    {
-        "artist": "Lorenz.Audio",
-        "title": "Klangpilot 129",
-        "time": "2026-11-30 18:49:05"
-    },
-    {
-        "artist": "Sirius (Extended Mix)   Hjafri",
-        "title": "Sirius (Extended Mix)  Hjafri",
-        "time": "2026-11-30 18:43:30"
     }
 ]
