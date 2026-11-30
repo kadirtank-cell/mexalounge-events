@@ -1,5 +1,15 @@
 [
     {
+        "artist": "Horisone",
+        "title": "Sacrifice (Original Mix)",
+        "time": "2026-11-30 19:56:55"
+    },
+    {
+        "artist": "Trippy Music",
+        "title": "Diego Straube - Magnetic Induction (Original Mix)",
+        "time": "2026-11-30 19:50:40"
+    },
+    {
         "artist": "David Forbes, Paul Denton",
         "title": "Future (Extended Mix)",
         "time": "2026-11-30 19:44:54"
@@ -38,15 +48,5 @@
         "artist": "Tonic Walter",
         "title": "The Ghost",
         "time": "2026-11-30 19:07:12"
-    },
-    {
-        "artist": "HOTPRETTY, Abigail Grohmann, Seamus Doheny",
-        "title": "Dance Floor Assembly Team",
-        "time": "2026-11-30 18:58:47"
-    },
-    {
-        "artist": "A.D.H.S.",
-        "title": "Hyena",
-        "time": "2026-11-30 18:54:39"
     }
 ]
