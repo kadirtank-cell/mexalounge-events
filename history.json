@@ -1,5 +1,10 @@
 [
     {
+        "artist": "Ariana Grande",
+        "title": "Ariana Grande - Problem (Cosmic Dawn Club Mix) [Feat. Iggy Azalea]",
+        "time": "2026-12-01 09:04:07"
+    },
+    {
         "artist": "Katana",
         "title": "Tribal Shock [Original Mix] HD",
         "time": "2026-12-01 08:53:35"
@@ -43,10 +48,5 @@
         "artist": "YABANCI",
         "title": "DAVID GUETTA – MEMORIES",
         "time": "2026-12-01 08:19:09"
-    },
-    {
-        "artist": "Avicii",
-        "title": "Tough Love Ft. Agnes, Vargas & Lagola",
-        "time": "2026-12-01 08:15:34"
     }
 ]
