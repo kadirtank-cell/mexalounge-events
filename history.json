@@ -1,5 +1,20 @@
 [
     {
+        "artist": "Deborah De Luca",
+        "title": "Kick It (Solamente) 132",
+        "time": "2026-12-01 23:13:10"
+    },
+    {
+        "artist": "Aio",
+        "title": "The Summit",
+        "time": "2026-12-01 23:06:43"
+    },
+    {
+        "artist": "Losless, DIEGETIK",
+        "title": "Losless - The Loop [DIEGETIK]",
+        "time": "2026-12-01 23:03:00"
+    },
+    {
         "artist": "Techno Paraná",
         "title": "HOF(DE) - Tiger Claw (Extended Mix)",
         "time": "2026-12-01 22:55:23"
@@ -33,20 +48,5 @@
         "artist": "Silver Panda;  Sevenn",
         "title": "Welcome The Night",
         "time": "2026-12-01 22:35:12"
-    },
-    {
-        "artist": "Tom Wax",
-        "title": "Power To The People (Original Mix) 132",
-        "time": "2026-12-01 22:27:43"
-    },
-    {
-        "artist": "Pakito",
-        "title": "Moving On Stero",
-        "time": "2026-12-01 22:21:47"
-    },
-    {
-        "artist": "Sweeper_Hapy New Year_1",
-        "title": "Sweeper Hapy New Year 1",
-        "time": "2026-12-01 22:21:17"
     }
 ]
