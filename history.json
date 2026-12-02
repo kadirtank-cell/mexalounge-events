@@ -1,5 +1,15 @@
 [
     {
+        "artist": "Techno Paraná",
+        "title": "HOF(DE) - Tiger Claw (Extended Mix)",
+        "time": "2026-12-02 18:04:47"
+    },
+    {
+        "artist": "NQA",
+        "title": "Dominazione",
+        "time": "2026-12-02 17:58:09"
+    },
+    {
         "artist": "Jackrock, Hristo Ivanov",
         "title": "Demons Within",
         "time": "2026-12-02 17:52:21"
@@ -38,15 +48,5 @@
         "artist": "Sweeper_Hapy New Year_1",
         "title": "Sweeper Hapy New Year 1",
         "time": "2026-12-02 17:22:51"
-    },
-    {
-        "artist": "Prana Flow, HOLTAY",
-        "title": "Energy Rising (Extended Mix)",
-        "time": "2026-12-02 17:16:52"
-    },
-    {
-        "artist": "Experts Only",
-        "title": "Roddy Lima - Night Time [Extended Mix]",
-        "time": "2026-12-02 17:11:07"
     }
 ]
