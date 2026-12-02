@@ -1,5 +1,20 @@
 [
     {
+        "artist": "John Summit, CLOVES",
+        "title": "Focus (Alok Remix)",
+        "time": "2026-12-02 09:02:06"
+    },
+    {
+        "artist": "BATU (TR), CVALM, Batu Yalcinbayir, Mikkel Emil Joergensen",
+        "title": "So Loud",
+        "time": "2026-12-02 08:57:13"
+    },
+    {
+        "artist": "CHICK FLOWERS",
+        "title": "Sing It Back (Elektro Club Mix)",
+        "time": "2026-12-02 08:50:22"
+    },
+    {
         "artist": "Can Ates",
         "title": "Just A Beat",
         "time": "2026-12-02 08:46:54"
@@ -33,20 +48,5 @@
         "artist": "Tom Enzy",
         "title": "El Alma (Extended Mix)",
         "time": "2026-12-02 08:23:21"
-    },
-    {
-        "artist": "Flakkë",
-        "title": "Neurose 2.0",
-        "time": "2026-12-02 08:20:57"
-    },
-    {
-        "artist": "Sweeper_Hapy New Year_1",
-        "title": "Sweeper Hapy New Year 1",
-        "time": "2026-12-02 08:20:28"
-    },
-    {
-        "artist": "YABANCI",
-        "title": "Here On Earth (Feat. Cary Brothers)",
-        "time": "2026-12-02 08:15:33"
     }
 ]
