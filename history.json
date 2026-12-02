@@ -1,5 +1,15 @@
 [
     {
+        "artist": "EXTATIC Records",
+        "title": "Marie Vaunt - That Acid (2HOT2PLAY & Jimmy Peel Remix)",
+        "time": "2026-12-02 00:13:00"
+    },
+    {
+        "artist": "Trippy Music",
+        "title": "Diego Straube - Magnetic Induction (Original Mix)",
+        "time": "2026-12-02 00:06:45"
+    },
+    {
         "artist": "Ibogatech Records",
         "title": "HNGT - Dark Empire",
         "time": "2026-12-01 23:59:23"
@@ -38,15 +48,5 @@
         "artist": "KASIA",
         "title": "Simulate",
         "time": "2026-12-01 23:27:49"
-    },
-    {
-        "artist": "Thomas Schumacher",
-        "title": "Crimson 129",
-        "time": "2026-12-01 23:19:57"
-    },
-    {
-        "artist": "Sweeper_Hapy New Year_1",
-        "title": "Sweeper Hapy New Year 1",
-        "time": "2026-12-01 23:19:28"
     }
 ]
