@@ -7,14 +7,14 @@
     },
     {
         "rank": 2,
-        "artist": "Ede, Ape Drums, Deniz Tekin (TR), Rome Fortune, DESIREE",
-        "title": "2 This",
+        "artist": "Marika (IT), I Hate Milk",
+        "title": "Dust On My Shoes",
         "play_count": 34
     },
     {
         "rank": 3,
-        "artist": "Marika (IT), I Hate Milk",
-        "title": "Dust On My Shoes",
+        "artist": "Ede, Ape Drums, Deniz Tekin (TR), Rome Fortune, DESIREE",
+        "title": "2 This",
         "play_count": 34
     },
     {
@@ -43,20 +43,20 @@
     },
     {
         "rank": 8,
-        "artist": "Batu (TR)",
-        "title": "Safe Return (Original Mix)",
-        "play_count": 31
-    },
-    {
-        "rank": 9,
         "artist": "Simon Fava",
         "title": "Music Is The Answer (Extended Mix)",
         "play_count": 31
     },
     {
-        "rank": 10,
+        "rank": 9,
         "artist": "Vibey Deep House Music, El Chino Ramos",
         "title": "Shimza, AR:CO & Kasango - Fire Fire (Extended Mix) (Afro House)",
+        "play_count": 31
+    },
+    {
+        "rank": 10,
+        "artist": "Batu (TR)",
+        "title": "Safe Return (Original Mix)",
         "play_count": 31
     },
     {
