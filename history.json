@@ -1,5 +1,10 @@
 [
     {
+        "artist": "All My Life (Extended)",
+        "title": "All My Life (Extended)",
+        "time": "2026-12-03 07:55:43"
+    },
+    {
         "artist": "Ariana Grande",
         "title": "Ariana Grande - Problem (Cosmic Dawn Club Mix) [Feat. Iggy Azalea]",
         "time": "2026-12-03 07:50:02"
@@ -43,10 +48,5 @@
         "artist": "Juany Bravo, Faul & Wad",
         "title": "Go Hot (Babylon) (Extended Mix)",
         "time": "2026-12-03 07:14:35"
-    },
-    {
-        "artist": "Hi-Tack",
-        "title": "Say Say Say",
-        "time": "2026-12-03 07:11:19"
     }
 ]
