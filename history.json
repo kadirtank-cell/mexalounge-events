@@ -1,5 +1,15 @@
 [
     {
+        "artist": "Gain Records",
+        "title": "The Opposiz - SOR (Original Mix)",
+        "time": "2026-12-06 19:55:54"
+    },
+    {
+        "artist": "Progressive Waves",
+        "title": "Gai Barone - Taking Credits (Extended Mix)",
+        "time": "2026-12-06 19:47:30"
+    },
+    {
         "artist": "Innervisions",
         "title": "Jimi Jules - Whisper To Me Feat. Modern Tales",
         "time": "2026-12-06 19:43:47"
@@ -38,15 +48,5 @@
         "artist": "Reinier Zonneveld",
         "title": "Acid Incident (Thomas Schumacher Remix) 131",
         "time": "2026-12-06 19:01:51"
-    },
-    {
-        "artist": "Chi-AD",
-        "title": "Animatrix",
-        "time": "2026-12-06 18:51:39"
-    },
-    {
-        "artist": "Josh Gigante, Ugo Banchi",
-        "title": "Kill Bill",
-        "time": "2026-12-06 18:48:40"
     }
 ]
