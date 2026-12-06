@@ -1,5 +1,10 @@
 [
     {
+        "artist": "Argy, Goom Gum",
+        "title": "Pantheon",
+        "time": "2026-12-06 18:13:25"
+    },
+    {
         "artist": "Monolink",
         "title": "Return To Oz (ARTBAT Remix)",
         "time": "2026-12-06 18:05:28"
@@ -43,10 +48,5 @@
         "artist": "Beat Of The Drum (Extended Mix)   HARDWELL",
         "title": "Beat Of The Drum (Extended Mix)  HARDWELL",
         "time": "2026-12-06 17:28:29"
-    },
-    {
-        "artist": "SN-EB",
-        "title": "Dark Illusion",
-        "time": "2026-12-06 17:23:55"
     }
 ]
