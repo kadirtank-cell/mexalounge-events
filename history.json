@@ -1,5 +1,15 @@
 [
     {
+        "artist": "David Vendetta-Braek For Love",
+        "title": "BREAK FOR LOVE",
+        "time": "2026-12-07 20:55:10"
+    },
+    {
+        "artist": "Eelke Kleijn",
+        "title": "Time Machine",
+        "time": "2026-12-07 20:50:43"
+    },
+    {
         "artist": "Christopher Coe, Harper Lake, Will Clarke",
         "title": "Dance On Water (Will Clarke Remix)",
         "time": "2026-12-07 20:44:30"
@@ -38,15 +48,5 @@
         "artist": "HAFT",
         "title": "Galaxium",
         "time": "2026-12-07 20:04:49"
-    },
-    {
-        "artist": "Anyma, Chris Avantgarde",
-        "title": "Quantum",
-        "time": "2026-12-07 20:01:21"
-    },
-    {
-        "artist": "Housewerk, Mario Più",
-        "title": "Acid Dreams",
-        "time": "2026-12-07 19:55:36"
     }
 ]
