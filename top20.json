@@ -13,32 +13,32 @@
     },
     {
         "rank": 3,
-        "artist": "Marika (IT), I Hate Milk",
-        "title": "Dust On My Shoes",
-        "play_count": 34
-    },
-    {
-        "rank": 4,
         "artist": "Can Ates",
         "title": "Just A Beat",
         "play_count": 34
     },
     {
+        "rank": 4,
+        "artist": "Marika (IT), I Hate Milk",
+        "title": "Dust On My Shoes",
+        "play_count": 34
+    },
+    {
         "rank": 5,
+        "artist": "Hugel, Ultra Naté",
+        "title": "Free (You Got To Live) (Extended Mix)",
+        "play_count": 33
+    },
+    {
+        "rank": 6,
         "artist": "Aaron Sevilla, Afrodise Music",
         "title": "Afrohouse / @Aaronsevilla @Theolivergil - Desenchante",
         "play_count": 33
     },
     {
-        "rank": 6,
+        "rank": 7,
         "artist": "SPACE MOTION",
         "title": "Space Motion, Divolly & Markward - Hablando",
-        "play_count": 33
-    },
-    {
-        "rank": 7,
-        "artist": "Hugel, Ultra Naté",
-        "title": "Free (You Got To Live) (Extended Mix)",
         "play_count": 33
     },
     {
@@ -49,20 +49,20 @@
     },
     {
         "rank": 9,
-        "artist": "Sunset Afrø",
-        "title": "Berin, DJ Purple, KIDY, Yalla Habebe - Guess Who's Back (Original Mix) [AFRO HOUSE] (July 2026)",
-        "play_count": 32
-    },
-    {
-        "rank": 10,
         "artist": "Kamafro",
         "title": "Stayin Alive",
         "play_count": 32
     },
     {
-        "rank": 11,
+        "rank": 10,
         "artist": "Moblack Records",
         "title": "Moblack, Salif Keita, Benja(NL) - Yamore (Official Music Video) Ft. Franc Fala , Cesária Evora",
+        "play_count": 32
+    },
+    {
+        "rank": 11,
+        "artist": "Sunset Afrø",
+        "title": "Berin, DJ Purple, KIDY, Yalla Habebe - Guess Who's Back (Original Mix) [AFRO HOUSE] (July 2026)",
         "play_count": 32
     },
     {
@@ -73,38 +73,38 @@
     },
     {
         "rank": 13,
-        "artist": "Francis Mercier, Mark Borino",
-        "title": "All My Life (VIP Mix)",
-        "play_count": 30
-    },
-    {
-        "rank": 14,
         "artist": "MANU BS, Moree MK, Roland Clark",
         "title": "Girls Dance (Extended Mix)",
         "play_count": 30
     },
     {
-        "rank": 15,
-        "artist": "Pablo Fierro",
-        "title": "Ay Buya",
+        "rank": 14,
+        "artist": "Ninetoes",
+        "title": "Finder",
         "play_count": 30
     },
     {
-        "rank": 16,
+        "rank": 15,
         "artist": "Akami, Alex Effe",
         "title": "Short Dick Man (Extended Mix)",
         "play_count": 30
     },
     {
+        "rank": 16,
+        "artist": "Pablo Fierro",
+        "title": "Ay Buya",
+        "play_count": 30
+    },
+    {
         "rank": 17,
-        "artist": "Can Ates",
-        "title": "Shake Up The Drums (Extended Mix)",
+        "artist": "Francis Mercier, Mark Borino",
+        "title": "All My Life (VIP Mix)",
         "play_count": 30
     },
     {
         "rank": 18,
-        "artist": "Ninetoes",
-        "title": "Finder",
+        "artist": "Can Ates",
+        "title": "Shake Up The Drums (Extended Mix)",
         "play_count": 30
     },
     {
