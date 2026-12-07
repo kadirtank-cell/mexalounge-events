@@ -1,5 +1,20 @@
 [
     {
+        "artist": "Amtrac",
+        "title": "Generator",
+        "time": "2026-12-07 01:47:39"
+    },
+    {
+        "artist": "Alex Baker, Hanging Valleys",
+        "title": "Parallel",
+        "time": "2026-12-07 01:43:46"
+    },
+    {
+        "artist": "Nando Fortunato Ft. Irina Los",
+        "title": "I Can T Live Without You (Ηοusenick Remix)",
+        "time": "2026-12-07 01:36:33"
+    },
+    {
         "artist": "Empire Of The Sun",
         "title": "Empire Of The Sun - We Are The People (Flicflac Remix)",
         "time": "2026-12-07 01:27:57"
@@ -33,20 +48,5 @@
         "artist": "Charlotte De Witte, Comma Dee, Ryan Gomez",
         "title": "The Heads That Know (Feat. Comma Dee)",
         "time": "2026-12-07 00:57:11"
-    },
-    {
-        "artist": "THE VOID - [JOURNEY]",
-        "title": "Ginchy, Cubicore - Shigan",
-        "time": "2026-12-07 00:52:30"
-    },
-    {
-        "artist": "John Summit",
-        "title": "Deadmau5 & Kaskade - I Remember (John Summit Remix)",
-        "time": "2026-12-07 00:48:34"
-    },
-    {
-        "artist": "Adam Sellouk, Alex Kaspersky",
-        "title": "Body",
-        "time": "2026-12-07 00:45:35"
     }
 ]
