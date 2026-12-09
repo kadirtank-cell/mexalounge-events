@@ -1,5 +1,20 @@
 [
     {
+        "artist": "Eric Prydz, Empire Of The Sun",
+        "title": "We Are Mirage",
+        "time": "2026-12-09 23:36:13"
+    },
+    {
+        "artist": "Demon Noise, Lautaro Ibañez",
+        "title": "System",
+        "time": "2026-12-09 23:33:05"
+    },
+    {
+        "artist": "Dari Dark",
+        "title": "Mantra",
+        "time": "2026-12-09 23:25:44"
+    },
+    {
         "artist": "Guy J",
         "title": "Rise",
         "time": "2026-12-09 23:16:51"
@@ -33,20 +48,5 @@
         "artist": "Dawn Patrol Records, Ginton, Bhaskar",
         "title": "Maz, Antdot, Ginton, Bhaskar - Jolie Fille (Bhaskar Remix) (Feat. Layefa)",
         "time": "2026-12-09 22:42:54"
-    },
-    {
-        "artist": "Noxxta",
-        "title": "Dok & Martin, Patrick Scuro - Dharma [Animarum Recordings]",
-        "time": "2026-12-09 22:36:10"
-    },
-    {
-        "artist": "Armada Music TV",
-        "title": "KI/KI - 5 Mins Of Acid (Official Music Video)",
-        "time": "2026-12-09 22:31:12"
-    },
-    {
-        "artist": "Simon Vuarambon",
-        "title": "Stamina",
-        "time": "2026-12-09 22:25:54"
     }
 ]
