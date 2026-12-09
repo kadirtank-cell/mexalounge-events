@@ -3,7 +3,7 @@
         "rank": 1,
         "artist": "Ajna (BE)",
         "title": "Forest",
-        "play_count": 40
+        "play_count": 41
     },
     {
         "rank": 2,
@@ -13,20 +13,20 @@
     },
     {
         "rank": 3,
-        "artist": "Aaron Sevilla, Afrodise Music",
-        "title": "Afrohouse / @Aaronsevilla @Theolivergil - Desenchante",
-        "play_count": 34
-    },
-    {
-        "rank": 4,
         "artist": "Marika (IT), I Hate Milk",
         "title": "Dust On My Shoes",
         "play_count": 34
     },
     {
-        "rank": 5,
+        "rank": 4,
         "artist": "Kamafro",
         "title": "Stayin Alive",
+        "play_count": 34
+    },
+    {
+        "rank": 5,
+        "artist": "Aaron Sevilla, Afrodise Music",
+        "title": "Afrohouse / @Aaronsevilla @Theolivergil - Desenchante",
         "play_count": 34
     },
     {
@@ -55,14 +55,14 @@
     },
     {
         "rank": 10,
-        "artist": "Ede, Ape Drums, Deniz Tekin (TR), Rome Fortune, DESIREE",
-        "title": "2 This",
+        "artist": "Francis Mercier, Mark Borino",
+        "title": "All My Life (VIP Mix)",
         "play_count": 32
     },
     {
         "rank": 11,
-        "artist": "Francis Mercier, Mark Borino",
-        "title": "All My Life (VIP Mix)",
+        "artist": "Ede, Ape Drums, Deniz Tekin (TR), Rome Fortune, DESIREE",
+        "title": "2 This",
         "play_count": 32
     },
     {
@@ -79,44 +79,44 @@
     },
     {
         "rank": 14,
-        "artist": "&Friends",
-        "title": "Sean Paul, &Friends - Get Busy (Club Mix)",
-        "play_count": 30
-    },
-    {
-        "rank": 15,
-        "artist": "SPACE MOTION",
-        "title": "Space Motion, Divolly & Markward - Hablando",
-        "play_count": 30
-    },
-    {
-        "rank": 16,
         "artist": "Sunset Afrø",
         "title": "Berin, DJ Purple, KIDY, Yalla Habebe - Guess Who's Back (Original Mix) [AFRO HOUSE] (July 2026)",
         "play_count": 30
     },
     {
-        "rank": 17,
+        "rank": 15,
         "artist": "Ninetoes",
         "title": "Finder",
         "play_count": 30
     },
     {
-        "rank": 18,
-        "artist": "Lorna, Ben Carter, SIRØB",
-        "title": "Papi Chulo (Latin House Remix) (Extended Mix)",
-        "play_count": 29
+        "rank": 16,
+        "artist": "SPACE MOTION",
+        "title": "Space Motion, Divolly & Markward - Hablando",
+        "play_count": 30
     },
     {
-        "rank": 19,
+        "rank": 17,
+        "artist": "&Friends",
+        "title": "Sean Paul, &Friends - Get Busy (Club Mix)",
+        "play_count": 30
+    },
+    {
+        "rank": 18,
         "artist": "Vibey Deep House Music, El Chino Ramos",
         "title": "Shimza, AR:CO & Kasango - Fire Fire (Extended Mix) (Afro House)",
         "play_count": 29
     },
     {
-        "rank": 20,
+        "rank": 19,
         "artist": "MANU BS, Moree MK, Roland Clark",
         "title": "Girls Dance (Extended Mix)",
+        "play_count": 29
+    },
+    {
+        "rank": 20,
+        "artist": "Addicted To Music",
+        "title": "Glauko - Calypso (Extended Mix)",
         "play_count": 29
     }
 ]
