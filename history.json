@@ -1,5 +1,20 @@
 [
     {
+        "artist": "Sunset Afrø",
+        "title": "BLCK Katrin, Культура Века - Desert Echo (Original Mix) [AFRO HOUSE] (Dec. 2026)",
+        "time": "2026-12-10 02:04:04"
+    },
+    {
+        "artist": "Mabel",
+        "title": "Mad Love",
+        "time": "2026-12-10 02:01:19"
+    },
+    {
+        "artist": "Skrillex; Boys Noize",
+        "title": "Fine Day Anthem",
+        "time": "2026-12-10 01:57:15"
+    },
+    {
         "artist": "HAFT",
         "title": "Galaxium",
         "time": "2026-12-10 01:50:05"
@@ -33,20 +48,5 @@
         "artist": "Jaydee (DE)",
         "title": "Haunted (Extended Mix)",
         "time": "2026-12-10 01:18:00"
-    },
-    {
-        "artist": "Calvin Harris, Clementine Douglas",
-        "title": "Blessings",
-        "time": "2026-12-10 01:14:25"
-    },
-    {
-        "artist": "Alex Preston",
-        "title": "Let Me Tell You (Extended Mix)",
-        "time": "2026-12-10 01:08:50"
-    },
-    {
-        "artist": "Sunset Afrø",
-        "title": "Aaron Sevilla, Laura Gallego - Como Yo Te Amo (Original Mix) [AFRO LATIN] (Nov. 2026)",
-        "time": "2026-12-10 01:04:28"
     }
 ]
