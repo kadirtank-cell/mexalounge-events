@@ -7,14 +7,14 @@
     },
     {
         "rank": 2,
-        "artist": "Marika (IT), I Hate Milk",
-        "title": "Dust On My Shoes",
+        "artist": "Batu (TR)",
+        "title": "Safe Return (Original Mix)",
         "play_count": 35
     },
     {
         "rank": 3,
-        "artist": "Batu (TR)",
-        "title": "Safe Return (Original Mix)",
+        "artist": "Marika (IT), I Hate Milk",
+        "title": "Dust On My Shoes",
         "play_count": 35
     },
     {
@@ -25,14 +25,14 @@
     },
     {
         "rank": 5,
-        "artist": "Can Ates",
-        "title": "Just A Beat",
+        "artist": "Kamafro",
+        "title": "Stayin Alive",
         "play_count": 34
     },
     {
         "rank": 6,
-        "artist": "Kamafro",
-        "title": "Stayin Alive",
+        "artist": "Can Ates",
+        "title": "Just A Beat",
         "play_count": 34
     },
     {
@@ -55,20 +55,20 @@
     },
     {
         "rank": 10,
-        "artist": "Can Ates",
-        "title": "Shake Up The Drums (Extended Mix)",
-        "play_count": 32
-    },
-    {
-        "rank": 11,
         "artist": "The Sacred Tribe",
         "title": "Francis Mercier, Mahmut Orhan - Sadete (Extended Mix) - #Afrohouse #Thesacredtribe",
         "play_count": 32
     },
     {
+        "rank": 11,
+        "artist": "Can Ates",
+        "title": "Shake Up The Drums (Extended Mix)",
+        "play_count": 32
+    },
+    {
         "rank": 12,
-        "artist": "Moblack Records",
-        "title": "Moblack, Salif Keita, Benja(NL) - Yamore (Official Music Video) Ft. Franc Fala , Cesária Evora",
+        "artist": "Pablo Fierro",
+        "title": "Ay Buya",
         "play_count": 31
     },
     {
@@ -79,44 +79,44 @@
     },
     {
         "rank": 14,
-        "artist": "Pablo Fierro",
-        "title": "Ay Buya",
-        "play_count": 31
-    },
-    {
-        "rank": 15,
         "artist": "Sunset Afrø",
         "title": "Berin, DJ Purple, KIDY, Yalla Habebe - Guess Who's Back (Original Mix) [AFRO HOUSE] (July 2026)",
         "play_count": 31
     },
     {
-        "rank": 16,
+        "rank": 15,
         "artist": "SPACE MOTION",
         "title": "Space Motion, Divolly & Markward - Hablando",
         "play_count": 30
     },
     {
-        "rank": 17,
-        "artist": "MANU BS, Moree MK, Roland Clark",
-        "title": "Girls Dance (Extended Mix)",
-        "play_count": 29
+        "rank": 16,
+        "artist": "Moblack Records",
+        "title": "Moblack, Salif Keita, Benja(NL) - Yamore (Official Music Video) Ft. Franc Fala , Cesária Evora",
+        "play_count": 30
     },
     {
-        "rank": 18,
+        "rank": 17,
         "artist": "Juany Bravo, Faul & Wad",
         "title": "Go Hot (Babylon) (Extended Mix)",
         "play_count": 29
     },
     {
+        "rank": 18,
+        "artist": "MANU BS, Moree MK, Roland Clark",
+        "title": "Girls Dance (Extended Mix)",
+        "play_count": 29
+    },
+    {
         "rank": 19,
-        "artist": "Ninetoes",
-        "title": "Finder",
+        "artist": "Addicted To Music",
+        "title": "Glauko - Calypso (Extended Mix)",
         "play_count": 29
     },
     {
         "rank": 20,
-        "artist": "Addicted To Music",
-        "title": "Glauko - Calypso (Extended Mix)",
+        "artist": "Ninetoes",
+        "title": "Finder",
         "play_count": 29
     }
 ]
