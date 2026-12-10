@@ -1,5 +1,20 @@
 [
     {
+        "artist": "Alex Preston",
+        "title": "Let Me Tell You (Extended Mix)",
+        "time": "2026-12-10 01:08:50"
+    },
+    {
+        "artist": "Sunset Afrø",
+        "title": "Aaron Sevilla, Laura Gallego - Como Yo Te Amo (Original Mix) [AFRO LATIN] (Nov. 2026)",
+        "time": "2026-12-10 01:04:28"
+    },
+    {
+        "artist": "Home",
+        "title": "Resonance",
+        "time": "2026-12-10 01:01:04"
+    },
+    {
         "artist": "Senso Sounds, Oliver Huntemann",
         "title": "Oliver Huntemann - Konfusion",
         "time": "2026-12-10 00:53:43"
@@ -33,20 +48,5 @@
         "artist": "FOLUAL, Luca Antolini",
         "title": "Opus (Extended Mix)",
         "time": "2026-12-10 00:21:06"
-    },
-    {
-        "artist": "Jackrock, Hristo Ivanov",
-        "title": "Limerence",
-        "time": "2026-12-10 00:14:39"
-    },
-    {
-        "artist": "Anjunadeep, Durante, Ezequiel Arias",
-        "title": "Ezequiel Arias & Durante - Logical",
-        "time": "2026-12-10 00:08:15"
-    },
-    {
-        "artist": "Trippy Music",
-        "title": "Diego Straube - Circuit Reactor (Original Mix)",
-        "time": "2026-12-10 00:02:00"
     }
 ]
