@@ -1,5 +1,15 @@
 [
     {
+        "artist": "Jaydee (DE)",
+        "title": "Haunted (Extended Mix)",
+        "time": "2026-12-10 01:18:00"
+    },
+    {
+        "artist": "Calvin Harris, Clementine Douglas",
+        "title": "Blessings",
+        "time": "2026-12-10 01:14:25"
+    },
+    {
         "artist": "Alex Preston",
         "title": "Let Me Tell You (Extended Mix)",
         "time": "2026-12-10 01:08:50"
@@ -38,15 +48,5 @@
         "artist": "DT8 Project, Simon Gregory",
         "title": "Now & Forever (Club)",
         "time": "2026-12-10 00:29:21"
-    },
-    {
-        "artist": "Tripl",
-        "title": "Selekta",
-        "time": "2026-12-10 00:26:01"
-    },
-    {
-        "artist": "FOLUAL, Luca Antolini",
-        "title": "Opus (Extended Mix)",
-        "time": "2026-12-10 00:21:06"
     }
 ]
