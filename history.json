@@ -1,5 +1,15 @@
 [
     {
+        "artist": "DAVI",
+        "title": "In Deep (Extended Mix)",
+        "time": "2026-12-10 08:20:10"
+    },
+    {
+        "artist": "HOUSEMUZIK (GR)",
+        "title": "Space Motion, Divolly & Markward - Hablando (Original Mix)",
+        "time": "2026-12-10 08:14:43"
+    },
+    {
         "artist": "Charlotte De Witte, David Robertson",
         "title": "Roar",
         "time": "2026-12-10 08:08:51"
@@ -38,15 +48,5 @@
         "artist": "Avalanche (Extended Mix)   Richard Durand",
         "title": "Avalanche (Extended Mix)  Richard Durand",
         "time": "2026-12-10 07:27:04"
-    },
-    {
-        "artist": "Wave Wave, Rafael Cerato",
-        "title": "The Trip",
-        "time": "2026-12-10 07:23:12"
-    },
-    {
-        "artist": "Eddy Tango, Cary Crank",
-        "title": "My Mind (Cary Crank Remix)",
-        "time": "2026-12-10 07:14:54"
     }
 ]
