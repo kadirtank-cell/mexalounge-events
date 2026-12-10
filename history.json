@@ -1,5 +1,20 @@
 [
     {
+        "artist": "YABANCI",
+        "title": "Scared Of Me",
+        "time": "2026-12-10 09:10:55"
+    },
+    {
+        "artist": "ZHU",
+        "title": "Faded",
+        "time": "2026-12-10 09:07:45"
+    },
+    {
+        "artist": "8Bit Records",
+        "title": "Gorge - Veamos",
+        "time": "2026-12-10 09:01:06"
+    },
+    {
         "artist": "Sunset Afrø",
         "title": "Hemel - Moto Wa Ndani (Extended Mix) [AFRO HOUSE] (Nov. 2026)",
         "time": "2026-12-10 08:55:35"
@@ -33,20 +48,5 @@
         "artist": "DAVI",
         "title": "In Deep (Extended Mix)",
         "time": "2026-12-10 08:20:10"
-    },
-    {
-        "artist": "HOUSEMUZIK (GR)",
-        "title": "Space Motion, Divolly & Markward - Hablando (Original Mix)",
-        "time": "2026-12-10 08:14:43"
-    },
-    {
-        "artist": "Charlotte De Witte, David Robertson",
-        "title": "Roar",
-        "time": "2026-12-10 08:08:51"
-    },
-    {
-        "artist": "Worakls, Kevin Rodrigues",
-        "title": "Salzburg",
-        "time": "2026-12-10 08:01:43"
     }
 ]
