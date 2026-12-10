@@ -1,5 +1,15 @@
 [
     {
+        "artist": "YOUNA (KR)",
+        "title": "Showdown",
+        "time": "2026-12-10 09:25:44"
+    },
+    {
+        "artist": "Frankie Vertigo, Aman Anand, Gai Barone",
+        "title": "Can't Stop (Gai Barone Extended Remix)",
+        "time": "2026-12-10 09:17:49"
+    },
+    {
         "artist": "YABANCI",
         "title": "Scared Of Me",
         "time": "2026-12-10 09:10:55"
@@ -38,15 +48,5 @@
         "artist": "David Guetta",
         "title": "Titanium (Feat. Sia)",
         "time": "2026-12-10 08:37:19"
-    },
-    {
-        "artist": "Whomadewho， Tripolism， Meera (NO)",
-        "title": "Flying Away With You (Meera Remix)",
-        "time": "2026-12-10 08:27:20"
-    },
-    {
-        "artist": "DAVI",
-        "title": "In Deep (Extended Mix)",
-        "time": "2026-12-10 08:20:10"
     }
 ]
