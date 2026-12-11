@@ -1,5 +1,20 @@
 [
     {
+        "artist": "Dowden",
+        "title": "Iris",
+        "time": "2026-12-11 07:17:29"
+    },
+    {
+        "artist": "Booka Shade",
+        "title": "Circulate (Together)",
+        "time": "2026-12-11 07:10:37"
+    },
+    {
+        "artist": "ARTBAT, R3HAB, Stylo, Eli & Dani, NAIIM",
+        "title": "Fight Machine (Feat. NAIIM)",
+        "time": "2026-12-11 07:07:58"
+    },
+    {
         "artist": "Mike Griego / A Line In The Sand",
         "title": "Mike Griego - Desintegrate  (Original Mix) DUNE 002",
         "time": "2026-12-11 06:59:25"
@@ -33,20 +48,5 @@
         "artist": "Martin Roth",
         "title": "Martin Roth - Make Love To Me Baby (Original Mix)",
         "time": "2026-12-11 06:22:24"
-    },
-    {
-        "artist": "Parallel Voices",
-        "title": "Your Love (Extended Mix)",
-        "time": "2026-12-11 06:16:59"
-    },
-    {
-        "artist": "Dreem",
-        "title": "Preference",
-        "time": "2026-12-11 06:14:15"
-    },
-    {
-        "artist": "ALEX GAUDINO Feat. SHENA NARI",
-        "title": "Watch Out (Nari And Milani Remix)",
-        "time": "2026-12-11 06:07:35"
     }
 ]
