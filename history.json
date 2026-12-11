@@ -1,5 +1,15 @@
 [
     {
+        "artist": "HAFT",
+        "title": "Aeryon",
+        "time": "2026-12-11 00:28:43"
+    },
+    {
+        "artist": "Lilly Palmer",
+        "title": "Fall In Love",
+        "time": "2026-12-11 00:24:42"
+    },
+    {
         "artist": "LΛST TRΛIN TO TRΛNCΞ-CΞNTRΛL",
         "title": "Signum - Champion (Extended Mix)",
         "time": "2026-12-11 00:18:34"
@@ -38,15 +48,5 @@
         "artist": "Thω_Tσε75",
         "title": "Gai Barone - Macula (Hernan Cattaneo & Simply City Extended Remix)",
         "time": "2026-12-10 23:37:39"
-    },
-    {
-        "artist": "Adam Sellouk, Alex Kaspersky",
-        "title": "Body",
-        "time": "2026-12-10 23:34:40"
-    },
-    {
-        "artist": "Wigs",
-        "title": "Ascension",
-        "time": "2026-12-10 23:27:39"
     }
 ]
