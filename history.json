@@ -1,5 +1,15 @@
 [
     {
+        "artist": "DIYNAMIC",
+        "title": "Blackloud - And Then What",
+        "time": "2026-12-12 07:07:58"
+    },
+    {
+        "artist": "Bedrock Records",
+        "title": "Ian O'donovan - Exhale",
+        "time": "2026-12-12 06:58:07"
+    },
+    {
         "artist": "Acoustic System, Alejandro Gabriel Seoane",
         "title": "Gravity",
         "time": "2026-12-12 06:55:21"
@@ -38,15 +48,5 @@
         "artist": "Mia Olsen, Dan Hammond",
         "title": "On Your Mind",
         "time": "2026-12-12 06:35:26"
-    },
-    {
-        "artist": "Maison Ware;  Lizzy Land",
-        "title": "Chemical",
-        "time": "2026-12-12 06:31:55"
-    },
-    {
-        "artist": "Aykut Bilir",
-        "title": "Aykut Bilir - Humans (Original Mix)",
-        "time": "2026-12-12 06:24:15"
     }
 ]
