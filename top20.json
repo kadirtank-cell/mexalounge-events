@@ -49,26 +49,26 @@
     },
     {
         "rank": 9,
-        "artist": "Batu (TR)",
-        "title": "Safe Return (Original Mix)",
-        "play_count": 31
-    },
-    {
-        "rank": 10,
         "artist": "The Sacred Tribe",
         "title": "Francis Mercier, Mahmut Orhan - Sadete (Extended Mix) - #Afrohouse #Thesacredtribe",
         "play_count": 31
     },
     {
+        "rank": 10,
+        "artist": "Batu (TR)",
+        "title": "Safe Return (Original Mix)",
+        "play_count": 31
+    },
+    {
         "rank": 11,
-        "artist": "Sunset Afrø",
-        "title": "Berin, DJ Purple, KIDY, Yalla Habebe - Guess Who's Back (Original Mix) [AFRO HOUSE] (July 2026)",
+        "artist": "Pablo Fierro",
+        "title": "Ay Buya",
         "play_count": 30
     },
     {
         "rank": 12,
-        "artist": "Francis Mercier, Mark Borino",
-        "title": "All My Life (VIP Mix)",
+        "artist": "Sunset Afrø",
+        "title": "Berin, DJ Purple, KIDY, Yalla Habebe - Guess Who's Back (Original Mix) [AFRO HOUSE] (July 2026)",
         "play_count": 30
     },
     {
@@ -79,8 +79,8 @@
     },
     {
         "rank": 14,
-        "artist": "Pablo Fierro",
-        "title": "Ay Buya",
+        "artist": "Francis Mercier, Mark Borino",
+        "title": "All My Life (VIP Mix)",
         "play_count": 30
     },
     {
@@ -91,32 +91,32 @@
     },
     {
         "rank": 16,
-        "artist": "CHICK FLOWERS",
-        "title": "Sing It Back (Elektro Club Mix)",
+        "artist": "MASKØFF",
+        "title": "CONTROLLER (Extended Mix)",
         "play_count": 28
     },
     {
         "rank": 17,
-        "artist": "Lorna, Ben Carter, SIRØB",
-        "title": "Papi Chulo (Latin House Remix) (Extended Mix)",
-        "play_count": 28
-    },
-    {
-        "rank": 18,
         "artist": "Ede, Ape Drums, Deniz Tekin (TR), Rome Fortune, DESIREE",
         "title": "2 This",
         "play_count": 28
     },
     {
-        "rank": 19,
+        "rank": 18,
         "artist": "Vibey Deep House Music, El Chino Ramos",
         "title": "Shimza, AR:CO & Kasango - Fire Fire (Extended Mix) (Afro House)",
         "play_count": 28
     },
     {
+        "rank": 19,
+        "artist": "Lorna, Ben Carter, SIRØB",
+        "title": "Papi Chulo (Latin House Remix) (Extended Mix)",
+        "play_count": 28
+    },
+    {
         "rank": 20,
-        "artist": "MASKØFF",
-        "title": "CONTROLLER (Extended Mix)",
+        "artist": "CHICK FLOWERS",
+        "title": "Sing It Back (Elektro Club Mix)",
         "play_count": 28
     }
 ]
