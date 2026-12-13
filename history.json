@@ -1,5 +1,15 @@
 [
     {
+        "artist": "Devid Dega",
+        "title": "Break",
+        "time": "2026-12-13 09:14:20"
+    },
+    {
+        "artist": "ARTBAT",
+        "title": "Afterparty",
+        "time": "2026-12-13 09:09:24"
+    },
+    {
         "artist": "HAFT",
         "title": "Aeryon",
         "time": "2026-12-13 09:02:09"
@@ -38,15 +48,5 @@
         "artist": "Estiva",
         "title": "Noo Tacchi (Extended Mix)",
         "time": "2026-12-13 08:25:33"
-    },
-    {
-        "artist": "Burak Balkan Club Remix",
-        "title": "Mr. Saxobeat ( Burak Balkan Club Remix ) 2019",
-        "time": "2026-12-13 08:22:35"
-    },
-    {
-        "artist": "Anyma;  Argy;  Magnus",
-        "title": "Higher Power",
-        "time": "2026-12-13 08:18:38"
     }
 ]
