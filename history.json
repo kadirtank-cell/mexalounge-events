@@ -1,5 +1,10 @@
 [
     {
+        "artist": "DJ Ton T.B. Electronic Malfunction (Original)",
+        "title": "DJ Ton T.B. Electronic Malfunction (Original)",
+        "time": "2026-12-13 07:07:06"
+    },
+    {
         "artist": "AKIN K, Paul Boychev",
         "title": "The Moment",
         "time": "2026-12-13 06:59:49"
@@ -43,10 +48,5 @@
         "artist": "Zigala, Alejandro Gabriel Seoane",
         "title": "Red Night",
         "time": "2026-12-13 06:38:35"
-    },
-    {
-        "artist": "Deeperise; Madrigal",
-        "title": "Seni Dert Etmeler",
-        "time": "2026-12-13 06:35:18"
     }
 ]
