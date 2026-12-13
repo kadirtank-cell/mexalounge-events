@@ -1,5 +1,20 @@
 [
     {
+        "artist": "Nari",
+        "title": "All That She Wants",
+        "time": "2026-12-13 10:14:50"
+    },
+    {
+        "artist": "JUNO (DE), Samm (BE)",
+        "title": "Muralli",
+        "time": "2026-12-13 10:09:51"
+    },
+    {
+        "artist": "Jarico",
+        "title": "U (Original Mix)",
+        "time": "2026-12-13 10:06:40"
+    },
+    {
         "artist": "Eran Hersh, ROYO, Vox (IL)",
         "title": "Stay With Energy (Extended Mix)",
         "time": "2026-12-13 10:01:02"
@@ -33,20 +48,5 @@
         "artist": "Sunset Afrø",
         "title": "GVBS - Mujhe Chahiye (I Want) (Extended Mix) [AFRO HOUSE] (Nov. 2026)",
         "time": "2026-12-13 09:17:56"
-    },
-    {
-        "artist": "Devid Dega",
-        "title": "Break",
-        "time": "2026-12-13 09:14:20"
-    },
-    {
-        "artist": "ARTBAT",
-        "title": "Afterparty",
-        "time": "2026-12-13 09:09:24"
-    },
-    {
-        "artist": "HAFT",
-        "title": "Aeryon",
-        "time": "2026-12-13 09:02:09"
     }
 ]
