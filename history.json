@@ -1,5 +1,25 @@
 [
     {
+        "artist": "Losless, DIEGETIK",
+        "title": "Losless - The Loop [DIEGETIK]",
+        "time": "2026-12-13 07:28:16"
+    },
+    {
+        "artist": "ARTBAT, Artur Kryvenko, Vitalii Limarenko",
+        "title": "Galaxy",
+        "time": "2026-12-13 07:25:07"
+    },
+    {
+        "artist": "VANDIT Alternative",
+        "title": "LOUT - Icarus (VANALT130)",
+        "time": "2026-12-13 07:19:37"
+    },
+    {
+        "artist": "DJ Regard",
+        "title": "RIDE IT",
+        "time": "2026-12-13 07:16:30"
+    },
+    {
         "artist": "DJ Ton T.B. Electronic Malfunction (Original)",
         "title": "DJ Ton T.B. Electronic Malfunction (Original)",
         "time": "2026-12-13 07:07:06"
@@ -28,25 +48,5 @@
         "artist": "Motor City Squad, Nikko Mad, Adrian Ayerbe Chueca",
         "title": "When I'm In Love",
         "time": "2026-12-13 06:49:20"
-    },
-    {
-        "artist": "No.On, Seoan, Alejandro Gabriel Seoane",
-        "title": "Spiral Days",
-        "time": "2026-12-13 06:47:09"
-    },
-    {
-        "artist": "Lizzo",
-        "title": "About Damn Time",
-        "time": "2026-12-13 06:44:04"
-    },
-    {
-        "artist": "Ilkan Gunuc & Osman Altun",
-        "title": "I Don T Mind (Ft.Sophie)",
-        "time": "2026-12-13 06:41:09"
-    },
-    {
-        "artist": "Zigala, Alejandro Gabriel Seoane",
-        "title": "Red Night",
-        "time": "2026-12-13 06:38:35"
     }
 ]
