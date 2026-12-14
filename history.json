@@ -1,5 +1,20 @@
 [
     {
+        "artist": "Pole Position, Hotlap, Jaime Alguersuari, Loïc Le Joliff",
+        "title": "Touch Me (Hotlap Remix)",
+        "time": "2026-12-14 17:30:30"
+    },
+    {
+        "artist": "Ruben Karapetyan",
+        "title": "Cycling Through Amsterdam",
+        "time": "2026-12-14 17:22:52"
+    },
+    {
+        "artist": "Gain Records",
+        "title": "The Opposiz - SOR (Original Mix)",
+        "time": "2026-12-14 17:19:36"
+    },
+    {
         "artist": "Ten Walls",
         "title": "Cadencia",
         "time": "2026-12-14 17:13:13"
@@ -33,20 +48,5 @@
         "artist": "Greg Gere",
         "title": "Latina Original Mix",
         "time": "2026-12-14 16:42:26"
-    },
-    {
-        "artist": "Progressive Waves",
-        "title": "Gai Barone - Taking Credits (Extended Mix)",
-        "time": "2026-12-14 16:33:30"
-    },
-    {
-        "artist": "Fractal Disorder",
-        "title": "Rise Again",
-        "time": "2026-12-14 16:26:07"
-    },
-    {
-        "artist": "GYROO",
-        "title": "Hybrid Souls",
-        "time": "2026-12-14 16:20:55"
     }
 ]
