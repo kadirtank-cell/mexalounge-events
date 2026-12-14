@@ -1,8 +1,8 @@
 [
     {
         "rank": 1,
-        "artist": "Batu (TR)",
-        "title": "Safe Return (Original Mix)",
+        "artist": "Ajna (BE)",
+        "title": "Forest",
         "play_count": 32
     },
     {
@@ -13,14 +13,14 @@
     },
     {
         "rank": 3,
-        "artist": "Ajna (BE)",
-        "title": "Forest",
+        "artist": "Kamafro",
+        "title": "Stayin Alive",
         "play_count": 32
     },
     {
         "rank": 4,
-        "artist": "Kamafro",
-        "title": "Stayin Alive",
+        "artist": "Batu (TR)",
+        "title": "Safe Return (Original Mix)",
         "play_count": 32
     },
     {
@@ -49,14 +49,14 @@
     },
     {
         "rank": 9,
-        "artist": "Moblack Records",
-        "title": "Moblack, Salif Keita, Benja(NL) - Yamore (Official Music Video) Ft. Franc Fala , Cesária Evora",
+        "artist": "Hugel, Ultra Naté",
+        "title": "Free (You Got To Live) (Extended Mix)",
         "play_count": 30
     },
     {
         "rank": 10,
-        "artist": "Hugel, Ultra Naté",
-        "title": "Free (You Got To Live) (Extended Mix)",
+        "artist": "Moblack Records",
+        "title": "Moblack, Salif Keita, Benja(NL) - Yamore (Official Music Video) Ft. Franc Fala , Cesária Evora",
         "play_count": 30
     },
     {
@@ -67,14 +67,14 @@
     },
     {
         "rank": 12,
-        "artist": "Marika (IT), I Hate Milk",
-        "title": "Dust On My Shoes",
+        "artist": "Can Ates",
+        "title": "Shake Up The Drums (Extended Mix)",
         "play_count": 29
     },
     {
         "rank": 13,
-        "artist": "Can Ates",
-        "title": "Shake Up The Drums (Extended Mix)",
+        "artist": "Marika (IT), I Hate Milk",
+        "title": "Dust On My Shoes",
         "play_count": 29
     },
     {
@@ -91,32 +91,32 @@
     },
     {
         "rank": 16,
-        "artist": "MASKØFF",
-        "title": "CONTROLLER (Extended Mix)",
-        "play_count": 27
-    },
-    {
-        "rank": 17,
         "artist": "MANU BS, Moree MK, Roland Clark",
         "title": "Girls Dance (Extended Mix)",
         "play_count": 27
     },
     {
-        "rank": 18,
-        "artist": "Sunset Afrø",
-        "title": "Berin, DJ Purple, KIDY, Yalla Habebe - Guess Who's Back (Original Mix) [AFRO HOUSE] (July 2026)",
-        "play_count": 26
+        "rank": 17,
+        "artist": "MASKØFF",
+        "title": "CONTROLLER (Extended Mix)",
+        "play_count": 27
     },
     {
-        "rank": 19,
+        "rank": 18,
         "artist": "Bob Sinclar",
         "title": "Bob Sinclar & Fireball - What I Want Is You (Visualizer)",
         "play_count": 26
     },
     {
+        "rank": 19,
+        "artist": "Andor Gabriel",
+        "title": "Feel Alive",
+        "play_count": 26
+    },
+    {
         "rank": 20,
-        "artist": "Lorna, Ben Carter, SIRØB",
-        "title": "Papi Chulo (Latin House Remix) (Extended Mix)",
+        "artist": "Max Pavlov",
+        "title": "A Gira (Extended Mix)",
         "play_count": 26
     }
 ]

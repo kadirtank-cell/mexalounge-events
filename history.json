@@ -1,5 +1,20 @@
 [
     {
+        "artist": "Pablo Say, Viv Castle, David Lesal",
+        "title": "Weekend",
+        "time": "2026-12-14 18:30:58"
+    },
+    {
+        "artist": "Tescao",
+        "title": "Dance With My Ghost",
+        "time": "2026-12-14 18:27:07"
+    },
+    {
+        "artist": "Dowden",
+        "title": "Iris",
+        "time": "2026-12-14 18:18:28"
+    },
+    {
         "artist": "Charlotte De Witte, XSALT, David Robertson, Adam Brown",
         "title": "No Division (Feat. XSALT)",
         "time": "2026-12-14 18:12:25"
@@ -33,20 +48,5 @@
         "artist": "TI.KI",
         "title": "Rd350",
         "time": "2026-12-14 17:33:52"
-    },
-    {
-        "artist": "Pole Position, Hotlap, Jaime Alguersuari, Loïc Le Joliff",
-        "title": "Touch Me (Hotlap Remix)",
-        "time": "2026-12-14 17:30:30"
-    },
-    {
-        "artist": "Ruben Karapetyan",
-        "title": "Cycling Through Amsterdam",
-        "time": "2026-12-14 17:22:52"
-    },
-    {
-        "artist": "Gain Records",
-        "title": "The Opposiz - SOR (Original Mix)",
-        "time": "2026-12-14 17:19:36"
     }
 ]
