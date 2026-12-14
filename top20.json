@@ -7,32 +7,32 @@
     },
     {
         "rank": 2,
-        "artist": "Kamafro",
-        "title": "Stayin Alive",
-        "play_count": 32
-    },
-    {
-        "rank": 3,
         "artist": "Batu (TR)",
         "title": "Safe Return (Original Mix)",
         "play_count": 32
     },
     {
-        "rank": 4,
+        "rank": 3,
         "artist": "Ajna (BE)",
         "title": "Forest",
         "play_count": 32
     },
     {
+        "rank": 4,
+        "artist": "Kamafro",
+        "title": "Stayin Alive",
+        "play_count": 32
+    },
+    {
         "rank": 5,
-        "artist": "Pablo Fierro",
-        "title": "Ay Buya",
+        "artist": "Francis Mercier, Mark Borino",
+        "title": "All My Life (VIP Mix)",
         "play_count": 31
     },
     {
         "rank": 6,
-        "artist": "Francis Mercier, Mark Borino",
-        "title": "All My Life (VIP Mix)",
+        "artist": "Pablo Fierro",
+        "title": "Ay Buya",
         "play_count": 31
     },
     {
@@ -49,14 +49,14 @@
     },
     {
         "rank": 9,
-        "artist": "Aaron Sevilla, Afrodise Music",
-        "title": "Afrohouse / @Aaronsevilla @Theolivergil - Desenchante",
+        "artist": "The Sacred Tribe",
+        "title": "Francis Mercier, Mahmut Orhan - Sadete (Extended Mix) - #Afrohouse #Thesacredtribe",
         "play_count": 30
     },
     {
         "rank": 10,
-        "artist": "The Sacred Tribe",
-        "title": "Francis Mercier, Mahmut Orhan - Sadete (Extended Mix) - #Afrohouse #Thesacredtribe",
+        "artist": "Aaron Sevilla, Afrodise Music",
+        "title": "Afrohouse / @Aaronsevilla @Theolivergil - Desenchante",
         "play_count": 30
     },
     {
@@ -73,14 +73,14 @@
     },
     {
         "rank": 13,
-        "artist": "Moblack Records",
-        "title": "Moblack, Salif Keita, Benja(NL) - Yamore (Official Music Video) Ft. Franc Fala , Cesária Evora",
+        "artist": "Marika (IT), I Hate Milk",
+        "title": "Dust On My Shoes",
         "play_count": 29
     },
     {
         "rank": 14,
-        "artist": "Marika (IT), I Hate Milk",
-        "title": "Dust On My Shoes",
+        "artist": "Moblack Records",
+        "title": "Moblack, Salif Keita, Benja(NL) - Yamore (Official Music Video) Ft. Franc Fala , Cesária Evora",
         "play_count": 29
     },
     {
@@ -103,20 +103,20 @@
     },
     {
         "rank": 18,
+        "artist": "Addicted To Music",
+        "title": "Glauko - Calypso (Extended Mix)",
+        "play_count": 26
+    },
+    {
+        "rank": 19,
         "artist": "Ede, Ape Drums, Deniz Tekin (TR), Rome Fortune, DESIREE",
         "title": "2 This",
         "play_count": 26
     },
     {
-        "rank": 19,
-        "artist": "Max Pavlov",
-        "title": "A Gira (Extended Mix)",
-        "play_count": 26
-    },
-    {
         "rank": 20,
-        "artist": "Sunset Afrø",
-        "title": "Berin, DJ Purple, KIDY, Yalla Habebe - Guess Who's Back (Original Mix) [AFRO HOUSE] (July 2026)",
+        "artist": "Lorna, Ben Carter, SIRØB",
+        "title": "Papi Chulo (Latin House Remix) (Extended Mix)",
         "play_count": 26
     }
 ]
