@@ -4,7 +4,12 @@ on:
   push:
     paths:
       - "history.json"
+  schedule:
+    - cron: "*/2 * * * *"
   workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
   send-now-playing:
@@ -27,16 +32,91 @@ jobs:
           KICK_CLIENTSECRET: ${{ secrets.KICK_CLIENTSECRET }}
           KICK_REFRESH_TOKEN: ${{ secrets.KICK_REFRESH_TOKEN }}
           KICK_BROADCASTER_ID: ${{ secrets.KICK_BROADCASTER_ID }}
+          STREAM_URL: "https://radyohost.ugnhosting.com:8018/stream"
         run: |
           python - <<'EOF'
           import json
           import os
+          import re
+          import subprocess
           import requests
 
           client_id = os.environ["KICK_CLIENTID"]
           client_secret = os.environ["KICK_CLIENTSECRET"]
           refresh_token = os.environ["KICK_REFRESH_TOKEN"]
           broadcaster_id = os.environ["KICK_BROADCASTER_ID"]
+          stream_url = os.environ["STREAM_URL"]
+
+          def get_icy_stream_title(url: str) -> str | None:
+              try:
+                  with requests.get(
+                      url,
+                      headers={"Icy-MetaData": "1", "User-Agent": "MexaloungeBot/1.0"},
+                      stream=True,
+                      timeout=10,
+                  ) as resp:
+                      metaint_raw = resp.headers.get("icy-metaint")
+                      if not metaint_raw:
+                          return None
+                      metaint = int(metaint_raw)
+                      resp.raw.read(metaint)
+                      len_byte = resp.raw.read(1)
+                      if not len_byte:
+                          return None
+                      meta_len = len_byte[0] * 16
+                      if meta_len <= 0:
+                          return None
+                      meta_raw = resp.raw.read(meta_len).decode("utf-8", errors="ignore")
+                      match = re.search(r"StreamTitle='(.*?)';", meta_raw)
+                      if match:
+                          title = match.group(1).strip()
+                          return title if title else None
+              except Exception as exc:
+                  print("ICY okuma uyarisi:", exc)
+              return None
+
+          def get_history_fallback() -> str | None:
+              try:
+                  with open("history.json", "r", encoding="utf-8") as f:
+                      data = json.load(f)
+                  entry = None
+                  if isinstance(data, list) and len(data) > 0:
+                      entry = data[0] if isinstance(data[0], dict) else None
+                  elif isinstance(data, dict):
+                      for key in ("tracks", "history", "items", "data"):
+                          if isinstance(data.get(key), list) and len(data[key]) > 0:
+                              entry = data[key][0]
+                              break
+                  if not entry:
+                      return None
+                  artist = (entry.get("artist") or entry.get("Artist") or "").strip()
+                  title = (entry.get("title") or entry.get("Title") or entry.get("track") or "").strip()
+                  label = f"{artist} - {title}".strip(" -") if (artist or title) else str(entry)
+                  return label.strip() or None
+              except Exception as exc:
+                  print("history.json okuma uyarisi:", exc)
+              return None
+
+          label = get_icy_stream_title(stream_url)
+          source_used = "ICY Stream"
+
+          if not label:
+              label = get_history_fallback()
+              source_used = "history.json fallback"
+
+          if not label:
+              print("Aktif parca bilgisi alinamadi.")
+              raise SystemExit(0)
+
+          state_file = ".last_kick_track"
+          last_track = ""
+          if os.path.exists(state_file):
+              with open(state_file, "r", encoding="utf-8") as f:
+                  last_track = f.read().strip()
+
+          if label == last_track:
+              print(f"Parca degismedi ({source_used}): {label}")
+              raise SystemExit(0)
 
           # 1) Refresh token ile yeni access_token al
           tok_res = requests.post(
@@ -56,30 +136,8 @@ jobs:
           if tok_data.get("refresh_token") and tok_data["refresh_token"] != refresh_token:
               print("NOT: Yeni refresh_token dondu, Secrets guncellemek gerekebilir:", tok_data["refresh_token"])
 
-          # 2) history.json içindeki son parçayı oku
-          with open("history.json", "r", encoding="utf-8") as f:
-              data = json.load(f)
-
-          entry = None
-          if isinstance(data, list) and len(data) > 0:
-              entry = data[0] if isinstance(data[0], dict) else None
-          elif isinstance(data, dict):
-              for key in ("tracks", "history", "items", "data"):
-                  if isinstance(data.get(key), list) and len(data[key]) > 0:
-                      entry = data[key][0]
-                      break
-
-          if not entry:
-              print("history.json icinde parca kaydi bulunamadi.")
-              raise SystemExit(0)
-
-          artist = (entry.get("artist") or entry.get("Artist") or "").strip()
-          title = (entry.get("title") or entry.get("Title") or entry.get("track") or "").strip()
-          label = f"{artist} - {title}".strip(" -") if (artist or title) else str(entry)
-          message = f"🎵 Now Playing: {label}"
-
-          # 3) Kick sohbetine mesaj gönder (POST atan kısım burası)
-                    # 3) Kick sohbetine mesaj gönder
+          # 2) Kick sohbetine mesaj gönder
+          message = f"🎵 Now Playing: {label}"[:450]
           headers = {
               "Authorization": f"Bearer {access_token}",
               "Content-Type": "application/json",
@@ -87,10 +145,10 @@ jobs:
           }
 
           candidates = [
-              {"broadcaster_user_id": int(broadcaster_id), "content": message[:450], "type": "user"},
-              {"broadcaster_user_id": int(broadcaster_id), "content": message[:450]},
-              {"broadcaster_user_id": int(broadcaster_id), "message": message[:450], "type": "user"},
-              {"broadcaster_user_id": int(broadcaster_id), "message": message[:450]},
+              {"broadcaster_user_id": int(broadcaster_id), "content": message, "type": "user"},
+              {"broadcaster_user_id": int(broadcaster_id), "content": message},
+              {"broadcaster_user_id": int(broadcaster_id), "message": message, "type": "user"},
+              {"broadcaster_user_id": int(broadcaster_id), "message": message},
           ]
 
           chat_res = None
@@ -105,5 +163,16 @@ jobs:
               if chat_res.status_code in (200, 201, 204):
                   break
 
-          print("Sent message:", message[:450])
           chat_res.raise_for_status()
+          print(f"Gonderildi ({source_used}): {message}")
+
+          # 3) Son gonderilen parcayi kaydet
+          with open(state_file, "w", encoding="utf-8") as f:
+              f.write(label)
+
+          subprocess.run(["git", "config", "user.name", "github-actions[bot]"], check=True)
+          subprocess.run(["git", "config", "user.email", "github-actions[bot]@users.noreply.github.com"], check=True)
+          subprocess.run(["git", "add", state_file], check=True)
+          subprocess.run(["git", "commit", "-m", f"Update last Kick track: {label[:80]}"], check=True)
+          subprocess.run(["git", "push"], check=True)
+          EOF
