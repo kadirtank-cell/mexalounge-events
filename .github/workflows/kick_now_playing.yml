@@ -2,9 +2,9 @@ name: Kick Now Playing
 
 on:
   schedule:
-    - cron: "*/5 18-23,0-3 * * *"
+    - cron: "0 18 * * *"
+    - cron: "0 0 * * *"
   workflow_dispatch:
-
 
 permissions:
   contents: write
@@ -33,10 +33,11 @@ jobs:
           STREAM_URL: "https://radyohost.ugnhosting.com:8018/stream"
         run: |
           python - <<'EOF'
-          import json
           import os
           import re
           import subprocess
+          import time
+          from datetime import datetime, timezone
           import requests
 
           client_id = os.environ["KICK_CLIENTID"]
@@ -44,6 +45,17 @@ jobs:
           refresh_token = os.environ["KICK_REFRESH_TOKEN"]
           broadcaster_id = os.environ["KICK_BROADCASTER_ID"]
           stream_url = os.environ["STREAM_URL"]
+
+          blacklist = ["soundsalerts"]
+          state_file = ".last_kick_track"
+
+          def in_window() -> bool:
+              h = datetime.now(timezone.utc).hour
+              return h >= 18 or h < 3
+
+          def is_blacklisted(title: str) -> bool:
+              low = title.lower()
+              return any(b in low for b in blacklist)
 
           def get_icy_stream_title(url: str) -> str | None:
               try:
@@ -73,104 +85,95 @@ jobs:
                   print("ICY okuma uyarisi:", exc)
               return None
 
-          def get_history_fallback() -> str | None:
-              try:
-                  with open("history.json", "r", encoding="utf-8") as f:
-                      data = json.load(f)
-                  entry = None
-                  if isinstance(data, list) and len(data) > 0:
-                      entry = data[0] if isinstance(data[0], dict) else None
-                  elif isinstance(data, dict):
-                      for key in ("tracks", "history", "items", "data"):
-                          if isinstance(data.get(key), list) and len(data[key]) > 0:
-                              entry = data[key][0]
-                              break
-                  if not entry:
-                      return None
-                  artist = (entry.get("artist") or entry.get("Artist") or "").strip()
-                  title = (entry.get("title") or entry.get("Title") or entry.get("track") or "").strip()
-                  label = f"{artist} - {title}".strip(" -") if (artist or title) else str(entry)
-                  return label.strip() or None
-              except Exception as exc:
-                  print("history.json okuma uyarisi:", exc)
-              return None
-
-          label = get_icy_stream_title(stream_url)
-          source_used = "ICY Stream"
-
-          if not label:
-              label = get_history_fallback()
-              source_used = "history.json fallback"
-
-          if not label:
-              print("Aktif parca bilgisi alinamadi.")
-              raise SystemExit(0)
-
-          state_file = ".last_kick_track"
-          last_track = ""
-          if os.path.exists(state_file):
-              with open(state_file, "r", encoding="utf-8") as f:
-                  last_track = f.read().strip()
-
-          if label == last_track:
-              print(f"Parca degismedi ({source_used}): {label}")
-              raise SystemExit(0)
-
-          # 1) Refresh token ile yeni access_token al
-          tok_res = requests.post(
-              "https://id.kick.com/oauth/token",
-              data={
-                  "grant_type": "refresh_token",
-                  "client_id": client_id,
-                  "client_secret": client_secret,
-                  "refresh_token": refresh_token,
-              },
-              timeout=15,
-          )
-          tok_res.raise_for_status()
-          tok_data = tok_res.json()
-          access_token = tok_data["access_token"]
-
-          if tok_data.get("refresh_token") and tok_data["refresh_token"] != refresh_token:
-              print("NOT: Yeni refresh_token dondu, Secrets guncellemek gerekebilir:", tok_data["refresh_token"])
-
-          # 2) Kick sohbetine mesaj gönder
-          message = f"🎵 Now Playing: {label}"[:450]
-          headers = {
-              "Authorization": f"Bearer {access_token}",
-              "Content-Type": "application/json",
-              "Accept": "application/json",
-          }
-
-          candidates = [
-              {"broadcaster_user_id": int(broadcaster_id), "content": message, "type": "user"},
-              {"broadcaster_user_id": int(broadcaster_id), "content": message},
-              {"broadcaster_user_id": int(broadcaster_id), "message": message, "type": "user"},
-              {"broadcaster_user_id": int(broadcaster_id), "message": message},
-          ]
-
-          chat_res = None
-          for idx, payload in enumerate(candidates, start=1):
-              chat_res = requests.post(
-                  "https://api.kick.com/public/v1/chat",
-                  headers=headers,
-                  json=payload,
+          def refresh_access_token(rt: str) -> tuple[str, str]:
+              tok_res = requests.post(
+                  "https://id.kick.com/oauth/token",
+                  data={
+                      "grant_type": "refresh_token",
+                      "client_id": client_id,
+                      "client_secret": client_secret,
+                      "refresh_token": rt,
+                  },
                   timeout=15,
               )
-              print(f"Deneme {idx} -> Status: {chat_res.status_code} | Body: {chat_res.text}")
-              if chat_res.status_code in (200, 201, 204):
+              tok_res.raise_for_status()
+              tok_data = tok_res.json()
+              new_rt = tok_data.get("refresh_token") or rt
+              if new_rt != rt:
+                  print("NOT: Yeni refresh_token dondu, Secrets guncellemek gerekebilir:", new_rt)
+              return tok_data["access_token"], new_rt
+
+          def send_kick_message(access_token: str, message: str) -> None:
+              headers = {
+                  "Authorization": f"Bearer {access_token}",
+                  "Content-Type": "application/json",
+                  "Accept": "application/json",
+              }
+              candidates = [
+                  {"broadcaster_user_id": int(broadcaster_id), "content": message, "type": "user"},
+                  {"broadcaster_user_id": int(broadcaster_id), "content": message},
+                  {"broadcaster_user_id": int(broadcaster_id), "message": message, "type": "user"},
+                  {"broadcaster_user_id": int(broadcaster_id), "message": message},
+              ]
+              chat_res = None
+              for idx, payload in enumerate(candidates, start=1):
+                  chat_res = requests.post(
+                      "https://api.kick.com/public/v1/chat",
+                      headers=headers,
+                      json=payload,
+                      timeout=15,
+                  )
+                  print(f"Deneme {idx} -> Status: {chat_res.status_code} | Body: {chat_res.text}")
+                  if chat_res.status_code in (200, 201, 204):
+                      break
+              chat_res.raise_for_status()
+
+          def commit_state(title: str) -> None:
+              with open(state_file, "w", encoding="utf-8") as f:
+                  f.write(title)
+              subprocess.run(["git", "config", "user.name", "github-actions[bot]"], check=True)
+              subprocess.run(["git", "config", "user.email", "github-actions[bot]@users.noreply.github.com"], check=True)
+              subprocess.run(["git", "pull", "--rebase"], check=True)
+              subprocess.run(["git", "add", state_file], check=True)
+              subprocess.run(["git", "commit", "-m", f"Update last Kick track: {title[:80]}"], check=True)
+              subprocess.run(["git", "push"], check=True)
+
+          current_rt = refresh_token
+          access_token, current_rt = refresh_access_token(current_rt)
+
+          while True:
+              if not in_window():
+                  print("UTC 03:00 penceresi disina cikildi, dongu sonlandiriliyor.")
                   break
 
-          chat_res.raise_for_status()
-          print(f"Gonderildi ({source_used}): {message}")
+              label = get_icy_stream_title(stream_url)
+              if not label:
+                  print("Aktif parca bilgisi alinamadi.")
+              elif is_blacklisted(label):
+                  print(f"Kara listede atlandi: {label}")
+              else:
+                  last_track = ""
+                  if os.path.exists(state_file):
+                      with open(state_file, "r", encoding="utf-8") as f:
+                          last_track = f.read().strip()
 
-          # 3) Son gonderilen parcayi kaydet
-          with open(state_file, "w", encoding="utf-8") as f:
-              f.write(label)
+                  if label == last_track:
+                      print(f"Parca degismedi: {label}")
+                  else:
+                      message = f"🎵 Now Playing: {label}"[:450]
+                      try:
+                          send_kick_message(access_token, message)
+                      except requests.HTTPError as exc:
+                          if exc.response is not None and exc.response.status_code == 401:
+                              access_token, current_rt = refresh_access_token(current_rt)
+                              send_kick_message(access_token, message)
+                          else:
+                              raise
+                      commit_state(label)
+                      print(f"Gonderildi ve kaydedildi: {message}")
 
-          subprocess.run(["git", "config", "user.name", "github-actions[bot]"], check=True)
-          subprocess.run(["git", "config", "user.email", "github-actions[bot]@users.noreply.github.com"], check=True)
-          subprocess.run(["git", "add", state_file], check=True)
-          subprocess.run(["git", "commit", "-m", f"Update last Kick track: {label[:80]}"], check=True)
-          subprocess.run(["git", "push"], check=True)
+              time.sleep(120)
+              if not in_window():
+                  print("UTC 03:00 penceresi bitti, cikiliyor.")
+                  break
           EOF
