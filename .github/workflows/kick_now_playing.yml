@@ -2,7 +2,7 @@ name: Kick Now Playing
 
 on:
   schedule:
-    - cron: "*/1 18-23,0-3 * * *"
+    - cron: "*/2 18-23,0-3 * * *"
   workflow_dispatch:
 
 
