@@ -129,11 +129,11 @@ jobs:
               chat_res.raise_for_status()
 
           def commit_state(title: str) -> None:
-              with open(state_file, "w", encoding="utf-8") as f:
-                  f.write(title)
               subprocess.run(["git", "config", "user.name", "github-actions[bot]"], check=True)
               subprocess.run(["git", "config", "user.email", "github-actions[bot]@users.noreply.github.com"], check=True)
               subprocess.run(["git", "pull", "--rebase"], check=True)
+              with open(state_file, "w", encoding="utf-8") as f:
+                  f.write(title)
               subprocess.run(["git", "add", state_file], check=True)
               subprocess.run(["git", "commit", "-m", f"Update last Kick track: {title[:80]}"], check=True)
               subprocess.run(["git", "push"], check=True)
