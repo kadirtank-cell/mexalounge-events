@@ -79,20 +79,31 @@ jobs:
           message = f"🎵 Now Playing: {label}"
 
           # 3) Kick sohbetine mesaj gönder (POST atan kısım burası)
-          payload = {
-              "broadcaster_user_id": int(broadcaster_id),
-              "message": message[:450],
+                    # 3) Kick sohbetine mesaj gönder
+          headers = {
+              "Authorization": f"Bearer {access_token}",
+              "Content-Type": "application/json",
+              "Accept": "application/json",
           }
-          chat_res = requests.post(
-              "https://api.kick.com/public/v1/chat",
-              headers={
-                  "Authorization": f"Bearer {access_token}",
-                  "Content-Type": "application/json",
-              },
-              json=payload,
-              timeout=15,
-          )
+
+          candidates = [
+              {"broadcaster_user_id": int(broadcaster_id), "content": message[:450], "type": "user"},
+              {"broadcaster_user_id": int(broadcaster_id), "content": message[:450]},
+              {"broadcaster_user_id": int(broadcaster_id), "message": message[:450], "type": "user"},
+              {"broadcaster_user_id": int(broadcaster_id), "message": message[:450]},
+          ]
+
+          chat_res = None
+          for idx, payload in enumerate(candidates, start=1):
+              chat_res = requests.post(
+                  "https://api.kick.com/public/v1/chat",
+                  headers=headers,
+                  json=payload,
+                  timeout=15,
+              )
+              print(f"Deneme {idx} -> Status: {chat_res.status_code} | Body: {chat_res.text}")
+              if chat_res.status_code in (200, 201, 204):
+                  break
+
           print("Sent message:", message[:450])
-          print("Chat status:", chat_res.status_code, chat_res.text)
           chat_res.raise_for_status()
-          EOF
