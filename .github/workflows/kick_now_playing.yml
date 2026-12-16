@@ -5,7 +5,8 @@ on:
     paths:
       - "history.json"
   schedule:
-    - cron: "*/2 * * * *"
+    - cron: "*/2 18-23,0-2 * * *"
+    - cron: "0 3 * * *"
   workflow_dispatch:
 
 permissions:
