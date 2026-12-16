@@ -78,20 +78,21 @@ jobs:
           label = f"{artist} - {title}".strip(" -") if (artist or title) else str(entry)
           message = f"🎵 Now Playing: {label}"
 
-          # 3) Kick sohbetine mesaj gönder
+          # 3) Kick sohbetine mesaj gönder (POST atan kısım burası)
+          payload = {
+              "broadcaster_user_id": int(broadcaster_id),
+              "message": message[:450],
+          }
           chat_res = requests.post(
               "https://api.kick.com/public/v1/chat",
               headers={
                   "Authorization": f"Bearer {access_token}",
                   "Content-Type": "application/json",
               },
-              json={
-                  "broadcaster_user_id": int(broadcaster_id),
-                  "type": "user",
-                  "message": message,
-              },
+              json=payload,
               timeout=15,
           )
+          print("Sent message:", message[:450])
           print("Chat status:", chat_res.status_code, chat_res.text)
           chat_res.raise_for_status()
           EOF
