@@ -1,0 +1,97 @@
+name: Kick Now Playing
+
+on:
+  push:
+    paths:
+      - "history.json"
+  workflow_dispatch:
+
+jobs:
+  send-now-playing:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install requests
+        run: pip install requests
+
+      - name: Post Now Playing to Kick
+        env:
+          KICK_CLIENTID: ${{ secrets.KICK_CLIENTID }}
+          KICK_CLIENTSECRET: ${{ secrets.KICK_CLIENTSECRET }}
+          KICK_REFRESH_TOKEN: ${{ secrets.KICK_REFRESH_TOKEN }}
+          KICK_BROADCASTER_ID: ${{ secrets.KICK_BROADCASTER_ID }}
+        run: |
+          python - <<'EOF'
+          import json
+          import os
+          import requests
+
+          client_id = os.environ["KICK_CLIENTID"]
+          client_secret = os.environ["KICK_CLIENTSECRET"]
+          refresh_token = os.environ["KICK_REFRESH_TOKEN"]
+          broadcaster_id = os.environ["KICK_BROADCASTER_ID"]
+
+          # 1) Refresh token ile yeni access_token al
+          tok_res = requests.post(
+              "https://id.kick.com/oauth/token",
+              data={
+                  "grant_type": "refresh_token",
+                  "client_id": client_id,
+                  "client_secret": client_secret,
+                  "refresh_token": refresh_token,
+              },
+              timeout=15,
+          )
+          tok_res.raise_for_status()
+          tok_data = tok_res.json()
+          access_token = tok_data["access_token"]
+
+          if tok_data.get("refresh_token") and tok_data["refresh_token"] != refresh_token:
+              print("NOT: Yeni refresh_token dondu, Secrets guncellemek gerekebilir:", tok_data["refresh_token"])
+
+          # 2) history.json içindeki son parçayı oku
+          with open("history.json", "r", encoding="utf-8") as f:
+              data = json.load(f)
+
+          entry = None
+          if isinstance(data, list) and len(data) > 0:
+              entry = data[0] if isinstance(data[0], dict) else None
+          elif isinstance(data, dict):
+              for key in ("tracks", "history", "items", "data"):
+                  if isinstance(data.get(key), list) and len(data[key]) > 0:
+                      entry = data[key][0]
+                      break
+
+          if not entry:
+              print("history.json icinde parca kaydi bulunamadi.")
+              raise SystemExit(0)
+
+          artist = (entry.get("artist") or entry.get("Artist") or "").strip()
+          title = (entry.get("title") or entry.get("Title") or entry.get("track") or "").strip()
+          label = f"{artist} - {title}".strip(" -") if (artist or title) else str(entry)
+          message = f"🎵 Now Playing: {label}"
+
+          # 3) Kick sohbetine mesaj gönder
+          chat_res = requests.post(
+              "https://api.kick.com/public/v1/chat",
+              headers={
+                  "Authorization": f"Bearer {access_token}",
+                  "Content-Type": "application/json",
+              },
+              json={
+                  "broadcaster_user_id": int(broadcaster_id),
+                  "type": "user",
+                  "message": message,
+              },
+              timeout=15,
+          )
+          print("Chat status:", chat_res.status_code, chat_res.text)
+          chat_res.raise_for_status()
+          EOF
