@@ -1,20 +1,20 @@
 [
     {
         "rank": 1,
-        "artist": "Batu (TR)",
-        "title": "Safe Return (Original Mix)",
-        "play_count": 31
-    },
-    {
-        "rank": 2,
         "artist": "Ajna (BE)",
         "title": "Forest",
         "play_count": 31
     },
     {
-        "rank": 3,
+        "rank": 2,
         "artist": "CHICK FLOWERS",
         "title": "Sing It Back (Elektro Club Mix)",
+        "play_count": 31
+    },
+    {
+        "rank": 3,
+        "artist": "Batu (TR)",
+        "title": "Safe Return (Original Mix)",
         "play_count": 31
     },
     {
@@ -31,50 +31,50 @@
     },
     {
         "rank": 6,
-        "artist": "&Friends",
-        "title": "Sean Paul, &Friends - Get Busy (Club Mix)",
-        "play_count": 29
-    },
-    {
-        "rank": 7,
         "artist": "The Sacred Tribe",
         "title": "Francis Mercier, Mahmut Orhan - Sadete (Extended Mix) - #Afrohouse #Thesacredtribe",
         "play_count": 29
     },
     {
+        "rank": 7,
+        "artist": "&Friends",
+        "title": "Sean Paul, &Friends - Get Busy (Club Mix)",
+        "play_count": 29
+    },
+    {
         "rank": 8,
-        "artist": "Hugel, Ultra Naté",
-        "title": "Free (You Got To Live) (Extended Mix)",
-        "play_count": 28
-    },
-    {
-        "rank": 9,
-        "artist": "Vibey Deep House Music, El Chino Ramos",
-        "title": "Shimza, AR:CO & Kasango - Fire Fire (Extended Mix) (Afro House)",
-        "play_count": 28
-    },
-    {
-        "rank": 10,
-        "artist": "Pablo Fierro",
-        "title": "Ay Buya",
-        "play_count": 28
-    },
-    {
-        "rank": 11,
         "artist": "Aaron Sevilla, Afrodise Music",
         "title": "Afrohouse / @Aaronsevilla @Theolivergil - Desenchante",
         "play_count": 28
     },
     {
-        "rank": 12,
+        "rank": 9,
+        "artist": "Pablo Fierro",
+        "title": "Ay Buya",
+        "play_count": 28
+    },
+    {
+        "rank": 10,
+        "artist": "Marika (IT), I Hate Milk",
+        "title": "Dust On My Shoes",
+        "play_count": 28
+    },
+    {
+        "rank": 11,
         "artist": "Francis Mercier, Mark Borino",
         "title": "All My Life (VIP Mix)",
         "play_count": 28
     },
     {
+        "rank": 12,
+        "artist": "Hugel, Ultra Naté",
+        "title": "Free (You Got To Live) (Extended Mix)",
+        "play_count": 28
+    },
+    {
         "rank": 13,
-        "artist": "Marika (IT), I Hate Milk",
-        "title": "Dust On My Shoes",
+        "artist": "Vibey Deep House Music, El Chino Ramos",
+        "title": "Shimza, AR:CO & Kasango - Fire Fire (Extended Mix) (Afro House)",
         "play_count": 28
     },
     {
