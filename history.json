@@ -1,5 +1,15 @@
 [
     {
+        "artist": "John Summit",
+        "title": "Deadmau5 & Kaskade - I Remember (John Summit Remix)",
+        "time": "2026-12-16 23:47:00"
+    },
+    {
+        "artist": "Techno Paraná",
+        "title": "HOF(DE) - Tiger Claw (Extended Mix)",
+        "time": "2026-12-16 23:40:52"
+    },
+    {
         "artist": "Novacode",
         "title": "Colossus (Extended Mix)",
         "time": "2026-12-16 23:33:21"
@@ -38,15 +48,5 @@
         "artist": "Tripl",
         "title": "Selekta",
         "time": "2026-12-16 22:58:48"
-    },
-    {
-        "artist": "Mike Huckaby",
-        "title": "The Tresor Track (Original Mix) (Tresor Records) 129",
-        "time": "2026-12-16 22:52:27"
-    },
-    {
-        "artist": "Tinlicker",
-        "title": "Reborn (ASOT 1260)",
-        "time": "2026-12-16 22:48:56"
     }
 ]
