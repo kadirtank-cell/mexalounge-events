@@ -15,6 +15,8 @@ jobs:
     steps:
       - name: Checkout repo
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -130,13 +132,29 @@ jobs:
 
           def commit_state(title: str) -> None:
               subprocess.run(["git", "config", "user.name", "github-actions[bot]"], check=True)
-              subprocess.run(["git", "config", "user.email", "github-actions[bot]@users.noreply.github.com"], check=True)
-              subprocess.run(["git", "pull", "--rebase"], check=True)
+              subprocess.run(
+                  ["git", "config", "user.email", "github-actions[bot]@users.noreply.github.com"],
+                  check=True,
+              )
+              subprocess.run(["git", "pull", "--rebase", "origin", "main"], check=True)
               with open(state_file, "w", encoding="utf-8") as f:
                   f.write(title)
               subprocess.run(["git", "add", state_file], check=True)
-              subprocess.run(["git", "commit", "-m", f"Update last Kick track: {title[:80]}"], check=True)
-              subprocess.run(["git", "push"], check=True)
+              status = subprocess.run(
+                  ["git", "diff", "--cached", "--quiet"],
+              )
+              if status.returncode != 0:
+                  subprocess.run(
+                      ["git", "commit", "-m", f"Update last Kick track: {title[:80]}"],
+                      check=True,
+                  )
+                  for push_try in range(3):
+                      res = subprocess.run(["git", "push", "origin", "main"])
+                      if res.returncode == 0:
+                          break
+                      subprocess.run(["git", "pull", "--rebase", "origin", "main"], check=True)
+                  else:
+                      subprocess.run(["git", "push", "origin", "main"], check=True)
 
           current_rt = refresh_token
           access_token, current_rt = refresh_access_token(current_rt)
