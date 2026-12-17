@@ -1,5 +1,15 @@
 [
     {
+        "artist": "Charlotte De Witte",
+        "title": "Charlotte De Witte - Mercury (Original Mix) [KNTXT017]",
+        "time": "2026-12-17 00:27:43"
+    },
+    {
+        "artist": "SAMOH, Thomas Gruppen",
+        "title": "Excluded",
+        "time": "2026-12-17 00:21:03"
+    },
+    {
         "artist": "Max Wexem",
         "title": "Flourish",
         "time": "2026-12-17 00:16:42"
@@ -38,15 +48,5 @@
         "artist": "Techno Paraná",
         "title": "HOF(DE) - Tiger Claw (Extended Mix)",
         "time": "2026-12-16 23:40:52"
-    },
-    {
-        "artist": "Novacode",
-        "title": "Colossus (Extended Mix)",
-        "time": "2026-12-16 23:33:21"
-    },
-    {
-        "artist": "Jaydee (DE)",
-        "title": "Haunted (Extended Mix)",
-        "time": "2026-12-16 23:25:59"
     }
 ]
