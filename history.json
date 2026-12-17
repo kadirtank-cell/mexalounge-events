@@ -1,5 +1,20 @@
 [
     {
+        "artist": "Guy J",
+        "title": "Rise",
+        "time": "2026-12-17 22:33:03"
+    },
+    {
+        "artist": "Terminal M Records",
+        "title": "Monika Kruse - Latex (Mark Reeve Remix)",
+        "time": "2026-12-17 22:28:38"
+    },
+    {
+        "artist": "Charlotte De Witte",
+        "title": "Age Of Love - The Age Of Love (Charlotte De Witte & Enrico Sangiuliano Remix)",
+        "time": "2026-12-17 22:22:15"
+    },
+    {
         "artist": "Paul Thomas, Ruben Karapetyan",
         "title": "Resurrection (Extended Mix)",
         "time": "2026-12-17 22:14:23"
@@ -33,20 +48,5 @@
         "artist": "Noxxta",
         "title": "Dok & Martin, Patrick Scuro - Dharma [Animarum Recordings]",
         "time": "2026-12-17 21:39:47"
-    },
-    {
-        "artist": "Dynoro; Gigi D'agostino",
-        "title": "In My Mind",
-        "time": "2026-12-17 21:36:25"
-    },
-    {
-        "artist": "Solomun",
-        "title": "Home",
-        "time": "2026-12-17 21:32:48"
-    },
-    {
-        "artist": "Age Of Love, Bruno Sanchioni, Giuseppe Cherchia, Bruno Sanchioni, Giuseppe Cherchia, Jam El Mar, Mark Spoon, Diki Records",
-        "title": "The Age Of Love (Jam & Spoon Watch Out For Stella Mix)",
-        "time": "2026-12-17 21:25:07"
     }
 ]
