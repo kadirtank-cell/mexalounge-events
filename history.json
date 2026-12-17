@@ -1,5 +1,20 @@
 [
     {
+        "artist": "Grigore",
+        "title": "Gosth Kiss",
+        "time": "2026-12-17 16:22:53"
+    },
+    {
+        "artist": "DAMEN",
+        "title": "TH",
+        "time": "2026-12-17 16:17:35"
+    },
+    {
+        "artist": "Black Hole Recordings",
+        "title": "BT Ft. Jan Johnston - Mercury & Solace (Sasha Remix)",
+        "time": "2026-12-17 16:13:01"
+    },
+    {
         "artist": "VOLTA",
         "title": "Alex Stein & Victor Ruiz - Overload",
         "time": "2026-12-17 16:07:03"
@@ -33,20 +48,5 @@
         "artist": "Paul Thomas, Weird Sounding Dude",
         "title": "Summersault (Weird Sounding Dude Extended Remix)",
         "time": "2026-12-17 15:35:40"
-    },
-    {
-        "artist": "Kobbertron69",
-        "title": "Divolly & Markward, MANU BS - In The Back (Extended)",
-        "time": "2026-12-17 15:30:30"
-    },
-    {
-        "artist": "Disco Gurls, The Soul Gang",
-        "title": "Over You (Extended Mix)",
-        "time": "2026-12-17 15:25:10"
-    },
-    {
-        "artist": "John Summit, CLOVES",
-        "title": "Focus (Alok Remix)",
-        "time": "2026-12-17 15:21:47"
     }
 ]
