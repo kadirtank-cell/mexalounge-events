@@ -1,5 +1,20 @@
 [
     {
+        "artist": "Trance Paradise 5 Channel",
+        "title": "NG Rezonance - Frenetic (Extended Mix)",
+        "time": "2026-12-17 01:15:35"
+    },
+    {
+        "artist": "Frankie Vertigo, Aman Anand, Gai Barone",
+        "title": "Can't Stop (Gai Barone Extended Remix)",
+        "time": "2026-12-17 01:08:11"
+    },
+    {
+        "artist": "R3HAB, A Touch Of Class",
+        "title": "All Around The World (La La La)",
+        "time": "2026-12-17 01:05:45"
+    },
+    {
         "artist": "Effendi, Crazibiza",
         "title": "Play Right (Balearix Remix)",
         "time": "2026-12-17 01:00:55"
@@ -33,20 +48,5 @@
         "artist": "SAMOH, Thomas Gruppen",
         "title": "Excluded",
         "time": "2026-12-17 00:21:03"
-    },
-    {
-        "artist": "Max Wexem",
-        "title": "Flourish",
-        "time": "2026-12-17 00:16:42"
-    },
-    {
-        "artist": "D-Devils",
-        "title": "The Devil Is A DJ",
-        "time": "2026-12-17 00:11:44"
-    },
-    {
-        "artist": "Evoxel",
-        "title": "Omen (Extended Mix)",
-        "time": "2026-12-17 00:06:52"
     }
 ]
