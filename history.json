@@ -1,5 +1,15 @@
 [
     {
+        "artist": "Nu Aspect",
+        "title": "Sweet Release (Extended)",
+        "time": "2026-12-18 07:50:47"
+    },
+    {
+        "artist": "David Vendetta-Braek For Love",
+        "title": "BREAK FOR LOVE",
+        "time": "2026-12-18 07:41:20"
+    },
+    {
         "artist": "Jackrock, Hristo Ivanov",
         "title": "Generation X",
         "time": "2026-12-18 07:35:23"
@@ -38,15 +48,5 @@
         "artist": "Palm 3S",
         "title": "Arcade Lounge",
         "time": "2026-12-18 06:53:19"
-    },
-    {
-        "artist": "Innerverse; Helsloot; Malou",
-        "title": "Allein Allein",
-        "time": "2026-12-18 06:49:40"
-    },
-    {
-        "artist": "Seoan, Manuel Moreno, Alejandro Gabriel Seoane",
-        "title": "Milagrosa",
-        "time": "2026-12-18 06:47:09"
     }
 ]
