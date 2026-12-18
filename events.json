@@ -7,6 +7,13 @@
         "link": "https://xceed.me/en/barcelona/event/delirio-xmas/250376"
     },
     {
+        "title": "La Paloma",
+        "date": "TBA (SOON)",
+        "location": "BARCELONA",
+        "image": "https://images.xceed.me/events/banners/salsa-latin-vibes-78-barcelona-xceed-square-76a0.png?w=249&h=249&q=90&fm=auto",
+        "link": "https://xceed.me/en/barcelona/event/salsa-latin-vibes-78/253705"
+    },
+    {
         "title": "NegroRojo",
         "date": "TBA (SOON)",
         "location": "BARCELONA",
@@ -22,17 +29,10 @@
     },
     {
         "title": "NegroRojo",
-        "date": "OSCAR MARIMON / MAX MERLIN b2b LAND",
-        "location": "BARCELONA",
-        "image": "https://images.xceed.me/events/banners/negro-rojo-jueves-barcelona-xceed-square-122a.jpg?w=249&h=249&q=90&fm=auto",
-        "link": "https://xceed.me/en/barcelona/event/oscar-marimon-max-merlin-b2b-lando/255770"
-    },
-    {
-        "title": "La Paloma",
         "date": "TBA (SOON)",
         "location": "BARCELONA",
-        "image": "https://images.xceed.me/events/banners/salsa-latin-vibes-78-barcelona-xceed-square-76a0.png?w=249&h=249&q=90&fm=auto",
-        "link": "https://xceed.me/en/barcelona/event/salsa-latin-vibes-78/253705"
+        "image": "https://images.xceed.me/events/banners/negro-rojo-jueves-barcelona-xceed-square-122a.jpg?w=249&h=249&q=90&fm=auto",
+        "link": "https://xceed.me/en/barcelona/event/jmedina-borja-de-la-riva-b2b-mullor/255773"
     },
     {
         "title": "Jardinet del Mar",
@@ -63,20 +63,6 @@
         "link": "https://xceed.me/en/barcelona/event/casa-cucut-xmas/254377"
     },
     {
-        "title": "NegroRojo",
-        "date": "TBA (SOON)",
-        "location": "BARCELONA",
-        "image": "https://images.xceed.me/events/banners/negro-rojo-jueves-barcelona-xceed-square-122a.jpg?w=249&h=249&q=90&fm=auto",
-        "link": "https://xceed.me/en/barcelona/event/jmedina-borja-de-la-riva-b2b-mullor/255773"
-    },
-    {
-        "title": "Cavas Vilarnau",
-        "date": "TBA (SOON)",
-        "location": "BARCELONA",
-        "image": "https://images.xceed.me/events/banners/dia-de-cavas-vol-v-barcelona-xceed-square-7e34.png?w=249&h=249&q=90&fm=auto",
-        "link": "https://xceed.me/en/barcelona/event/dia-de-cavas-vol-v/254115"
-    },
-    {
         "title": "Hotel SLS Barcelona",
         "date": "TBA (SOON)",
         "location": "BARCELONA",
@@ -84,11 +70,11 @@
         "link": "https://xceed.me/en/barcelona/event/manteca-x-sls-hotel-bcn/250284"
     },
     {
-        "title": "MIRABLAU",
+        "title": "Cohete: G Spot / Disco Bar",
         "date": "TBA (SOON)",
         "location": "BARCELONA",
-        "image": "https://images.xceed.me/events/banners/eserp-fest-at-mirablau-club-barcelona-xceed-square-0bb8.jpg?w=249&h=249&q=90&fm=auto",
-        "link": "https://xceed.me/en/barcelona/event/eserp-fest-at-mirablau-club/256208"
+        "image": "https://images.xceed.me/events/banners/cohete-x-il-bosque-barcelona-xceed-square-e69d.jpg?w=249&h=249&q=90&fm=auto",
+        "link": "https://xceed.me/en/barcelona/event/cohete-x-il-bosque/255356"
     },
     {
         "title": "NegroRojo",
@@ -101,8 +87,29 @@
         "title": "MIRABLAU",
         "date": "TBA (SOON)",
         "location": "BARCELONA",
+        "image": "https://images.xceed.me/events/banners/eserp-fest-at-mirablau-club-barcelona-xceed-square-0bb8.jpg?w=249&h=249&q=90&fm=auto",
+        "link": "https://xceed.me/en/barcelona/event/eserp-fest-at-mirablau-club/256208"
+    },
+    {
+        "title": "Cavas Vilarnau",
+        "date": "TBA (SOON)",
+        "location": "BARCELONA",
+        "image": "https://images.xceed.me/events/banners/dia-de-cavas-vol-v-barcelona-xceed-square-7e34.png?w=249&h=249&q=90&fm=auto",
+        "link": "https://xceed.me/en/barcelona/event/dia-de-cavas-vol-v/254115"
+    },
+    {
+        "title": "MIRABLAU",
+        "date": "TBA (SOON)",
+        "location": "BARCELONA",
         "image": "https://images.xceed.me/events/banners/new-years-eve-2027-2-barcelona-xceed-square-6bc1.png?w=249&h=249&q=90&fm=auto",
         "link": "https://xceed.me/en/barcelona/event/new-years-eve-2027-2/253638"
+    },
+    {
+        "title": "City Hall",
+        "date": "TBA (SOON)",
+        "location": "BARCELONA",
+        "image": "https://images.xceed.me/events/banners/tikitaka-club-especial-amb-pawn-gang-barcelona-xceed-square-5ca0.jpg?w=249&h=249&q=90&fm=auto",
+        "link": "https://xceed.me/en/barcelona/event/tikitaka-club-especial-amb-pawn-gang/256255"
     },
     {
         "title": "DiverBosc",
@@ -126,11 +133,11 @@
         "link": "https://xceed.me/en/barcelona/event/nye-boat-party-x-seaview-el-jardinet-del-mar/247255"
     },
     {
-        "title": "City Hall",
+        "title": "Cohete: G Spot / Disco Bar",
         "date": "TBA (SOON)",
         "location": "BARCELONA",
-        "image": "https://images.xceed.me/events/banners/tikitaka-club-especial-amb-pawn-gang-barcelona-xceed-square-5ca0.jpg?w=249&h=249&q=90&fm=auto",
-        "link": "https://xceed.me/en/barcelona/event/tikitaka-club-especial-amb-pawn-gang/256255"
+        "image": "https://images.xceed.me/events/banners/cohete-g-spot-cucut-disco-bar-bruno-castillo-4-barcelona-xceed-square-5fb3.jpg?w=249&h=249&q=90&fm=auto",
+        "link": "https://xceed.me/en/barcelona/event/cohete-g-spot-lancaster-disco-bar-mr-b-1/255504"
     },
     {
         "title": "CDLC - Carpe Diem",
@@ -138,13 +145,6 @@
         "location": "BARCELONA",
         "image": "https://images.xceed.me/events/banners/french-night-x-cdlc-barcelona-xceed-square-b4bd.jpg?w=249&h=249&q=90&fm=auto",
         "link": "https://xceed.me/en/barcelona/event/la-frenchie-x-cdlc-1/247262"
-    },
-    {
-        "title": "Cohete: G Spot / Disco Bar",
-        "date": "TBA (SOON)",
-        "location": "BARCELONA",
-        "image": "https://images.xceed.me/events/banners/cohete-x-il-bosque-barcelona-xceed-square-e69d.jpg?w=249&h=249&q=90&fm=auto",
-        "link": "https://xceed.me/en/barcelona/event/cohete-x-il-bosque/255356"
     },
     {
         "title": "BUS HEXPERIENCE",
@@ -161,81 +161,11 @@
         "link": "https://xceed.me/en/barcelona/event/fiestuki-40/256272"
     },
     {
-        "title": "Cohete: G Spot / Disco Bar",
+        "title": "La Paloma",
         "date": "TBA (SOON)",
         "location": "BARCELONA",
-        "image": "https://images.xceed.me/events/banners/cohete-x-elektro-sawarma-barcelona-xceed-square-6b66.jpg?w=249&h=249&q=90&fm=auto",
-        "link": "https://xceed.me/en/barcelona/event/cohete-x-elektro-sawarma/255509"
-    },
-    {
-        "title": "CENAS DE EMPRESA BIKINIBikini ClubDisco90s - 00sHits",
-        "date": "TBA (SOON)",
-        "location": "BARCELONA",
-        "image": "https://images.xceed.me/events/banners/cenas-de-empresa-bikini-3-barcelona-xceed-a4d4.jpg?w=149&h=149&q=90&fm=auto",
-        "link": "https://xceed.me/en/barcelona/event/cenas-de-empresa-bikini-3/254059"
-    },
-    {
-        "title": "Stereofan",
-        "date": "TBA (SOON)",
-        "location": "BARCELONA",
-        "image": "https://images.xceed.me/events/banners/smforma-the-murderer-brothers-barcelona-xceed-e478.jpg?w=149&h=149&q=90&fm=auto",
-        "link": "https://xceed.me/en/barcelona/event/smforma-the-murderer-brothers/253815"
-    },
-    {
-        "title": "Clarence Bekker Christmas SpecialJamboree Jazz Club",
-        "date": "TBA (SOON)",
-        "location": "BARCELONA",
-        "image": "https://images.xceed.me/events/banners/clarence-bekker-christmas-special-barcelona-xceed-6d2d.jpg?w=149&h=149&q=90&fm=auto",
-        "link": "https://xceed.me/en/barcelona/event/clarence-bekker-christmas-special/253836"
-    },
-    {
-        "title": "Juannce · mathoix · Lorena Torres +1",
-        "date": "TBA (SOON)",
-        "location": "BARCELONA",
-        "image": "https://images.xceed.me/events/banners/juannce-l-secret-room-l-house-tech-house-all-night-long-barcelona-xceed-square-8f81.png?w=149&h=149&q=90&fm=auto",
-        "link": "https://xceed.me/en/barcelona/event/beat-lab-l-secret-room-l-house-tech-house-all-night-long/242805"
-    },
-    {
-        "title": "INMIXXED #003 l CITY HALL BARCELONA l WINTER CLUB SESSIONSCity Ha",
-        "date": "Electronica / Downtempo",
-        "location": "BARCELONA",
-        "image": "https://images.xceed.me/events/banners/inmixxed-003-l-city-hall-barcelona-l-winter-club-sessions-barcelona-xceed-square-671f.png?w=149&h=149&q=90&fm=auto",
-        "link": "https://xceed.me/en/barcelona/event/inmixxed-003-l-city-hall-barcelona-l-winter-club-sessions/254388"
-    },
-    {
-        "title": "TBA",
-        "date": "TBA (SOON)",
-        "location": "BARCELONA",
-        "image": "https://images.xceed.me/events/banners/free-guest-list-hope-at-noxe-26th-floor-w-barcelona-barcelona-xceed-b903.jpg?w=149&h=149&q=90&fm=auto",
-        "link": "https://xceed.me/en/barcelona/event/free-guest-list-hope-at-noxe-26th-floor-w-barcelona-73/253407"
-    },
-    {
-        "title": "Carla Nisha",
-        "date": "Carla Nisha",
-        "location": "BARCELONA",
-        "image": "https://images.xceed.me/events/banners/thursday-night-flavio-rodriguez-14-barcelona-xceed-bc4e.jpg?w=149&h=149&q=90&fm=auto",
-        "link": "https://xceed.me/en/barcelona/event/thursday-night-flavio-rodriguez-14/253863"
-    },
-    {
-        "title": "Navider",
-        "date": "TBA (SOON)",
-        "location": "BARCELONA",
-        "image": "https://images.xceed.me/events/banners/deep-tech-house-by-navider-38-barcelona-xceed-square-048f.jpg?w=149&h=149&q=90&fm=auto",
-        "link": "https://xceed.me/en/barcelona/event/deep-tech-house-by-navider-38/253950"
-    },
-    {
-        "title": "bruno castillo · Sergio Llamas  · DIDACELLIST",
-        "date": "TBA (SOON)",
-        "location": "BARCELONA",
-        "image": "https://images.xceed.me/events/banners/cohete-x-aboveyou-g-spot-sergio-llamas-disco-bar-los-dos-mil-bruno-not-bruno-barcelona-xceed-square-2afa.jpg?w=149&h=149&q=90&fm=auto",
-        "link": "https://xceed.me/en/barcelona/event/cohete-x-aboveyou-g-spot-sergio-llamas-vs-didacellist-disco-bar-los-dos-mil-bruno-not-bruno/255503"
-    },
-    {
-        "title": "Lancaster · Mr. B",
-        "date": "TBA (SOON)",
-        "location": "BARCELONA",
-        "image": "https://images.xceed.me/events/banners/cohete-g-spot-cucut-disco-bar-bruno-castillo-4-barcelona-xceed-square-5fb3.jpg?w=149&h=149&q=90&fm=auto",
-        "link": "https://xceed.me/en/barcelona/event/cohete-g-spot-lancaster-disco-bar-mr-b-1/255504"
+        "image": "https://images.xceed.me/events/banners/salsa-latin-vibes-79-barcelona-xceed-square-03c2.png?w=249&h=249&q=90&fm=auto",
+        "link": "https://xceed.me/en/barcelona/event/salsa-latin-vibes-79/254764"
     },
     {
         "title": "Salsa y BachataSauvage Swinger ClubSalsa / Bachata",
@@ -245,11 +175,25 @@
         "link": "https://xceed.me/en/barcelona/event/salsa-y-bachata-3/255306"
     },
     {
+        "title": "DJ Muuz",
+        "date": "TBA (SOON)",
+        "location": "BARCELONA",
+        "image": "https://images.xceed.me/events/banners/friday-night-dj-muuz-barcelona-xceed-fce0.jpg?w=149&h=149&q=90&fm=auto",
+        "link": "https://xceed.me/en/barcelona/event/friday-night-dj-muuz/253864"
+    },
+    {
         "title": "RNGD · Carol Nyx · Clara Rigby",
         "date": "RNGD · Carol Nyx · Clara Rigby",
         "location": "BARCELONA",
         "image": "https://images.xceed.me/events/banners/rngd-carol-nyx-barcelona-xceed-b63c.jpg?w=149&h=149&q=90&fm=auto",
         "link": "https://xceed.me/en/barcelona/event/rngd-carol-nyx/253816"
+    },
+    {
+        "title": "Navider · TONI THE BOSS",
+        "date": "TBA (SOON)",
+        "location": "BARCELONA",
+        "image": "https://images.xceed.me/events/banners/tribalesque-navider-toni-the-boss-1-barcelona-xceed-square-1ccb.jpg?w=149&h=149&q=90&fm=auto",
+        "link": "https://xceed.me/en/barcelona/event/tribalesque-navider-toni-the-boss-1/253956"
     },
     {
         "title": "Clarence Bekker Christmas SpecialJamboree Jazz Club",
@@ -259,18 +203,11 @@
         "link": "https://xceed.me/en/barcelona/event/clarence-bekker-christmas-special-1/253837"
     },
     {
-        "title": "DJ Muuz",
-        "date": "TBA (SOON)",
+        "title": "Barcelona Pub Crawl with Club EntrySecret LocationHouseTechnoHits",
+        "date": "Secret Location",
         "location": "BARCELONA",
-        "image": "https://images.xceed.me/events/banners/friday-night-dj-muuz-barcelona-xceed-fce0.jpg?w=149&h=149&q=90&fm=auto",
-        "link": "https://xceed.me/en/barcelona/event/friday-night-dj-muuz/253864"
-    },
-    {
-        "title": "Navider · TONI THE BOSS",
-        "date": "TBA (SOON)",
-        "location": "BARCELONA",
-        "image": "https://images.xceed.me/events/banners/tribalesque-navider-toni-the-boss-1-barcelona-xceed-square-1ccb.jpg?w=149&h=149&q=90&fm=auto",
-        "link": "https://xceed.me/en/barcelona/event/tribalesque-navider-toni-the-boss-1/253956"
+        "image": "https://images.xceed.me/events/banners/barcelona-pub-crawl-with-club-entry-barcelona-xceed-15e9.jpg?w=149&h=149&q=90&fm=auto",
+        "link": "https://xceed.me/en/barcelona/event/barcelona-pub-crawl-with-club-entry/256842"
     },
     {
         "title": "MIRABLAU CLUBMIRABLAUHitsPopReggaeton",
@@ -294,6 +231,62 @@
         "link": "https://xceed.me/en/barcelona/event/jerry-v-mr-b-2/255774"
     },
     {
+        "title": "Fiesta de Navidad SauvageSauvage Swinger ClubHits",
+        "date": "TBA (SOON)",
+        "location": "BARCELONA",
+        "image": "https://images.xceed.me/events/banners/fiesta-de-navidad-sauvage-barcelona-xceed-square-1244.png?w=149&h=149&q=90&fm=auto",
+        "link": "https://xceed.me/en/barcelona/event/fiesta-de-navidad-sauvage/255312"
+    },
+    {
+        "title": "TBC",
+        "date": "TBA (SOON)",
+        "location": "BARCELONA",
+        "image": "https://images.xceed.me/events/banners/cohete-g-spot-cucut-disco-bar-bruno-castillo-4-barcelona-xceed-square-5fb3.jpg?w=149&h=149&q=90&fm=auto",
+        "link": "https://xceed.me/en/barcelona/event/cohete-x-panorama/255505"
+    },
+    {
+        "title": "Ana Alves · Flug · Gustavo Lopez +5",
+        "date": "TBA (SOON)",
+        "location": "BARCELONA",
+        "image": "https://images.xceed.me/events/banners/seaseaclub-pres-xmas-event-barcelona-xceed-square-b420.jpg?w=149&h=149&q=90&fm=auto",
+        "link": "https://xceed.me/en/barcelona/event/seaseaclub-pres-xmas-event/254956"
+    },
+    {
+        "title": "Dj Eley · Dj Kunta · DJ Muuz +2",
+        "date": "TBA (SOON)",
+        "location": "BARCELONA",
+        "image": "https://images.xceed.me/events/banners/family-ties-dj-eley-dj-kunta-dj-muuz-flavio-rodriguez-barcelona-xceed-ba69.jpg?w=149&h=149&q=90&fm=auto",
+        "link": "https://xceed.me/en/barcelona/event/family-ties-dj-eley-dj-kunta-dj-muuz-flavio-rodriguez/253865"
+    },
+    {
+        "title": "Frankie G",
+        "date": "TBA (SOON)",
+        "location": "BARCELONA",
+        "image": "https://images.xceed.me/events/banners/the-retrospective-frankie-g-1-barcelona-xceed-square-7c5c.jpg?w=149&h=149&q=90&fm=auto",
+        "link": "https://xceed.me/en/barcelona/event/the-retrospective-frankie-g-1/253962"
+    },
+    {
+        "title": "Javi Gon · Rorschach",
+        "date": "TBA (SOON)",
+        "location": "BARCELONA",
+        "image": "https://images.xceed.me/events/banners/javi-gon-38-barcelona-xceed-5077.jpg?w=149&h=149&q=90&fm=auto",
+        "link": "https://xceed.me/en/barcelona/event/javi-gon-38/253817"
+    },
+    {
+        "title": "Zambomba FlamencaJamboree Jazz Club",
+        "date": "TBA (SOON)",
+        "location": "BARCELONA",
+        "image": "https://images.xceed.me/events/banners/zambomba-flamenca-barcelona-xceed-6614.jpg?w=149&h=149&q=90&fm=auto",
+        "link": "https://xceed.me/en/barcelona/event/zambomba-flamenca/253838"
+    },
+    {
+        "title": "Barcelona Pub Crawl with Club EntrySecret LocationHouseTechnoHits",
+        "date": "Secret Location",
+        "location": "BARCELONA",
+        "image": "https://images.xceed.me/events/banners/barcelona-pub-crawl-with-club-entry-barcelona-xceed-15e9.jpg?w=149&h=149&q=90&fm=auto",
+        "link": "https://xceed.me/en/barcelona/event/barcelona-pub-crawl-with-club-entry-1/256848"
+    },
+    {
         "title": "Hacienda",
         "date": "Nto - Live @ Hacienda | 18 Dicembre",
         "location": "ROMA",
@@ -306,6 +299,13 @@
         "location": "ROMA",
         "image": "https://images.xceed.me/events/banners/ellen-allien-cieloterra-1-roma-xceed-square-4b3f.jpg?w=249&h=249&q=90&fm=auto",
         "link": "https://xceed.me/en/roma/event/ellen-allien-cieloterra-1/252181"
+    },
+    {
+        "title": "Qube Disco Roma",
+        "date": "TBA (SOON)",
+        "location": "ROMA",
+        "image": "https://images.xceed.me/events/banners/ritual-27th-anniversary-1-roma-xceed-square-f49c.png?w=249&h=249&q=90&fm=auto",
+        "link": "https://xceed.me/en/roma/event/ritual-27th-anniversary-1/251102"
     },
     {
         "title": "MONK Roma",
@@ -329,11 +329,11 @@
         "link": "https://xceed.me/en/roma/event/the-zen-circus-fate-voi-tour-2027-2/248081"
     },
     {
-        "title": "Qube Disco Roma",
+        "title": "MACRO",
         "date": "TBA (SOON)",
         "location": "ROMA",
-        "image": "https://images.xceed.me/events/banners/ritual-27th-anniversary-1-roma-xceed-square-f49c.png?w=249&h=249&q=90&fm=auto",
-        "link": "https://xceed.me/en/roma/event/ritual-27th-anniversary-1/251102"
+        "image": "https://images.xceed.me/events/banners/ben-ufo-macro-roma-xceed-square-5998.jpg?w=249&h=249&q=90&fm=auto",
+        "link": "https://xceed.me/en/roma/event/ben-ufo-macro/256281"
     },
     {
         "title": "Hacienda",
@@ -341,6 +341,20 @@
         "location": "ROMA",
         "image": "https://images.xceed.me/events/banners/lagwagon-hacienda-25-febbraio-roma-xceed-square-0bc1.jpg?w=249&h=249&q=90&fm=auto",
         "link": "https://xceed.me/en/roma/event/lagwagon-hacienda-25-febbraio/244919"
+    },
+    {
+        "title": "MONK Roma",
+        "date": "TBA (SOON)",
+        "location": "ROMA",
+        "image": "https://images.xceed.me/events/banners/poppe-16-roma-xceed-square-4591.jpg?w=249&h=249&q=90&fm=auto",
+        "link": "https://xceed.me/en/roma/event/poppe-16/256343"
+    },
+    {
+        "title": "Qube Disco Roma",
+        "date": "TBA (SOON)",
+        "location": "ROMA",
+        "image": "https://images.xceed.me/events/banners/muccassassina-nye-baccanale-partnership-with-cox-roma-xceed-square-d04f.jpg?w=249&h=249&q=90&fm=auto",
+        "link": "https://xceed.me/en/roma/event/muccassassina-nye-baccanale-partnership-with-cox/253943"
     },
     {
         "title": "TEATRO CENTRALE",
@@ -357,11 +371,11 @@
         "link": "https://xceed.me/en/roma/event/muccassassina-fireworks-2027-roma-new-year-festival-31-dicembre-01-gennaioi-02-gennaioi-03-gennaio/253964"
     },
     {
-        "title": "Qube Disco Roma",
+        "title": "Cieloterra",
         "date": "TBA (SOON)",
         "location": "ROMA",
-        "image": "https://images.xceed.me/events/banners/muccassassina-nye-baccanale-partnership-with-cox-roma-xceed-square-d04f.jpg?w=249&h=249&q=90&fm=auto",
-        "link": "https://xceed.me/en/roma/event/muccassassina-nye-baccanale-partnership-with-cox/253943"
+        "image": "https://images.xceed.me/events/banners/tytan-core-w-the-sickest-squad-roma-xceed-square-7377.jpg?w=249&h=249&q=90&fm=auto",
+        "link": "https://xceed.me/en/roma/event/tytan-core-w-the-sickest-squad/253713"
     },
     {
         "title": "MONK Roma",
@@ -378,18 +392,11 @@
         "link": "https://xceed.me/en/roma/event/capodanno-2027-la-notte-dei-desideri-qvinto/254870"
     },
     {
-        "title": "MACRO",
+        "title": "Alcazar",
         "date": "TBA (SOON)",
         "location": "ROMA",
-        "image": "https://images.xceed.me/events/banners/ben-ufo-macro-roma-xceed-square-5998.jpg?w=249&h=249&q=90&fm=auto",
-        "link": "https://xceed.me/en/roma/event/ben-ufo-macro/256281"
-    },
-    {
-        "title": "Cieloterra",
-        "date": "TBA (SOON)",
-        "location": "ROMA",
-        "image": "https://images.xceed.me/events/banners/tytan-core-w-the-sickest-squad-roma-xceed-square-7377.jpg?w=249&h=249&q=90&fm=auto",
-        "link": "https://xceed.me/en/roma/event/tytan-core-w-the-sickest-squad/253713"
+        "image": "https://images.xceed.me/events/banners/jeremy-underground-born2bfunky-alcazar-live-roma-xceed-square-b163.jpg?w=249&h=249&q=90&fm=auto",
+        "link": "https://xceed.me/en/roma/event/jeremy-underground-born2bfunky-alcazar-live/242621"
     },
     {
         "title": "MONK Roma",
@@ -427,20 +434,6 @@
         "link": "https://xceed.me/en/roma/event/galoni-concerto-presto-inizio-ore-1900/255069"
     },
     {
-        "title": "Lanificio",
-        "date": "TBA (SOON)",
-        "location": "ROMA",
-        "image": "https://images.xceed.me/events/banners/juicy-at-lanificio-1-roma-xceed-square-6afd.png?w=249&h=249&q=90&fm=auto",
-        "link": "https://xceed.me/en/roma/event/juicy-at-lanificio-1/255578"
-    },
-    {
-        "title": "MONK Roma",
-        "date": "Wed 24 Mar, 9:30pm",
-        "location": "ROMA",
-        "image": "https://images.xceed.me/events/banners/santi-francesi-roma-xceed-square-a26c.png?w=249&h=249&q=90&fm=auto",
-        "link": "https://xceed.me/en/roma/event/santi-francesi/252483"
-    },
-    {
         "title": "Cieloterra",
         "date": "TBA (SOON)",
         "location": "ROMA",
@@ -448,18 +441,18 @@
         "link": "https://xceed.me/en/roma/event/swimming-paul-cieloterra-1/256214"
     },
     {
-        "title": "MONK Roma",
+        "title": "Lanificio",
         "date": "TBA (SOON)",
         "location": "ROMA",
-        "image": "https://images.xceed.me/events/banners/alessandro-cognigni-in-campari-e-pantoprazolo-roma-xceed-square-3b9a.jpg?w=249&h=249&q=90&fm=auto",
-        "link": "https://xceed.me/en/roma/event/alessandro-cognigni-in-campari-e-pantoprazolo/246154"
+        "image": "https://images.xceed.me/events/banners/juicy-at-lanificio-1-roma-xceed-square-6afd.png?w=249&h=249&q=90&fm=auto",
+        "link": "https://xceed.me/en/roma/event/juicy-at-lanificio-1/255578"
     },
     {
-        "title": "MONK Roma",
+        "title": "Qube Disco Roma",
         "date": "TBA (SOON)",
         "location": "ROMA",
-        "image": "https://images.xceed.me/events/banners/kyle-alessandro-the-aura-tour-roma-xceed-square-bea3.jpg?w=249&h=249&q=90&fm=auto",
-        "link": "https://xceed.me/en/roma/event/kyle-alessandro-the-aura-tour/245935"
+        "image": "https://images.xceed.me/events/banners/muccassassina-presents-shakespeare-in-love-all-the-worlds-a-stage-and-tonight-its-ours-roma-xceed-square-3205.jpg?w=249&h=249&q=90&fm=auto",
+        "link": "https://xceed.me/en/roma/event/muccassassina-presents-shakespeare-in-love-all-the-worlds-a-stage-and-tonight-its-ours/256138"
     },
     {
         "title": "Emmanuelle",
@@ -469,46 +462,18 @@
         "link": "https://xceed.me/en/roma/event/symo-emmanuelle-lorenzo-bartolo/253971"
     },
     {
-        "title": "LEIMANNOIA - Live at Alcazar LiveAlcazar",
+        "title": "Ice One · Gemitaiz · Frenetik & Orang3 +9",
         "date": "TBA (SOON)",
         "location": "ROMA",
-        "image": "https://images.xceed.me/events/banners/leimannoia-roma-xceed-square-2ddc.jpg?w=149&h=149&q=90&fm=auto",
-        "link": "https://xceed.me/en/roma/event/leimannoia-live-at-alcazar-live/253049"
+        "image": "https://images.xceed.me/events/banners/ice-one-remembering-the-legend-roma-xceed-square-31d1.png?w=149&h=149&q=90&fm=auto",
+        "link": "https://xceed.me/en/roma/event/ice-one-remembering-the-legend/256588"
     },
     {
-        "title": "Comemammam'hafatto - Alcazar Live TrastevereAlcazarDiscoHouseFunk",
+        "title": "18eSto! University Christmas NightTEATRO CENTRALEReggaeton",
         "date": "TBA (SOON)",
         "location": "ROMA",
-        "image": "https://images.xceed.me/events/banners/comemammamhafatto-alcazar-live-trastevere-roma-xceed-f010.jpg?w=149&h=149&q=90&fm=auto",
-        "link": "https://xceed.me/en/roma/event/comemammamhafatto-alcazar-live-trastevere-41/242533"
-    },
-    {
-        "title": "SPOTTED + Vibez at Teatro Centrale - Giovedì 17 DicembreTEATRO CE",
-        "date": "TBA (SOON)",
-        "location": "ROMA",
-        "image": "https://images.xceed.me/events/banners/vibez-at-teatro-centrale-giovedi-17-dicembre-roma-xceed-square-203b.png?w=149&h=149&q=90&fm=auto",
-        "link": "https://xceed.me/en/roma/event/spotted-vibez-at-teatro-centrale-giovedi-17-dicembre/254360"
-    },
-    {
-        "title": "Velia Lalli · Monir Ghassem · Andrea Di Castro",
-        "date": "TBA (SOON)",
-        "location": "ROMA",
-        "image": "https://images.xceed.me/events/banners/rcc-line-up-lalli-ghassem-di-castro-roma-xceed-square-2e03.png?w=149&h=149&q=90&fm=auto",
-        "link": "https://xceed.me/en/roma/event/rcc-line-up-lalli-ghassem-di-castro/254438"
-    },
-    {
-        "title": "DISCO SOLEPalazzo - San Lorenzo",
-        "date": "TBA (SOON)",
-        "location": "ROMA",
-        "image": "https://images.xceed.me/events/banners/disco-sole-2-roma-xceed-square-debe.png?w=149&h=149&q=90&fm=auto",
-        "link": "https://xceed.me/en/roma/event/disco-sole-2/255577"
-    },
-    {
-        "title": "Jeremy Underground",
-        "date": "TBA (SOON)",
-        "location": "ROMA",
-        "image": "https://images.xceed.me/events/banners/jeremy-underground-born2bfunky-alcazar-live-roma-xceed-square-b163.jpg?w=149&h=149&q=90&fm=auto",
-        "link": "https://xceed.me/en/roma/event/jeremy-underground-born2bfunky-alcazar-live/242621"
+        "image": "https://images.xceed.me/events/banners/18esto-university-christmas-night-roma-xceed-f6f4.png?w=149&h=149&q=90&fm=auto",
+        "link": "https://xceed.me/en/roma/event/18esto-university-christmas-night/255634"
     },
     {
         "title": "BRIT supernova PARTY ROMA | live + dj set | 18 DICEMBRE | MONK OR",
@@ -518,32 +483,11 @@
         "link": "https://xceed.me/en/roma/event/brit-supernova-party-roma-live-dj-set-18-dicembre-monk-ore-2200/254753"
     },
     {
-        "title": "Ice One · Gemitaiz · Frenetik & Orang3 +9",
-        "date": "TBA (SOON)",
-        "location": "ROMA",
-        "image": "https://images.xceed.me/events/banners/ice-one-remembering-the-legend-roma-xceed-square-31d1.png?w=149&h=149&q=90&fm=auto",
-        "link": "https://xceed.me/en/roma/event/ice-one-remembering-the-legend/256588"
-    },
-    {
         "title": "Bla Bla Blush Live: One Special Night con Ele e DebsMaison Rosé",
         "date": "TBA (SOON)",
         "location": "ROMA",
         "image": "https://images.xceed.me/events/banners/bla-bla-blush-live-one-special-night-con-ele-e-debs-roma-xceed-square-e632.png?w=149&h=149&q=90&fm=auto",
         "link": "https://xceed.me/en/roma/event/bla-bla-blush-live-one-special-night-con-ele-e-debs/253255"
-    },
-    {
-        "title": "Ovren",
-        "date": "TBA (SOON)",
-        "location": "ROMA",
-        "image": "https://images.xceed.me/events/banners/muccassassina-presents-shakespeare-in-love-all-the-worlds-a-stage-and-tonight-its-ours-roma-xceed-square-3205.jpg?w=149&h=149&q=90&fm=auto",
-        "link": "https://xceed.me/en/roma/event/muccassassina-presents-shakespeare-in-love-all-the-worlds-a-stage-and-tonight-its-ours/256138"
-    },
-    {
-        "title": "18eSto! University Christmas NightTEATRO CENTRALEReggaeton",
-        "date": "TBA (SOON)",
-        "location": "ROMA",
-        "image": "https://images.xceed.me/events/banners/18esto-university-christmas-night-roma-xceed-f6f4.png?w=149&h=149&q=90&fm=auto",
-        "link": "https://xceed.me/en/roma/event/18esto-university-christmas-night/255634"
     },
     {
         "title": "Ale Bi · Jhobei · Giulio",
@@ -581,13 +525,6 @@
         "link": "https://xceed.me/en/roma/event/flert-dating-dal-vivo-e-stand-up-korach-spallino/255104"
     },
     {
-        "title": "Alcazar Comedy Club - Alcazar Live TrastevereAlcazar",
-        "date": "TBA (SOON)",
-        "location": "ROMA",
-        "image": "https://images.xceed.me/events/banners/alcazar-comedy-club-alcazar-live-trastevere-2-roma-xceed-be86.jpg?w=149&h=149&q=90&fm=auto",
-        "link": "https://xceed.me/en/roma/event/alcazar-comedy-club-alcazar-live-trastevere-22/242534"
-    },
-    {
         "title": "Ciao Discoteca ItalianaLanificioItalo DiscoSongwritingHits",
         "date": "TBA (SOON)",
         "location": "ROMA",
@@ -595,11 +532,46 @@
         "link": "https://xceed.me/en/roma/event/ciao-discoteca-italiana-11/254897"
     },
     {
+        "title": "Alcazar Comedy Club - Alcazar Live TrastevereAlcazar",
+        "date": "TBA (SOON)",
+        "location": "ROMA",
+        "image": "https://images.xceed.me/events/banners/alcazar-comedy-club-alcazar-live-trastevere-2-roma-xceed-be86.jpg?w=149&h=149&q=90&fm=auto",
+        "link": "https://xceed.me/en/roma/event/alcazar-comedy-club-alcazar-live-trastevere-22/242534"
+    },
+    {
         "title": "Magnolia · The Disco Express Soundsystem · Antonio vicario +1",
         "date": "Magnolia · The Disco Express Sounds",
         "location": "ROMA",
         "image": "https://images.xceed.me/events/banners/disco-express-1-roma-xceed-square-a5b2.png?w=149&h=149&q=90&fm=auto",
         "link": "https://xceed.me/en/roma/event/disco-express-1/254210"
+    },
+    {
+        "title": "Don't Tell Mama - Saturday 19 th DecemberTEATRO CENTRALE",
+        "date": "TBA (SOON)",
+        "location": "ROMA",
+        "image": "https://images.xceed.me/events/banners/dont-tell-mama-saturday-19-th-december-roma-xceed-72cd.png?w=149&h=149&q=90&fm=auto",
+        "link": "https://xceed.me/en/roma/event/dont-tell-mama-saturday-19-th-december/255642"
+    },
+    {
+        "title": "🎄 CHRISTMAS MARKET SAN LORENZO 🎄Palazzo - San Lorenzo",
+        "date": "🎄 CHRISTMAS MARKET SAN LORENZO 🎄",
+        "location": "ROMA",
+        "image": "https://images.xceed.me/events/banners/christmas-market-san-lorenzo-roma-xceed-square-db49.png?w=149&h=149&q=90&fm=auto",
+        "link": "https://xceed.me/en/roma/event/christmas-market-san-lorenzo/254591"
+    },
+    {
+        "title": "ZAFIRA",
+        "date": "TBA (SOON)",
+        "location": "ROMA",
+        "image": "https://images.xceed.me/events/banners/zafira-the-funky-royale-live-show-roma-xceed-square-7946.jpg?w=149&h=149&q=90&fm=auto",
+        "link": "https://xceed.me/en/roma/event/zafira-the-funky-royale-live-show/255993"
+    },
+    {
+        "title": "19.12.26 MEGABELLO @ 692 Secret Garden692 Secret GardenHitsPop",
+        "date": "TBA (SOON)",
+        "location": "ROMA",
+        "image": "https://images.xceed.me/events/banners/200626-megabello-692-secret-garden-roma-xceed-ae4d.jpg?w=149&h=149&q=90&fm=auto",
+        "link": "https://xceed.me/en/roma/event/191226-megabello-692-secret-garden/256181"
     },
     {
         "title": "BLOODY LOUIS",
@@ -637,34 +609,6 @@
         "link": "https://xceed.me/en/brussels/event/new-years-eve-44/253514"
     },
     {
-        "title": "BLOODY LOUIS",
-        "date": "TBA (SOON)",
-        "location": "BRUSSELS",
-        "image": "https://images.xceed.me/events/banners/lagui-showcase-brussels-xceed-square-86db.jpg?w=249&h=249&q=90&fm=auto",
-        "link": "https://xceed.me/en/brussels/event/lagui-showcase/254348"
-    },
-    {
-        "title": "BLOODY LOUIS",
-        "date": "RONISIA (SHOWCASE) + RONINB PARTY",
-        "location": "BRUSSELS",
-        "image": "https://images.xceed.me/events/banners/ronisia-showcase-roninb-party-brussels-xceed-square-dab7.jpg?w=249&h=249&q=90&fm=auto",
-        "link": "https://xceed.me/en/brussels/event/ronisia-showcase-roninb-party/251494"
-    },
-    {
-        "title": "BIRDY",
-        "date": "SAHARA X BIRDY BRUSSELS • SATURDAY ",
-        "location": "BRUSSELS",
-        "image": "https://images.xceed.me/events/banners/sahara-x-birdy-brussels-saturday-19-december-brussels-xceed-square-ea7f.png?w=249&h=249&q=90&fm=auto",
-        "link": "https://xceed.me/en/brussels/event/sahara-x-birdy-brussels-saturday-19-december/255743"
-    },
-    {
-        "title": "LIFT BRUSSELS",
-        "date": "TBA (SOON)",
-        "location": "BRUSSELS",
-        "image": "https://images.xceed.me/events/banners/bilouki-showcase-brussels-xceed-square-c5ba.jpg?w=249&h=249&q=90&fm=auto",
-        "link": "https://xceed.me/en/brussels/event/bilouki-showcase/256261"
-    },
-    {
         "title": "LIFT BRUSSELS",
         "date": "TBA (SOON)",
         "location": "BRUSSELS",
@@ -675,15 +619,22 @@
         "title": "BLOODY LOUIS",
         "date": "TBA (SOON)",
         "location": "BRUSSELS",
-        "image": "https://images.xceed.me/events/banners/gazo-freeze-corleone-showcase-brussels-xceed-square-3f76.jpg?w=249&h=249&q=90&fm=auto",
-        "link": "https://xceed.me/en/brussels/event/gazo-freeze-corleone-showcase/255724"
+        "image": "https://images.xceed.me/events/banners/lagui-showcase-brussels-xceed-square-86db.jpg?w=249&h=249&q=90&fm=auto",
+        "link": "https://xceed.me/en/brussels/event/lagui-showcase/254348"
     },
     {
         "title": "BIRDY",
-        "date": "TBA (SOON)",
+        "date": "SAHARA X BIRDY BRUSSELS • SATURDAY ",
         "location": "BRUSSELS",
-        "image": "https://images.xceed.me/events/banners/timal-show-case-x-fresh-sunday-brussels-xceed-square-1b84.png?w=249&h=249&q=90&fm=auto",
-        "link": "https://xceed.me/en/brussels/event/timal-show-case-x-fresh-sunday/256262"
+        "image": "https://images.xceed.me/events/banners/sahara-x-birdy-brussels-saturday-19-december-brussels-xceed-square-ea7f.png?w=249&h=249&q=90&fm=auto",
+        "link": "https://xceed.me/en/brussels/event/sahara-x-birdy-brussels-saturday-19-december/255743"
+    },
+    {
+        "title": "BLOODY LOUIS",
+        "date": "RONISIA (SHOWCASE) + RONINB PARTY",
+        "location": "BRUSSELS",
+        "image": "https://images.xceed.me/events/banners/ronisia-showcase-roninb-party-brussels-xceed-square-dab7.jpg?w=249&h=249&q=90&fm=auto",
+        "link": "https://xceed.me/en/brussels/event/ronisia-showcase-roninb-party/251494"
     },
     {
         "title": "Coco Brussels",
@@ -693,13 +644,6 @@
         "link": "https://xceed.me/en/brussels/event/nuit-blanche-old-school-vs-new-school-7/255008"
     },
     {
-        "title": "LIFT BRUSSELS",
-        "date": "TRENDY • NEW YEAR’S EVE • 31 DECEMB",
-        "location": "BRUSSELS",
-        "image": "https://images.xceed.me/events/banners/trendy-new-years-eve-31-december-2026-lift-brussels-brussels-xceed-square-3caf.jpg?w=249&h=249&q=90&fm=auto",
-        "link": "https://xceed.me/en/brussels/event/trendy-new-years-eve-31-december-2026-lift-brussels/256664"
-    },
-    {
         "title": "BLOODY LOUIS",
         "date": "TBA (SOON)",
         "location": "BRUSSELS",
@@ -707,18 +651,25 @@
         "link": "https://xceed.me/en/brussels/event/rio-sensation-21/255439"
     },
     {
-        "title": "Ratz Food Market",
-        "date": "Ratz Food Market",
+        "title": "BIRDY",
+        "date": "TBA (SOON)",
         "location": "BRUSSELS",
-        "image": "https://images.xceed.me/events/banners/the-take-brussels-vol-03-love-betrayal-brussels-xceed-square-2455.png?w=249&h=249&q=90&fm=auto",
-        "link": "https://xceed.me/en/brussels/event/the-take-brussels-vol-03-love-betrayal/251846"
+        "image": "https://images.xceed.me/events/banners/timal-show-case-x-fresh-sunday-brussels-xceed-square-1b84.png?w=249&h=249&q=90&fm=auto",
+        "link": "https://xceed.me/en/brussels/event/timal-show-case-x-fresh-sunday/256262"
     },
     {
-        "title": "Hotel Trendy",
-        "date": "WELCOME • HOTEL TRENDY • 17 DECEMBE",
+        "title": "BLOODY LOUIS",
+        "date": "TBA (SOON)",
         "location": "BRUSSELS",
-        "image": "https://images.xceed.me/events/banners/welcome-hotel-trendy-17-december-2026-brussels-xceed-square-a555.jpg?w=249&h=249&q=90&fm=auto",
-        "link": "https://xceed.me/en/brussels/event/welcome-hotel-trendy-17-december-2026/249746"
+        "image": "https://images.xceed.me/events/banners/gazo-freeze-corleone-showcase-brussels-xceed-square-3f76.jpg?w=249&h=249&q=90&fm=auto",
+        "link": "https://xceed.me/en/brussels/event/gazo-freeze-corleone-showcase/255724"
+    },
+    {
+        "title": "LIFT BRUSSELS",
+        "date": "TRENDY • NEW YEAR’S EVE • 31 DECEMB",
+        "location": "BRUSSELS",
+        "image": "https://images.xceed.me/events/banners/trendy-new-years-eve-31-december-2026-lift-brussels-brussels-xceed-square-3caf.jpg?w=249&h=249&q=90&fm=auto",
+        "link": "https://xceed.me/en/brussels/event/trendy-new-years-eve-31-december-2026-lift-brussels/256664"
     },
     {
         "title": "Studio 26",
@@ -728,18 +679,11 @@
         "link": "https://xceed.me/en/brussels/event/muse/255874"
     },
     {
-        "title": "Be Here Brussels",
-        "date": "TBA (SOON)",
+        "title": "Ratz Food Market",
+        "date": "Ratz Food Market",
         "location": "BRUSSELS",
-        "image": "https://images.xceed.me/events/banners/reveillon-2027-the-brazilian-new-year-eve-brussels-xceed-square-cd81.png?w=249&h=249&q=90&fm=auto",
-        "link": "https://xceed.me/en/brussels/event/reveillon-2027-the-brazilian-new-year-eve/250038"
-    },
-    {
-        "title": "BIRDY",
-        "date": "TBA (SOON)",
-        "location": "BRUSSELS",
-        "image": "https://images.xceed.me/events/banners/showcase-naps-xmas-party-brussels-xceed-square-3883.jpg?w=249&h=249&q=90&fm=auto",
-        "link": "https://xceed.me/en/brussels/event/showcase-naps-xmas-party/255990"
+        "image": "https://images.xceed.me/events/banners/the-take-brussels-vol-03-love-betrayal-brussels-xceed-square-2455.png?w=249&h=249&q=90&fm=auto",
+        "link": "https://xceed.me/en/brussels/event/the-take-brussels-vol-03-love-betrayal/251846"
     },
     {
         "title": "BLOODY LOUIS",
@@ -749,11 +693,32 @@
         "link": "https://xceed.me/en/brussels/event/niro-mous-k-double-showcase/256239"
     },
     {
+        "title": "LIFT BRUSSELS",
+        "date": "TBA (SOON)",
+        "location": "BRUSSELS",
+        "image": "https://images.xceed.me/events/banners/3robi-showcase-brussels-xceed-square-2347.jpg?w=249&h=249&q=90&fm=auto",
+        "link": "https://xceed.me/en/brussels/event/3robi-showcase/256788"
+    },
+    {
+        "title": "Be Here Brussels",
+        "date": "TBA (SOON)",
+        "location": "BRUSSELS",
+        "image": "https://images.xceed.me/events/banners/reveillon-2027-the-brazilian-new-year-eve-brussels-xceed-square-cd81.png?w=249&h=249&q=90&fm=auto",
+        "link": "https://xceed.me/en/brussels/event/reveillon-2027-the-brazilian-new-year-eve/250038"
+    },
+    {
         "title": "Scene Brussels",
         "date": "TBA (SOON)",
         "location": "BRUSSELS",
         "image": "https://images.xceed.me/events/banners/rumafriends-new-years-eve-1-brussels-xceed-square-16eb.jpg?w=249&h=249&q=90&fm=auto",
         "link": "https://xceed.me/en/brussels/event/rumafriends-new-years-eve-1/255609"
+    },
+    {
+        "title": "BIRDY",
+        "date": "TBA (SOON)",
+        "location": "BRUSSELS",
+        "image": "https://images.xceed.me/events/banners/showcase-naps-xmas-party-brussels-xceed-square-3883.jpg?w=249&h=249&q=90&fm=auto",
+        "link": "https://xceed.me/en/brussels/event/showcase-naps-xmas-party/255990"
     },
     {
         "title": "BIRDY",
@@ -768,6 +733,13 @@
         "location": "BRUSSELS",
         "image": "https://images.xceed.me/events/banners/coco-brussels-old-school-party-2-brussels-xceed-square-82eb.png?w=249&h=249&q=90&fm=auto",
         "link": "https://xceed.me/en/brussels/event/coco-brussels-old-school-party-2/256244"
+    },
+    {
+        "title": "LIFT BRUSSELS",
+        "date": "TBA (SOON)",
+        "location": "BRUSSELS",
+        "image": "https://images.xceed.me/events/banners/ya-levis-showcase-brussels-xceed-square-9728.jpg?w=249&h=249&q=90&fm=auto",
+        "link": "https://xceed.me/en/brussels/event/ya-levis-showcase/256676"
     },
     {
         "title": "Celia  · YOUNG FRESH · Jaymad",
@@ -817,13 +789,6 @@
         "location": "BRUSSELS",
         "image": "https://images.xceed.me/events/banners/lapremice-fake-new-year-bloodylouis-sat2610-brussels-xceed-square-0fa0.png?w=149&h=149&q=90&fm=auto",
         "link": "https://xceed.me/en/brussels/event/lapremice-fake-new-year-bloodylouis-sat2612/254580"
-    },
-    {
-        "title": "YA LEVIS",
-        "date": "TBA (SOON)",
-        "location": "BRUSSELS",
-        "image": "https://images.xceed.me/events/banners/ya-levis-showcase-brussels-xceed-square-9728.jpg?w=149&h=149&q=90&fm=auto",
-        "link": "https://xceed.me/en/brussels/event/ya-levis-showcase/256676"
     },
     {
         "title": "Celia · Masterdream · PRINSKI +1",
@@ -945,18 +910,18 @@
         "link": "https://xceed.me/en/hamburg/event/secret-garden-7/251523"
     },
     {
-        "title": "MS Stubnitz",
-        "date": "TBA (SOON)",
-        "location": "HAMBURG",
-        "image": "https://images.xceed.me/events/banners/kinky-galore-summer-edition-hamburg-1-hamburg-xceed-f7c5.png?w=249&h=249&q=90&fm=auto",
-        "link": "https://xceed.me/en/hamburg/event/kinky-galore-summer-edition-hamburg-1/243737"
-    },
-    {
         "title": "PAL",
         "date": "TBA (SOON)",
         "location": "HAMBURG",
         "image": "https://images.xceed.me/events/banners/first-entcounters-2612-hamburg-xceed-square-a198.png?w=249&h=249&q=90&fm=auto",
         "link": "https://xceed.me/en/hamburg/event/pal-first-encounters-2612/255704"
+    },
+    {
+        "title": "MS Stubnitz",
+        "date": "TBA (SOON)",
+        "location": "HAMBURG",
+        "image": "https://images.xceed.me/events/banners/kinky-galore-summer-edition-hamburg-1-hamburg-xceed-f7c5.png?w=249&h=249&q=90&fm=auto",
+        "link": "https://xceed.me/en/hamburg/event/kinky-galore-summer-edition-hamburg-1/243737"
     },
     {
         "title": "Seehaus",
@@ -995,17 +960,17 @@
     },
     {
         "title": "Uebel & Gefährlich",
-        "date": "Sat 6 Mar, 11:59pm",
-        "location": "HAMBURG",
-        "image": "https://images.xceed.me/events/banners/ver-pres-alarico-b2b-kenji-hina-all-night-long-hamburg-xceed-square-cbd0.png?w=249&h=249&q=90&fm=auto",
-        "link": "https://xceed.me/en/hamburg/event/ver-pres-alarico-b2b-kenji-hina-all-night-long/253244"
-    },
-    {
-        "title": "Uebel & Gefährlich",
         "date": "TBA (SOON)",
         "location": "HAMBURG",
         "image": "https://images.xceed.me/events/banners/mika-heggemann-and-more-hamburg-xceed-square-017d.png?w=249&h=249&q=90&fm=auto",
         "link": "https://xceed.me/en/hamburg/event/mika-heggemann-and-more/253225"
+    },
+    {
+        "title": "Uebel & Gefährlich",
+        "date": "Sat 6 Mar, 11:59pm",
+        "location": "HAMBURG",
+        "image": "https://images.xceed.me/events/banners/ver-pres-alarico-b2b-kenji-hina-all-night-long-hamburg-xceed-square-cbd0.png?w=249&h=249&q=90&fm=auto",
+        "link": "https://xceed.me/en/hamburg/event/ver-pres-alarico-b2b-kenji-hina-all-night-long/253244"
     },
     {
         "title": "MS Stubnitz",
@@ -1013,13 +978,6 @@
         "location": "HAMBURG",
         "image": "https://images.xceed.me/events/banners/kinky-galore-summer-edition-hamburg-hamburg-xceed-88b7.png?w=249&h=249&q=90&fm=auto",
         "link": "https://xceed.me/en/hamburg/event/kinky-galore-summer-edition-hamburg/243734"
-    },
-    {
-        "title": "LIVExmas music bingo & bar night by dear worldPALLAS",
-        "date": "TBA (SOON)",
-        "location": "HAMBURG",
-        "image": "https://images.xceed.me/events/banners/xmas-music-bingo-bar-night-by-dear-world-1-hamburg-xceed-square-49fe.png?w=149&h=149&q=90&fm=auto",
-        "link": "https://xceed.me/en/hamburg/event/xmas-music-bingo-bar-night-by-dear-world-1/256141"
     },
     {
         "title": "Reto · tom sass · MIKA +2",
@@ -1153,6 +1111,13 @@
         "location": "LONDON",
         "image": "https://images.xceed.me/events/banners/nueva-soul-boxing-day-affair-london-xceed-square-02f6.jpg?w=249&h=249&q=90&fm=auto",
         "link": "https://xceed.me/en/london/event/nueva-soul-boxing-day-affair/251139"
+    },
+    {
+        "title": "Thu 31 Dec, 9:00pmNYE: Archie Hamilton, bullet tooth, Dr BananaE1",
+        "date": "TBA (SOON)",
+        "location": "LONDON",
+        "image": "https://images.xceed.me/events/banners/nye-archie-hamilton-bullet-tooth-dr-banana-london-xceed-square-a1d1.jpg?w=249&h=249&q=90&fm=auto",
+        "link": "https://xceed.me/en/london/event/nye-archie-hamilton-bullet-tooth-dr-banana/256892"
     },
     {
         "title": "Fri 26 Jun, 5:00pm",
