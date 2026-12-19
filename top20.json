@@ -7,26 +7,26 @@
     },
     {
         "rank": 2,
-        "artist": "&Friends",
-        "title": "Sean Paul, &Friends - Get Busy (Club Mix)",
-        "play_count": 27
-    },
-    {
-        "rank": 3,
         "artist": "Can Ates",
         "title": "Shake Up The Drums (Extended Mix)",
         "play_count": 27
     },
     {
+        "rank": 3,
+        "artist": "&Friends",
+        "title": "Sean Paul, &Friends - Get Busy (Club Mix)",
+        "play_count": 27
+    },
+    {
         "rank": 4,
-        "artist": "Kamafro",
-        "title": "Stayin Alive",
-        "play_count": 26
+        "artist": "Francis Mercier, Mark Borino",
+        "title": "All My Life (VIP Mix)",
+        "play_count": 25
     },
     {
         "rank": 5,
-        "artist": "Francis Mercier, Mark Borino",
-        "title": "All My Life (VIP Mix)",
+        "artist": "Ajna (BE)",
+        "title": "Forest",
         "play_count": 25
     },
     {
@@ -37,8 +37,8 @@
     },
     {
         "rank": 7,
-        "artist": "Ajna (BE)",
-        "title": "Forest",
+        "artist": "Kamafro",
+        "title": "Stayin Alive",
         "play_count": 25
     },
     {
@@ -49,20 +49,20 @@
     },
     {
         "rank": 9,
+        "artist": "Batu (TR)",
+        "title": "Safe Return (Original Mix)",
+        "play_count": 24
+    },
+    {
+        "rank": 10,
         "artist": "Hugel, Ultra Naté",
         "title": "Free (You Got To Live) (Extended Mix)",
         "play_count": 24
     },
     {
-        "rank": 10,
+        "rank": 11,
         "artist": "Pablo Fierro",
         "title": "Ay Buya",
-        "play_count": 24
-    },
-    {
-        "rank": 11,
-        "artist": "Batu (TR)",
-        "title": "Safe Return (Original Mix)",
         "play_count": 24
     },
     {
@@ -97,26 +97,26 @@
     },
     {
         "rank": 17,
+        "artist": "Sunset Afrø",
+        "title": "Berin, DJ Purple, KIDY, Yalla Habebe - Guess Who's Back (Original Mix) [AFRO HOUSE] (July 2026)",
+        "play_count": 21
+    },
+    {
+        "rank": 18,
+        "artist": "MANU BS, Moree MK, Roland Clark",
+        "title": "Girls Dance (Extended Mix)",
+        "play_count": 21
+    },
+    {
+        "rank": 19,
         "artist": "Ede, Ape Drums, Deniz Tekin (TR), Rome Fortune, DESIREE",
         "title": "2 This",
         "play_count": 21
     },
     {
-        "rank": 18,
-        "artist": "Yoshitoshirecordings",
-        "title": "HAFT & Peyman S - Echoes In The Dark",
-        "play_count": 21
-    },
-    {
-        "rank": 19,
+        "rank": 20,
         "artist": "Black Hole Recordings",
         "title": "BT Ft. Jan Johnston - Mercury & Solace (Sasha Remix)",
-        "play_count": 21
-    },
-    {
-        "rank": 20,
-        "artist": "Jaydee (DE)",
-        "title": "Haunted (Extended Mix)",
         "play_count": 21
     }
 ]
