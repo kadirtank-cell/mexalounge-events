@@ -1,5 +1,30 @@
 [
     {
+        "artist": "Argy",
+        "title": "Control",
+        "time": "2026-12-19 07:03:00"
+    },
+    {
+        "artist": "Durante, Emi Galván",
+        "title": "Durante & Emi Galvan - Lunar Circuit",
+        "time": "2026-12-19 06:58:06"
+    },
+    {
+        "artist": "Motor City Squad, Nikko Mad, Adrian Ayerbe Chueca",
+        "title": "When I'm In Love",
+        "time": "2026-12-19 06:56:21"
+    },
+    {
+        "artist": "Lizzo",
+        "title": "About Damn Time",
+        "time": "2026-12-19 06:53:16"
+    },
+    {
+        "artist": "Zigala, Alejandro Gabriel Seoane",
+        "title": "Red Night",
+        "time": "2026-12-19 06:51:14"
+    },
+    {
         "artist": "Stixx",
         "title": "Stixx & Kabza De Small - Cloud 9 (Official Audio)",
         "time": "2026-12-19 06:45:00"
@@ -23,30 +48,5 @@
         "artist": "Eli Kazah, Alejandro Gabriel Seoane",
         "title": "Flair",
         "time": "2026-12-19 06:32:24"
-    },
-    {
-        "artist": "Housenick",
-        "title": "Upside Down (Original Mix)",
-        "time": "2026-12-19 06:27:52"
-    },
-    {
-        "artist": "Illusionize, Ashibah, Sarah Finne Christensen, Sarah Finne Christensen, Nikoline Finne Christensen",
-        "title": "Intentions",
-        "time": "2026-12-19 06:23:54"
-    },
-    {
-        "artist": "Elderbrook; Emmit Fenn",
-        "title": "I’Ll Find My Way To You",
-        "time": "2026-12-19 06:19:37"
-    },
-    {
-        "artist": "Deeperise; Madrigal",
-        "title": "Seni Dert Etmeler",
-        "time": "2026-12-19 06:15:48"
-    },
-    {
-        "artist": "Mahmut Orhan, Deeperise",
-        "title": "It's Time Tonight (Tosel & Hale Remix)",
-        "time": "2026-12-19 06:09:24"
     }
 ]
