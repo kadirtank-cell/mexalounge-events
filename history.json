@@ -1,5 +1,20 @@
 [
     {
+        "artist": "Kevin De Vries",
+        "title": "Dance With Me",
+        "time": "2026-12-20 18:34:25"
+    },
+    {
+        "artist": "Anjunadeep",
+        "title": "Ezequiel Arias & Durante - Prisma (From Anjunadeep Malta 2025)",
+        "time": "2026-12-20 18:28:07"
+    },
+    {
+        "artist": "Aio",
+        "title": "The Summit",
+        "time": "2026-12-20 18:21:40"
+    },
+    {
         "artist": "Andrey Exx, Turaniqa",
         "title": "Be Good To Me (Extended Mix)",
         "time": "2026-12-20 18:16:06"
@@ -33,20 +48,5 @@
         "artist": "Kyparis, Paul Anthonee, Contave",
         "title": "Hit The Core",
         "time": "2026-12-20 17:40:49"
-    },
-    {
-        "artist": "8Bit Records",
-        "title": "Gorge - Veamos",
-        "time": "2026-12-20 17:33:38"
-    },
-    {
-        "artist": "Tiësto;  Tears For Fears;  NIIKO X SWAE;  GUDFELLA",
-        "title": "Rule The World (Everybody)",
-        "time": "2026-12-20 17:30:48"
-    },
-    {
-        "artist": "Eelke Kleijn",
-        "title": "Time Machine",
-        "time": "2026-12-20 17:25:22"
     }
 ]
