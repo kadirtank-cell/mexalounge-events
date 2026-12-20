@@ -19,8 +19,8 @@
     },
     {
         "rank": 4,
-        "artist": "Aaron Sevilla, Afrodise Music",
-        "title": "Afrohouse / @Aaronsevilla @Theolivergil - Desenchante",
+        "artist": "Ajna (BE)",
+        "title": "Forest",
         "play_count": 24
     },
     {
@@ -31,14 +31,14 @@
     },
     {
         "rank": 6,
-        "artist": "Ajna (BE)",
-        "title": "Forest",
+        "artist": "The Sacred Tribe",
+        "title": "Francis Mercier, Mahmut Orhan - Sadete (Extended Mix) - #Afrohouse #Thesacredtribe",
         "play_count": 24
     },
     {
         "rank": 7,
-        "artist": "The Sacred Tribe",
-        "title": "Francis Mercier, Mahmut Orhan - Sadete (Extended Mix) - #Afrohouse #Thesacredtribe",
+        "artist": "Aaron Sevilla, Afrodise Music",
+        "title": "Afrohouse / @Aaronsevilla @Theolivergil - Desenchante",
         "play_count": 24
     },
     {
@@ -61,20 +61,20 @@
     },
     {
         "rank": 11,
+        "artist": "Batu (TR)",
+        "title": "Safe Return (Original Mix)",
+        "play_count": 22
+    },
+    {
+        "rank": 12,
         "artist": "MASKØFF",
         "title": "CONTROLLER (Extended Mix)",
         "play_count": 22
     },
     {
-        "rank": 12,
+        "rank": 13,
         "artist": "Marika (IT), I Hate Milk",
         "title": "Dust On My Shoes",
-        "play_count": 22
-    },
-    {
-        "rank": 13,
-        "artist": "Batu (TR)",
-        "title": "Safe Return (Original Mix)",
         "play_count": 22
     },
     {
@@ -91,32 +91,32 @@
     },
     {
         "rank": 16,
-        "artist": "Vibey Deep House Music, El Chino Ramos",
-        "title": "Shimza, AR:CO & Kasango - Fire Fire (Extended Mix) (Afro House)",
-        "play_count": 21
-    },
-    {
-        "rank": 17,
         "artist": "BATU (TR), CVALM, Batu Yalcinbayir, Mikkel Emil Joergensen",
         "title": "So Loud",
         "play_count": 21
     },
     {
-        "rank": 18,
-        "artist": "Jaydee (DE)",
-        "title": "Haunted (Extended Mix)",
-        "play_count": 20
+        "rank": 17,
+        "artist": "Vibey Deep House Music, El Chino Ramos",
+        "title": "Shimza, AR:CO & Kasango - Fire Fire (Extended Mix) (Afro House)",
+        "play_count": 21
     },
     {
-        "rank": 19,
+        "rank": 18,
         "artist": "Polo, Agustín Ficarra",
         "title": "Herengracht",
         "play_count": 20
     },
     {
-        "rank": 20,
+        "rank": 19,
         "artist": "David Vendetta-Braek For Love",
         "title": "BREAK FOR LOVE",
+        "play_count": 20
+    },
+    {
+        "rank": 20,
+        "artist": "Black Hole Recordings",
+        "title": "BT Ft. Jan Johnston - Mercury & Solace (Sasha Remix)",
         "play_count": 20
     }
 ]
