@@ -19,8 +19,8 @@
     },
     {
         "rank": 4,
-        "artist": "Ajna (BE)",
-        "title": "Forest",
+        "artist": "Francis Mercier, Mark Borino",
+        "title": "All My Life (VIP Mix)",
         "play_count": 25
     },
     {
@@ -31,38 +31,38 @@
     },
     {
         "rank": 6,
-        "artist": "Francis Mercier, Mark Borino",
-        "title": "All My Life (VIP Mix)",
+        "artist": "Ajna (BE)",
+        "title": "Forest",
         "play_count": 25
     },
     {
         "rank": 7,
+        "artist": "The Sacred Tribe",
+        "title": "Francis Mercier, Mahmut Orhan - Sadete (Extended Mix) - #Afrohouse #Thesacredtribe",
+        "play_count": 24
+    },
+    {
+        "rank": 8,
         "artist": "Hugel, Ultra Naté",
         "title": "Free (You Got To Live) (Extended Mix)",
         "play_count": 24
     },
     {
-        "rank": 8,
-        "artist": "Pablo Fierro",
-        "title": "Ay Buya",
-        "play_count": 24
-    },
-    {
         "rank": 9,
-        "artist": "Aaron Sevilla, Afrodise Music",
-        "title": "Afrohouse / @Aaronsevilla @Theolivergil - Desenchante",
-        "play_count": 24
-    },
-    {
-        "rank": 10,
         "artist": "Batu (TR)",
         "title": "Safe Return (Original Mix)",
         "play_count": 24
     },
     {
+        "rank": 10,
+        "artist": "Pablo Fierro",
+        "title": "Ay Buya",
+        "play_count": 24
+    },
+    {
         "rank": 11,
-        "artist": "The Sacred Tribe",
-        "title": "Francis Mercier, Mahmut Orhan - Sadete (Extended Mix) - #Afrohouse #Thesacredtribe",
+        "artist": "Aaron Sevilla, Afrodise Music",
+        "title": "Afrohouse / @Aaronsevilla @Theolivergil - Desenchante",
         "play_count": 24
     },
     {
@@ -79,20 +79,20 @@
     },
     {
         "rank": 14,
-        "artist": "MASKØFF",
-        "title": "CONTROLLER (Extended Mix)",
-        "play_count": 22
-    },
-    {
-        "rank": 15,
         "artist": "Vibey Deep House Music, El Chino Ramos",
         "title": "Shimza, AR:CO & Kasango - Fire Fire (Extended Mix) (Afro House)",
         "play_count": 22
     },
     {
+        "rank": 15,
+        "artist": "MASKØFF",
+        "title": "CONTROLLER (Extended Mix)",
+        "play_count": 22
+    },
+    {
         "rank": 16,
-        "artist": "Sunset Afrø",
-        "title": "Berin, DJ Purple, KIDY, Yalla Habebe - Guess Who's Back (Original Mix) [AFRO HOUSE] (July 2026)",
+        "artist": "Can Ates",
+        "title": "Just A Beat",
         "play_count": 21
     },
     {
@@ -103,8 +103,8 @@
     },
     {
         "rank": 18,
-        "artist": "Can Ates",
-        "title": "Just A Beat",
+        "artist": "BATU (TR), CVALM, Batu Yalcinbayir, Mikkel Emil Joergensen",
+        "title": "So Loud",
         "play_count": 21
     },
     {
@@ -115,8 +115,8 @@
     },
     {
         "rank": 20,
-        "artist": "BATU (TR), CVALM, Batu Yalcinbayir, Mikkel Emil Joergensen",
-        "title": "So Loud",
+        "artist": "Ede, Ape Drums, Deniz Tekin (TR), Rome Fortune, DESIREE",
+        "title": "2 This",
         "play_count": 21
     }
 ]
