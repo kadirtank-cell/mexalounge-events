@@ -1,5 +1,20 @@
 [
     {
+        "artist": "YABANCI",
+        "title": "GRAMOPHONEDZIE – WHY DON’T YOU",
+        "time": "2026-12-21 05:35:34"
+    },
+    {
+        "artist": "Space Afro, Monsoon, Dan Hammond",
+        "title": "I Told You",
+        "time": "2026-12-21 05:33:20"
+    },
+    {
+        "artist": "Maddix",
+        "title": "Maddix, Olly James & Hannah Laing - Transmission",
+        "time": "2026-12-21 05:30:15"
+    },
+    {
         "artist": "Guy J",
         "title": "Rise",
         "time": "2026-12-21 05:21:51"
@@ -33,20 +48,5 @@
         "artist": "Crazibiza, House Of Prayers",
         "title": "Fresh (House Of Prayers Poolside Edit)",
         "time": "2026-12-21 04:49:47"
-    },
-    {
-        "artist": "Luçïd (Paris)",
-        "title": "Fait Vriller",
-        "time": "2026-12-21 04:43:18"
-    },
-    {
-        "artist": "Coldharbour Recordings, Daxson",
-        "title": "Daxson - Amber Horizon (In Search Of Sunrise Mix)",
-        "time": "2026-12-21 04:40:04"
-    },
-    {
-        "artist": "Fordal, Zuccasam",
-        "title": "Cyber Lights (Zuccasam Remix)",
-        "time": "2026-12-21 04:31:17"
     }
 ]
