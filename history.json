@@ -1,5 +1,20 @@
 [
     {
+        "artist": "Sam Shure",
+        "title": "Regency",
+        "time": "2026-12-22 13:06:54"
+    },
+    {
+        "artist": "Estiva",
+        "title": "Cometa",
+        "time": "2026-12-22 13:02:38"
+    },
+    {
+        "artist": "Halcyonastic",
+        "title": "Halcyonastic",
+        "time": "2026-12-22 12:54:42"
+    },
+    {
         "artist": "Dawn Patrol Records, Ginton, Bhaskar",
         "title": "Maz, Antdot, Ginton, Bhaskar - Jolie Fille (Bhaskar Remix) (Feat. Layefa)",
         "time": "2026-12-22 12:48:57"
@@ -33,20 +48,5 @@
         "artist": "Nari",
         "title": "What Is Love",
         "time": "2026-12-22 12:15:18"
-    },
-    {
-        "artist": "İmdat Beşikçi-Acid Of istanbul",
-        "title": "İmdat Beşikçi-Acid Of Istanbul",
-        "time": "2026-12-22 12:12:07"
-    },
-    {
-        "artist": "YABANCI",
-        "title": "DAVID GUETTA – MEMORIES",
-        "time": "2026-12-22 12:08:40"
-    },
-    {
-        "artist": "Black Hole Recordings",
-        "title": "Driftmoon X Xijaro & Pitch - Rise Again",
-        "time": "2026-12-22 12:04:45"
     }
 ]
