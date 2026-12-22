@@ -1,5 +1,20 @@
 [
     {
+        "artist": "Guido Meyer",
+        "title": "Shodo",
+        "time": "2026-12-22 06:32:31"
+    },
+    {
+        "artist": "Deeperise; Madrigal",
+        "title": "Seni Dert Etmeler",
+        "time": "2026-12-22 06:29:14"
+    },
+    {
+        "artist": "Mahmut Orhan, Deeperise",
+        "title": "It's Time Tonight (Tosel & Hale Remix)",
+        "time": "2026-12-22 06:22:50"
+    },
+    {
         "artist": "Ten Walls",
         "title": "Cadencia",
         "time": "2026-12-22 06:16:27"
@@ -33,20 +48,5 @@
         "artist": "Ronan, Ronan Portela",
         "title": "Night Piano",
         "time": "2026-12-22 05:51:14"
-    },
-    {
-        "artist": "Tuğba Yurt, Tuğba Yurt, Ersay Üner, Ersay Üner",
-        "title": "Benim O (Remix)",
-        "time": "2026-12-22 05:48:13"
-    },
-    {
-        "artist": "Nelly Furtado",
-        "title": "Say It Right",
-        "time": "2026-12-22 05:44:36"
-    },
-    {
-        "artist": "Geom",
-        "title": "Lost Paradise (Housenick Remix)",
-        "time": "2026-12-22 05:38:17"
     }
 ]
