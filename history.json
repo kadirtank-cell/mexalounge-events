@@ -1,5 +1,15 @@
 [
     {
+        "artist": "D.O.T",
+        "title": "Dark Side",
+        "time": "2026-12-22 19:51:05"
+    },
+    {
+        "artist": "8Bit Records",
+        "title": "Gorge - Veamos",
+        "time": "2026-12-22 19:44:26"
+    },
+    {
         "artist": "The Old Guys",
         "title": "Reborn",
         "time": "2026-12-22 19:37:22"
@@ -38,15 +48,5 @@
         "artist": "Artywell",
         "title": "Go Fking Go",
         "time": "2026-12-22 19:01:30"
-    },
-    {
-        "artist": "Porat",
-        "title": "Lithium",
-        "time": "2026-12-22 18:53:38"
-    },
-    {
-        "artist": "Huminal",
-        "title": "Guardian",
-        "time": "2026-12-22 18:50:13"
     }
 ]
