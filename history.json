@@ -1,5 +1,15 @@
 [
     {
+        "artist": "Mr.Planteur",
+        "title": "Ancestrale Fury",
+        "time": "2026-12-22 19:06:00"
+    },
+    {
+        "artist": "Artywell",
+        "title": "Go Fking Go",
+        "time": "2026-12-22 19:01:30"
+    },
+    {
         "artist": "Porat",
         "title": "Lithium",
         "time": "2026-12-22 18:53:38"
@@ -38,15 +48,5 @@
         "artist": "Elegie & Osan",
         "title": "We Missing",
         "time": "2026-12-22 18:15:06"
-    },
-    {
-        "artist": "David Vendetta-Braek For Love",
-        "title": "BREAK FOR LOVE",
-        "time": "2026-12-22 18:05:38"
-    },
-    {
-        "artist": "Pablo Say, Viv Castle, David Lesal",
-        "title": "Weekend",
-        "time": "2026-12-22 18:02:52"
     }
 ]
