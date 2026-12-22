@@ -1,5 +1,15 @@
 [
     {
+        "artist": "YOTTO",
+        "title": "Nova",
+        "time": "2026-12-22 08:17:16"
+    },
+    {
+        "artist": "Guy J",
+        "title": "Rise",
+        "time": "2026-12-22 08:08:52"
+    },
+    {
         "artist": "John Summit, Venbee",
         "title": "Palm Of My Hands",
         "time": "2026-12-22 08:04:16"
@@ -38,15 +48,5 @@
         "artist": "Weekend Heroes, Moii",
         "title": "Take Control",
         "time": "2026-12-22 07:30:32"
-    },
-    {
-        "artist": "AKIN K, Paul Boychev",
-        "title": "The Moment",
-        "time": "2026-12-22 07:23:14"
-    },
-    {
-        "artist": "Motor City Squad, Nikko Mad, Adrian Ayerbe Chueca",
-        "title": "When I'm In Love",
-        "time": "2026-12-22 07:21:30"
     }
 ]
