@@ -3,7 +3,7 @@
         "rank": 1,
         "artist": "CHICK FLOWERS",
         "title": "Sing It Back (Elektro Club Mix)",
-        "play_count": 33
+        "play_count": 32
     },
     {
         "rank": 2,
@@ -19,20 +19,20 @@
     },
     {
         "rank": 4,
-        "artist": "Aaron Sevilla, Afrodise Music",
-        "title": "Afrohouse / @Aaronsevilla @Theolivergil - Desenchante",
-        "play_count": 23
-    },
-    {
-        "rank": 5,
         "artist": "The Sacred Tribe",
         "title": "Francis Mercier, Mahmut Orhan - Sadete (Extended Mix) - #Afrohouse #Thesacredtribe",
         "play_count": 23
     },
     {
-        "rank": 6,
+        "rank": 5,
         "artist": "Kamafro",
         "title": "Stayin Alive",
+        "play_count": 23
+    },
+    {
+        "rank": 6,
+        "artist": "Aaron Sevilla, Afrodise Music",
+        "title": "Afrohouse / @Aaronsevilla @Theolivergil - Desenchante",
         "play_count": 23
     },
     {
@@ -49,32 +49,32 @@
     },
     {
         "rank": 9,
-        "artist": "Pablo Fierro",
-        "title": "Ay Buya",
-        "play_count": 22
-    },
-    {
-        "rank": 10,
         "artist": "Hugel, Ultra Naté",
         "title": "Free (You Got To Live) (Extended Mix)",
         "play_count": 22
     },
     {
+        "rank": 10,
+        "artist": "Pablo Fierro",
+        "title": "Ay Buya",
+        "play_count": 22
+    },
+    {
         "rank": 11,
+        "artist": "Batu (TR)",
+        "title": "Safe Return (Original Mix)",
+        "play_count": 21
+    },
+    {
+        "rank": 12,
         "artist": "Deepprogvibes (Deep And Progressive House)",
         "title": "Four Candles & Kabi (AR) - Sofa Surfing (Original Mix) [Progressive House]",
         "play_count": 21
     },
     {
-        "rank": 12,
-        "artist": "Vibey Deep House Music, El Chino Ramos",
-        "title": "Shimza, AR:CO & Kasango - Fire Fire (Extended Mix) (Afro House)",
-        "play_count": 21
-    },
-    {
         "rank": 13,
-        "artist": "Ten Walls",
-        "title": "Cadencia",
+        "artist": "Thω_Tσε75",
+        "title": "Luke Hunter, Frankie M - Dive On (Jerome Isma Ae Extended Remix)",
         "play_count": 21
     },
     {
@@ -85,38 +85,38 @@
     },
     {
         "rank": 15,
-        "artist": "Thω_Tσε75",
-        "title": "Luke Hunter, Frankie M - Dive On (Jerome Isma Ae Extended Remix)",
+        "artist": "Vibey Deep House Music, El Chino Ramos",
+        "title": "Shimza, AR:CO & Kasango - Fire Fire (Extended Mix) (Afro House)",
         "play_count": 21
     },
     {
         "rank": 16,
-        "artist": "Batu (TR)",
-        "title": "Safe Return (Original Mix)",
+        "artist": "Ten Walls",
+        "title": "Cadencia",
         "play_count": 21
     },
     {
         "rank": 17,
-        "artist": "Ede, Ape Drums, Deniz Tekin (TR), Rome Fortune, DESIREE",
-        "title": "2 This",
+        "artist": "Sunset Afrø",
+        "title": "Berin, DJ Purple, KIDY, Yalla Habebe - Guess Who's Back (Original Mix) [AFRO HOUSE] (July 2026)",
         "play_count": 20
     },
     {
         "rank": 18,
-        "artist": "Ceci Fierce",
-        "title": "Flames Of Fall",
+        "artist": "Frankie Vertigo, Aman Anand, Gai Barone",
+        "title": "Can't Stop (Gai Barone Extended Remix)",
         "play_count": 20
     },
     {
         "rank": 19,
-        "artist": "Dumitrescu",
-        "title": "Sitting In The Sun (Walking In The Rain)",
+        "artist": "Polo, Agustín Ficarra",
+        "title": "Herengracht",
         "play_count": 20
     },
     {
         "rank": 20,
-        "artist": "Polo, Agustín Ficarra",
-        "title": "Herengracht",
+        "artist": "Ede, Ape Drums, Deniz Tekin (TR), Rome Fortune, DESIREE",
+        "title": "2 This",
         "play_count": 20
     }
 ]
