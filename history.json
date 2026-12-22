@@ -1,5 +1,20 @@
 [
     {
+        "artist": "David Guetta & Alphaville & Ava Max",
+        "title": "Forever Young (Extended Mix)",
+        "time": "2026-12-22 14:19:53"
+    },
+    {
+        "artist": "Fractal Disorder",
+        "title": "Rise Again",
+        "time": "2026-12-22 14:12:58"
+    },
+    {
+        "artist": "Ruben De Ronde, Statement! Music",
+        "title": "Ruben De Ronde & TRYAD - Doubts (NEW SINGLE!)",
+        "time": "2026-12-22 14:09:28"
+    },
+    {
         "artist": "Teddy Swims",
         "title": "Bad Dreams (HUGEL Remix)",
         "time": "2026-12-22 14:06:30"
@@ -33,20 +48,5 @@
         "artist": "Ruben Karapetyan",
         "title": "Cycling Through Amsterdam",
         "time": "2026-12-22 13:28:50"
-    },
-    {
-        "artist": "&Friends",
-        "title": "Sean Paul, &Friends - Get Busy (Club Mix)",
-        "time": "2026-12-22 13:25:13"
-    },
-    {
-        "artist": "Empire Of The Sun",
-        "title": "Empire Of The Sun, BLOND:ISH - Walking On A Dream (BLOND:ISH Remix / Official Audio)",
-        "time": "2026-12-22 13:22:03"
-    },
-    {
-        "artist": "R3HAB, A Touch Of Class",
-        "title": "All Around The World (La La La)",
-        "time": "2026-12-22 13:19:37"
     }
 ]
