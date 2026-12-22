@@ -1,5 +1,15 @@
 [
     {
+        "artist": "Andrea Raffa",
+        "title": "Swift",
+        "time": "2026-12-22 21:06:29"
+    },
+    {
+        "artist": "Guy J",
+        "title": "Roy Rosenfeld - New Life",
+        "time": "2026-12-22 20:58:14"
+    },
+    {
         "artist": "Andrea Oliva",
         "title": "Neon Hearts",
         "time": "2026-12-22 20:52:12"
@@ -38,15 +48,5 @@
         "artist": "Core Resonate",
         "title": "Death And Destruction",
         "time": "2026-12-22 20:12:01"
-    },
-    {
-        "artist": "Juan Buitrago",
-        "title": "Forever Mover",
-        "time": "2026-12-22 20:04:09"
-    },
-    {
-        "artist": "Agents Of Time, Miss Monique",
-        "title": "Rajada",
-        "time": "2026-12-22 19:57:34"
     }
 ]
