@@ -1,5 +1,20 @@
 [
     {
+        "artist": "Durante, Emi Galván",
+        "title": "Durante & Emi Galvan - Lunar Circuit",
+        "time": "2026-12-23 17:15:04"
+    },
+    {
+        "artist": "Eli Brown, Pan-Pot",
+        "title": "Coming In Heavy",
+        "time": "2026-12-23 17:11:18"
+    },
+    {
+        "artist": "Brunello",
+        "title": "Ghost Dance",
+        "time": "2026-12-23 17:05:09"
+    },
+    {
         "artist": "Redspace, NIQLA",
         "title": "Calling All The Freaks",
         "time": "2026-12-23 16:57:24"
@@ -33,20 +48,5 @@
         "artist": "Estiva",
         "title": "Cometa",
         "time": "2026-12-23 16:32:46"
-    },
-    {
-        "artist": "DJLOLOC",
-        "title": "Patrick Scuro & Poly Powder - The Void (Extended Mix)",
-        "time": "2026-12-23 16:27:08"
-    },
-    {
-        "artist": "ARTBAT, Armin Van Buuren",
-        "title": "Take Off (Extended Mix)",
-        "time": "2026-12-23 16:21:17"
-    },
-    {
-        "artist": "Ruben Karapetyan",
-        "title": "Cycling Through Amsterdam",
-        "time": "2026-12-23 16:14:07"
     }
 ]
