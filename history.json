@@ -1,5 +1,15 @@
 [
     {
+        "artist": "Nelayan",
+        "title": "Titan (Original Mix)",
+        "time": "2026-12-24 21:28:06"
+    },
+    {
+        "artist": "Guy J",
+        "title": "Fauxplay & Anthony Pappa - Forever Seeking (Simon Vuarambon Remix)",
+        "time": "2026-12-24 21:20:02"
+    },
+    {
         "artist": "Monolink",
         "title": "Return To Oz (ARTBAT Remix)",
         "time": "2026-12-24 21:11:33"
@@ -38,15 +48,5 @@
         "artist": "ATLANTE (FR), Romain Say",
         "title": "The White Lotus",
         "time": "2026-12-24 20:38:20"
-    },
-    {
-        "artist": "Max Wexem",
-        "title": "Flourish",
-        "time": "2026-12-24 20:34:30"
-    },
-    {
-        "artist": "ARTBAT, JOA",
-        "title": "The Spot",
-        "time": "2026-12-24 20:31:25"
     }
 ]
