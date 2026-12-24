@@ -1,5 +1,15 @@
 [
     {
+        "artist": "KASIA",
+        "title": "Simulate",
+        "time": "2026-12-24 19:41:17"
+    },
+    {
+        "artist": "Esmaeili",
+        "title": "911",
+        "time": "2026-12-24 19:34:47"
+    },
+    {
         "artist": "DJ Ton T.B. Electronic Malfunction (Original)",
         "title": "DJ Ton T.B. Electronic Malfunction (Original)",
         "time": "2026-12-24 19:24:23"
@@ -38,15 +48,5 @@
         "artist": "ARTBAT, Giuseppe Ottaviani",
         "title": "ARTBAT, Giuseppe Ottaviani, Conor Ross - Break The Loop",
         "time": "2026-12-24 18:46:09"
-    },
-    {
-        "artist": "Durante, Emi Galván",
-        "title": "Durante & Emi Galvan - Lunar Circuit",
-        "time": "2026-12-24 18:41:53"
-    },
-    {
-        "artist": "Charlotte De Witte, Dave Robertson",
-        "title": "Overdrive",
-        "time": "2026-12-24 18:34:38"
     }
 ]
