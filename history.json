@@ -1,5 +1,15 @@
 [
     {
+        "artist": "Guy J",
+        "title": "Rise",
+        "time": "2026-12-24 13:04:58"
+    },
+    {
+        "artist": "HAFT",
+        "title": "Aeryon",
+        "time": "2026-12-24 12:57:04"
+    },
+    {
         "artist": "Nari",
         "title": "Freed From Desire",
         "time": "2026-12-24 12:53:04"
@@ -38,15 +48,5 @@
         "artist": "YABANCI",
         "title": "Eternity",
         "time": "2026-12-24 12:14:36"
-    },
-    {
-        "artist": "Charlotte De Witte, Lisa Gerrard",
-        "title": "After The Fall (Feat. Lisa Gerrard)",
-        "time": "2026-12-24 12:07:10"
-    },
-    {
-        "artist": "Eric Prydz, Empire Of The Sun",
-        "title": "We Are Mirage",
-        "time": "2026-12-24 11:56:32"
     }
 ]
