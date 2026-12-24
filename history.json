@@ -1,5 +1,15 @@
 [
     {
+        "artist": "Durante, Emi Galván",
+        "title": "Durante & Emi Galvan - Lunar Circuit",
+        "time": "2026-12-24 18:41:53"
+    },
+    {
+        "artist": "Charlotte De Witte, Dave Robertson",
+        "title": "Overdrive",
+        "time": "2026-12-24 18:34:38"
+    },
+    {
         "artist": "Brunello, Celia Babini",
         "title": "The 11Th Hour",
         "time": "2026-12-24 18:26:28"
@@ -38,15 +48,5 @@
         "artist": "Tripl",
         "title": "Selekta",
         "time": "2026-12-24 17:51:33"
-    },
-    {
-        "artist": "Tiësto;  Tears For Fears;  NIIKO X SWAE;  GUDFELLA",
-        "title": "Rule The World (Everybody)",
-        "time": "2026-12-24 17:48:43"
-    },
-    {
-        "artist": "Argy; Omnya",
-        "title": "Aria",
-        "time": "2026-12-24 17:44:50"
     }
 ]
