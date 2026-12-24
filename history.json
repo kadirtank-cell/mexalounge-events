@@ -1,5 +1,20 @@
 [
     {
+        "artist": "Deborah De Luca",
+        "title": "Kick It (Solamente) 132",
+        "time": "2026-12-24 20:24:07"
+    },
+    {
+        "artist": "KATO, Jon",
+        "title": "Turn The Lights Off (Extended)",
+        "time": "2026-12-24 20:18:41"
+    },
+    {
+        "artist": "İmdat Beşikçi-Synthetic Surge",
+        "title": "İmdat Beşikçi-Synthetic Surge",
+        "time": "2026-12-24 20:14:15"
+    },
+    {
         "artist": "David Phoenix",
         "title": "David Phoenix - Mind Invasion (Original Mix)",
         "time": "2026-12-24 20:08:45"
@@ -33,20 +48,5 @@
         "artist": "KASIA",
         "title": "Simulate",
         "time": "2026-12-24 19:41:17"
-    },
-    {
-        "artist": "Esmaeili",
-        "title": "911",
-        "time": "2026-12-24 19:34:47"
-    },
-    {
-        "artist": "DJ Ton T.B. Electronic Malfunction (Original)",
-        "title": "DJ Ton T.B. Electronic Malfunction (Original)",
-        "time": "2026-12-24 19:24:23"
-    },
-    {
-        "artist": "Trippy Music",
-        "title": "Diego Straube - Magnetic Induction (Original Mix)",
-        "time": "2026-12-24 19:17:36"
     }
 ]
