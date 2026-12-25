@@ -1,5 +1,15 @@
 [
     {
+        "artist": "Tujamo",
+        "title": "Tujamo - Hey Mister! (Original Mix)",
+        "time": "2026-12-25 15:49:15"
+    },
+    {
+        "artist": "Jats (Ofc)",
+        "title": "Rituals Of Dreams",
+        "time": "2026-12-25 15:43:49"
+    },
+    {
         "artist": "HAFT",
         "title": "Aeryon",
         "time": "2026-12-25 15:36:02"
@@ -38,15 +48,5 @@
         "artist": "MASKØFF",
         "title": "CONTROLLER (Extended Mix)",
         "time": "2026-12-25 15:03:12"
-    },
-    {
-        "artist": "Steve Tosi",
-        "title": "Marmelade",
-        "time": "2026-12-25 14:58:19"
-    },
-    {
-        "artist": "Global Deejays",
-        "title": "What A Feeling (Flashdance) (Progressive Album Mix)",
-        "time": "2026-12-25 14:55:04"
     }
 ]
