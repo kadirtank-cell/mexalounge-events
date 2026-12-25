@@ -1,5 +1,15 @@
 [
     {
+        "artist": "Guy J",
+        "title": "Rise",
+        "time": "2026-12-25 18:20:20"
+    },
+    {
+        "artist": "Dani Sbert",
+        "title": "ROWSIL - Monopolation (Original Mix) [Bully Beatz]",
+        "time": "2026-12-25 18:12:18"
+    },
+    {
         "artist": "Booka Shade",
         "title": "Your Command (Pig&Dan Remix)",
         "time": "2026-12-25 18:05:44"
@@ -38,15 +48,5 @@
         "artist": "D-Nox, M.O.S. / Melody Of The Soul",
         "title": "Dream On (Extended Mix), D-Nox & M.O.S.",
         "time": "2026-12-25 17:21:50"
-    },
-    {
-        "artist": "Evil Oil Man, Tom Baker",
-        "title": "Extraction",
-        "time": "2026-12-25 17:13:04"
-    },
-    {
-        "artist": "DIYNAMIC",
-        "title": "Notre Dame - No Rules",
-        "time": "2026-12-25 17:09:19"
     }
 ]
