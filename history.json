@@ -1,5 +1,20 @@
 [
     {
+        "artist": "Paul Thomas, Ruben Karapetyan",
+        "title": "Resurrection (Extended Mix)",
+        "time": "2026-12-25 17:35:42"
+    },
+    {
+        "artist": "Camilo Malatini",
+        "title": "Beyond Time",
+        "time": "2026-12-25 17:33:09"
+    },
+    {
+        "artist": "Global Deejays",
+        "title": "Shock Me",
+        "time": "2026-12-25 17:28:40"
+    },
+    {
         "artist": "D-Nox, M.O.S. / Melody Of The Soul",
         "title": "Dream On (Extended Mix), D-Nox & M.O.S.",
         "time": "2026-12-25 17:21:50"
@@ -33,20 +48,5 @@
         "artist": "Anjunadeep, Durante, Ezequiel Arias",
         "title": "Ezequiel Arias & Durante - Logical",
         "time": "2026-12-25 16:45:33"
-    },
-    {
-        "artist": "Jackrock, Hristo Ivanov",
-        "title": "Demons Within",
-        "time": "2026-12-25 16:39:45"
-    },
-    {
-        "artist": "Leblanc, Sébastien Chariot",
-        "title": "Strings Anthem",
-        "time": "2026-12-25 16:35:50"
-    },
-    {
-        "artist": "Eric Prydz, Empire Of The Sun",
-        "title": "We Are Mirage",
-        "time": "2026-12-25 16:28:49"
     }
 ]
