@@ -1,5 +1,15 @@
 [
     {
+        "artist": "Røwsil",
+        "title": "Submarine Resonance",
+        "time": "2026-12-25 20:33:37"
+    },
+    {
+        "artist": "Durante, Emi Galván",
+        "title": "Durante & Emi Galvan - Lunar Circuit",
+        "time": "2026-12-25 20:28:22"
+    },
+    {
         "artist": "Nora En Pure",
         "title": "Tibet (Extended Mix)",
         "time": "2026-12-25 20:22:30"
@@ -38,15 +48,5 @@
         "artist": "Klaudia Gawlas",
         "title": "Amor (Original Mix) 135",
         "time": "2026-12-25 19:48:27"
-    },
-    {
-        "artist": "Teddy Swims",
-        "title": "Bad Dreams (HUGEL Remix)",
-        "time": "2026-12-25 19:45:30"
-    },
-    {
-        "artist": "Giorgia Angiuli",
-        "title": "Golden Door",
-        "time": "2026-12-25 19:37:20"
     }
 ]
