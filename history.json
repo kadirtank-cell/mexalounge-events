@@ -1,5 +1,20 @@
 [
     {
+        "artist": "Dowden",
+        "title": "Iris",
+        "time": "2026-12-25 17:01:11"
+    },
+    {
+        "artist": "Nakadia",
+        "title": "Wild Girl",
+        "time": "2026-12-25 16:55:09"
+    },
+    {
+        "artist": "Anyma;  Chris Avantgarde",
+        "title": "Simulation",
+        "time": "2026-12-25 16:51:57"
+    },
+    {
         "artist": "Anjunadeep, Durante, Ezequiel Arias",
         "title": "Ezequiel Arias & Durante - Logical",
         "time": "2026-12-25 16:45:33"
@@ -33,20 +48,5 @@
         "artist": "VOLTA",
         "title": "Alex Stein & Victor Ruiz - Overload",
         "time": "2026-12-25 16:14:22"
-    },
-    {
-        "artist": "Armada Music TV",
-        "title": "KI/KI - 5 Mins Of Acid (Official Music Video)",
-        "time": "2026-12-25 16:09:23"
-    },
-    {
-        "artist": "Simon Vuarambon",
-        "title": "Stamina",
-        "time": "2026-12-25 16:05:06"
-    },
-    {
-        "artist": "UNCOMMON Records",
-        "title": "Joezi & Voodoochild Feat. Burlington - Cola",
-        "time": "2026-12-25 16:01:30"
     }
 ]
