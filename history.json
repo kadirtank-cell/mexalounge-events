@@ -1,5 +1,20 @@
 [
     {
+        "artist": "AZ2A; Keepin It Heale",
+        "title": "Genie In A Bottle (Extended)",
+        "time": "2026-12-25 11:47:07"
+    },
+    {
+        "artist": "EVERI",
+        "title": "Last Story (ASOT 1260)",
+        "time": "2026-12-25 11:44:23"
+    },
+    {
+        "artist": "Paul Thomas, Weird Sounding Dude",
+        "title": "Summersault (Weird Sounding Dude Extended Remix)",
+        "time": "2026-12-25 11:37:33"
+    },
+    {
         "artist": "Spinnin' Records",
         "title": "Doctor Y - Show Me Love (Radio Edit) [OUT NOW]",
         "time": "2026-12-25 11:33:56"
@@ -33,20 +48,5 @@
         "artist": "Protoculture",
         "title": "Chromaflora (Extended Mix)",
         "time": "2026-12-25 11:02:11"
-    },
-    {
-        "artist": "Jarico",
-        "title": "U (Original Mix)",
-        "time": "2026-12-25 10:58:21"
-    },
-    {
-        "artist": "Emrah Turken & SUER",
-        "title": "OMG! (Original Mix)",
-        "time": "2026-12-25 10:55:40"
-    },
-    {
-        "artist": "Estiva",
-        "title": "Noo Tacchi (Extended Mix)",
-        "time": "2026-12-25 10:49:44"
     }
 ]
