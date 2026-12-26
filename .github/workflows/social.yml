@@ -3,8 +3,8 @@ name: Mexalounge Radio Automation
 on:
   workflow_dispatch:
   schedule:
-    - cron: '17 9 * * *'
-    - cron: '17 17 * * *'
+    - cron: '00 9 * * *'
+    - cron: '00 17 * * *'
 
 permissions:
   contents: read
