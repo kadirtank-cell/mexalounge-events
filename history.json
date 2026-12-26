@@ -1,5 +1,25 @@
 [
     {
+        "artist": "YABANCI",
+        "title": "Scared Of Me",
+        "time": "2026-12-26 14:15:07"
+    },
+    {
+        "artist": "Roman Adam",
+        "title": "Blurred Lines",
+        "time": "2026-12-26 14:09:43"
+    },
+    {
+        "artist": "Farius, Kudus",
+        "title": "Not Alone Now (ASOT 1259)",
+        "time": "2026-12-26 14:06:31"
+    },
+    {
+        "artist": "CASSIMM",
+        "title": "LOVE DESIRE",
+        "time": "2026-12-26 14:03:41"
+    },
+    {
         "artist": "Addicted To Music",
         "title": "Glauko - Calypso (Extended Mix)",
         "time": "2026-12-26 13:57:49"
@@ -28,25 +48,5 @@
         "artist": "Estiva",
         "title": "Noo Tacchi (Extended Mix)",
         "time": "2026-12-26 13:30:47"
-    },
-    {
-        "artist": "Sunset Afrø",
-        "title": "Berin, DJ Purple, KIDY, Yalla Habebe - Guess Who's Back (Original Mix) [AFRO HOUSE] (July 2026)",
-        "time": "2026-12-26 13:23:25"
-    },
-    {
-        "artist": "The Chemical Brothers",
-        "title": "Do It Again",
-        "time": "2026-12-26 13:17:20"
-    },
-    {
-        "artist": "YABANCI",
-        "title": "Kiss My Agony",
-        "time": "2026-12-26 13:15:52"
-    },
-    {
-        "artist": "Devid Dega, Lucio Cremasco",
-        "title": "Analog Break (Original Mix)",
-        "time": "2026-12-26 13:09:13"
     }
 ]
