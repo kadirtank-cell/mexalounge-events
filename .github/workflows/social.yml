@@ -2,7 +2,6 @@ name: Mexalounge Radio Automation
 
 on:
   workflow_dispatch:
-
   schedule:
     - cron: '17 9 * * *'
     - cron: '17 17 * * *'
@@ -18,13 +17,18 @@ jobs:
       - name: Download repository
         uses: actions/checkout@v4
 
-      - name: Read latest song
+      - name: Send latest song to Telegram
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: |
           python3 - <<'PY'
           import json
+          import os
+          import urllib.request
           from datetime import datetime
 
-          with open("history.json", "r", encoding="utf-8") as f:
+          with open("history.json", encoding="utf-8") as f:
               tracks = json.load(f)
 
           if not tracks:
@@ -32,13 +36,43 @@ jobs:
 
           latest = max(
               tracks,
-              key=lambda x: datetime.strptime(
-                  x["time"], "%Y-%m-%d %H:%M:%S"
+              key=lambda t: datetime.strptime(
+                  t["time"], "%Y-%m-%d %H:%M:%S"
               )
           )
 
-          print("MEXALOUNGE RADIO")
-          print("Artist:", latest["artist"])
-          print("Track:", latest["title"])
-          print("Played at:", latest["time"])
+          message = (
+              "📻 MEXALOUNGE RADIO\n\n"
+              "📱 Sosyal Medya Gönderi Adayı\n\n"
+              f"🎵 Şarkı: {latest['title']}\n"
+              f"🎧 Sanatçı: {latest['artist']}\n"
+              f"🕒 Çalınma: {latest['time']}\n\n"
+              "Durum: Onay bekliyor."
+          )
+
+          token = os.environ["TELEGRAM_BOT_TOKEN"]
+          chat_id = os.environ["TELEGRAM_CHAT_ID"]
+
+          if not token or not chat_id:
+              raise ValueError("Telegram secrets are missing")
+
+          data = json.dumps({
+              "chat_id": chat_id,
+              "text": message
+          }).encode("utf-8")
+
+          request = urllib.request.Request(
+              f"https://api.telegram.org/bot{token}/sendMessage",
+              data=data,
+              headers={"Content-Type": "application/json"},
+              method="POST"
+          )
+
+          with urllib.request.urlopen(request, timeout=20) as response:
+              result = json.load(response)
+
+          if not result.get("ok"):
+              raise RuntimeError("Telegram notification failed")
+
+          print("Telegram notification sent successfully")
           PY
