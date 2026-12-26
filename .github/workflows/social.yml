@@ -144,20 +144,28 @@ jobs:
           if not token or not chat_id:
               raise ValueError("Telegram secrets missing")
 
-          # 5. Telegram mesajini hazirla
+          # 5. Hazir paylasim metni ve Telegram mesaji
+          caption_text = (
+              f"🎧 {title} — {artist}\n"
+              f"📻 Mexalounge Radio\n"
+              f"#MexaloungeRadio #ElectronicMusic #Techno #MelodicTechno"
+          )
+          if track_url:
+              caption_text += f"\n{track_url}"
+
           message = (
               "📻 MEXALOUNGE RADIO\n\n"
               "🎧 SOCIAL MEDIA POST CANDIDATE\n\n"
               f"🎵 Track: {title}\n"
               f"👤 Artist: {artist}\n"
               f"🕒 Played: {played}\n\n"
+              "📋 Hazır Paylaşım Metni:\n"
+              f"{caption_text}\n\n"
               "⏳ Waiting for approval."
           )
 
           if track_url:
-              message += (
-                  f"\n\n🎵 Apple Music: {track_url}"
-              )
+              message += f"\n\n🎵 Apple Music: {track_url}"
 
           # 6. Telegram onay butonlari
           approval_buttons = {
@@ -197,16 +205,18 @@ jobs:
 
               if not result.get("ok"):
                   raise RuntimeError(
-                      "Telegram API error"
+                      f"Telegram API error: {result.get('description')}"
                   )
 
           # 8. Album kapagi ve butonlari gonder
+          photo_caption = message[:1024]
+
           if artwork:
               try:
                   telegram_send("sendPhoto", {
                       "chat_id": chat_id,
                       "photo": artwork,
-                      "caption": message,
+                      "caption": photo_caption,
                       "reply_markup": approval_buttons
                   })
 
@@ -219,14 +229,14 @@ jobs:
 
                   telegram_send("sendMessage", {
                       "chat_id": chat_id,
-                      "text": message,
+                      "text": message[:4096],
                       "reply_markup": approval_buttons
                   })
 
           else:
               telegram_send("sendMessage", {
                   "chat_id": chat_id,
-                  "text": message,
+                  "text": message[:4096],
                   "reply_markup": approval_buttons
               })
 
