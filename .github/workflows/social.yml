@@ -19,8 +19,8 @@ jobs:
 
       - name: Send latest song to Telegram
         env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_ONAY_SOCIAL_MEDYA_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_ONAY_SOCIAL_MEDYA_CHAT_ID }}
         run: |
           python3 - <<'PY'
           import json
