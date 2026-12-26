@@ -1,5 +1,20 @@
 [
     {
+        "artist": "DJ Tiesto",
+        "title": "Sparkles (DJ Tiёsto Magikal Remake)",
+        "time": "2026-12-26 13:42:47"
+    },
+    {
+        "artist": "Cold Blue",
+        "title": "Storm (Mixed)",
+        "time": "2026-12-26 13:36:43"
+    },
+    {
+        "artist": "Estiva",
+        "title": "Noo Tacchi (Extended Mix)",
+        "time": "2026-12-26 13:30:47"
+    },
+    {
         "artist": "Sunset Afrø",
         "title": "Berin, DJ Purple, KIDY, Yalla Habebe - Guess Who's Back (Original Mix) [AFRO HOUSE] (July 2026)",
         "time": "2026-12-26 13:23:25"
@@ -33,20 +48,5 @@
         "artist": "FUNKY DISCO",
         "title": "Adri Block  - Burnin' Hot (Funky Mix)(Save The Nightlife)",
         "time": "2026-12-26 12:55:43"
-    },
-    {
-        "artist": "Kyparis, Paul Anthonee, Contave",
-        "title": "Hit The Core",
-        "time": "2026-12-26 12:51:24"
-    },
-    {
-        "artist": "YABANCI",
-        "title": "Eternity",
-        "time": "2026-12-26 12:47:18"
-    },
-    {
-        "artist": "Ruben De Ronde, Statement! Music",
-        "title": "Ruben De Ronde & TRYAD - Doubts (NEW SINGLE!)",
-        "time": "2026-12-26 12:43:48"
     }
 ]
