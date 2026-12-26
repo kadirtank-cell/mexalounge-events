@@ -1,1 +1,44 @@
+name: Mexalounge Radio Automation
 
+on:
+  workflow_dispatch:
+
+  schedule:
+    - cron: '17 9 * * *'
+    - cron: '17 17 * * *'
+
+permissions:
+  contents: read
+
+jobs:
+  radio:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Download repository
+        uses: actions/checkout@v4
+
+      - name: Read latest song
+        run: |
+          python3 - <<'PY'
+          import json
+          from datetime import datetime
+
+          with open("history.json", "r", encoding="utf-8") as f:
+              tracks = json.load(f)
+
+          if not tracks:
+              raise ValueError("history.json is empty")
+
+          latest = max(
+              tracks,
+              key=lambda x: datetime.strptime(
+                  x["time"], "%Y-%m-%d %H:%M:%S"
+              )
+          )
+
+          print("MEXALOUNGE RADIO")
+          print("Artist:", latest["artist"])
+          print("Track:", latest["title"])
+          print("Played at:", latest["time"])
+          PY
