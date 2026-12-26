@@ -1,5 +1,25 @@
 [
     {
+        "artist": "ida_engberg-disco_volante",
+        "title": "Ida Engberg-Disco Volante",
+        "time": "2026-12-26 01:08:42"
+    },
+    {
+        "artist": "Block & Crown",
+        "title": "Gimme A Man (After Midnight)",
+        "time": "2026-12-26 01:04:08"
+    },
+    {
+        "artist": "Buray",
+        "title": "Mecnun (Mahmut Orhan Remix)",
+        "time": "2026-12-26 00:59:54"
+    },
+    {
+        "artist": "ARTCORE Records",
+        "title": "ONYVAA - Free Your Soul (Original Mix) [ARTCORE Records]",
+        "time": "2026-12-26 00:55:29"
+    },
+    {
         "artist": "CHICK FLOWERS",
         "title": "Sing It Back (Elektro Club Mix)",
         "time": "2026-12-26 00:51:11"
@@ -28,25 +48,5 @@
         "artist": "Ferry Corsten, Matt Fax",
         "title": "Blueprint (Matt Fax Reprint)",
         "time": "2026-12-26 00:26:38"
-    },
-    {
-        "artist": "Eddy Tango, Cary Crank",
-        "title": "My Mind (Cary Crank Remix)",
-        "time": "2026-12-26 00:18:18"
-    },
-    {
-        "artist": "Layton Giordani, Green Velvet",
-        "title": "Life Lesson 128",
-        "time": "2026-12-26 00:13:12"
-    },
-    {
-        "artist": "Alper Cetin Musiclab",
-        "title": "Alper Cetin - Slifer (Extended Mix) [2Rock B Side]",
-        "time": "2026-12-26 00:07:38"
-    },
-    {
-        "artist": "8Bit Records",
-        "title": "Gorge - Veamos",
-        "time": "2026-12-26 00:00:59"
     }
 ]
