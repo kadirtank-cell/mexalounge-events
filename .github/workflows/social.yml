@@ -69,12 +69,12 @@ jobs:
               return re.sub(r"[^a-z0-9]+", " ", text).strip()
 
           # 3. Apple kataloğunda ara
-          query = urllib.parse.urlencode({
-              "term": f"{artist} {title}",
-              "media": "music",
-              "entity": "song",
-              "limit": 25
-          })
+              query = urllib.parse.urlencode({
+                  "term": f"{artist.split(',')[0]} {title}",
+                  "media": "music",
+                  "entity": "song",
+                  "limit": 50
+              })
 
           url = "https://itunes.apple.com/search?" + query
 
