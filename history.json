@@ -1,5 +1,20 @@
 [
     {
+        "artist": "Wigs",
+        "title": "Ascension",
+        "time": "2026-12-27 00:34:43"
+    },
+    {
+        "artist": "Guy J",
+        "title": "Fauxplay & Anthony Pappa - Forever Seeking (Simon Vuarambon Remix)",
+        "time": "2026-12-27 00:25:39"
+    },
+    {
+        "artist": "Adam Sellouk, Alex Kaspersky",
+        "title": "Body",
+        "time": "2026-12-27 00:22:40"
+    },
+    {
         "artist": "Sunbeam",
         "title": "Outside World (Bart Skils & Weska Extended Remix)",
         "time": "2026-12-27 00:16:27"
@@ -33,20 +48,5 @@
         "artist": "LΛST TRΛIN TO TRΛNCΞ-CΞNTRΛL",
         "title": "Signum - Champion (Extended Mix)",
         "time": "2026-12-26 23:46:14"
-    },
-    {
-        "artist": "Esmaeili",
-        "title": "911",
-        "time": "2026-12-26 23:40:15"
-    },
-    {
-        "artist": "By_Gayserili",
-        "title": "Dance (Remix 2007)",
-        "time": "2026-12-26 23:36:07"
-    },
-    {
-        "artist": "Armin Van Buuren",
-        "title": "Sonic Samba (Mixed) (Rising Star Remix)",
-        "time": "2026-12-26 23:34:34"
     }
 ]
