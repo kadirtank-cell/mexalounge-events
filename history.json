@@ -1,5 +1,15 @@
 [
     {
+        "artist": "Reymod",
+        "title": "Quantum Foam",
+        "time": "2026-12-27 19:56:36"
+    },
+    {
+        "artist": "Anjunadeep, Durante, Ezequiel Arias",
+        "title": "Ezequiel Arias & Durante - Logical",
+        "time": "2026-12-27 19:50:12"
+    },
+    {
         "artist": "NTO, Anthony Favier",
         "title": "Petit Matin",
         "time": "2026-12-27 19:42:50"
@@ -38,15 +48,5 @@
         "artist": "Charlotte_De_Witte_A_Prayer_for_the_Dancefloor_Avalon_GMS_R",
         "title": "Charlotte De Witte A Prayer For The Dancefloor Avalon GMS R",
         "time": "2026-12-27 18:59:43"
-    },
-    {
-        "artist": "Wave Wave, Rafael Cerato",
-        "title": "The Trip",
-        "time": "2026-12-27 18:55:50"
-    },
-    {
-        "artist": "Paul Thomas, Weird Sounding Dude",
-        "title": "Summersault (Weird Sounding Dude Extended Remix)",
-        "time": "2026-12-27 18:49:32"
     }
 ]
