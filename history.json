@@ -1,5 +1,15 @@
 [
     {
+        "artist": "Alper Cetin",
+        "title": "Eternal Mirage (Extended Mix)",
+        "time": "2026-12-28 03:04:09"
+    },
+    {
+        "artist": "Jaydee (DE)",
+        "title": "Haunted (Extended Mix)",
+        "time": "2026-12-28 02:57:08"
+    },
+    {
         "artist": "LAUDE MONNET",
         "title": "Voodoo Bounce (Main Mix)",
         "time": "2026-12-28 02:52:15"
@@ -38,15 +48,5 @@
         "artist": "Nada, Laaar",
         "title": "Exp (Laaar Remix)",
         "time": "2026-12-28 02:11:25"
-    },
-    {
-        "artist": "Roddy Lima",
-        "title": "Shadows",
-        "time": "2026-12-28 02:07:55"
-    },
-    {
-        "artist": "Eddy Tango, Cary Crank",
-        "title": "My Mind (Cary Crank Remix)",
-        "time": "2026-12-28 01:59:28"
     }
 ]
