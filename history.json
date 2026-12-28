@@ -1,5 +1,25 @@
 [
     {
+        "artist": "HAFT",
+        "title": "Aeryon",
+        "time": "2026-12-28 20:46:07"
+    },
+    {
+        "artist": "Miss Monique, HRRTZ, Jantine, Olesia Arkusha, Paul Harris, James Hurr, Jantine Annika Heij",
+        "title": "Is Anyone There?",
+        "time": "2026-12-28 20:42:41"
+    },
+    {
+        "artist": "KASIA",
+        "title": "Simulate",
+        "time": "2026-12-28 20:39:24"
+    },
+    {
+        "artist": "Durante, Anjunadeep",
+        "title": "Durante & ALLKNIGHT - How Does It Feel",
+        "time": "2026-12-28 20:34:19"
+    },
+    {
         "artist": "İmdat Beşikçi-Acid Vortex",
         "title": "İmdat Beşikçi-Acid Vortex",
         "time": "2026-12-28 20:29:07"
@@ -28,25 +48,5 @@
         "artist": "Paul Thomas, Weird Sounding Dude",
         "title": "Summersault (Weird Sounding Dude Extended Remix)",
         "time": "2026-12-28 19:50:51"
-    },
-    {
-        "artist": "Lauren Mia",
-        "title": "Ohm (Extended Mix)",
-        "time": "2026-12-28 19:44:14"
-    },
-    {
-        "artist": "Bart Weska",
-        "title": "Silent Pressure [Drumcode]  Bart Skils",
-        "time": "2026-12-28 19:38:43"
-    },
-    {
-        "artist": "Eric Prydz, Empire Of The Sun",
-        "title": "We Are Mirage",
-        "time": "2026-12-28 19:32:41"
-    },
-    {
-        "artist": "Roman Weber",
-        "title": "Lights Out",
-        "time": "2026-12-28 19:28:08"
     }
 ]
