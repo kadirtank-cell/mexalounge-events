@@ -1,5 +1,20 @@
 [
     {
+        "artist": "HAFT",
+        "title": "Galaxium",
+        "time": "2026-12-29 08:18:11"
+    },
+    {
+        "artist": "YABANCI",
+        "title": "Call On Me",
+        "time": "2026-12-29 08:15:29"
+    },
+    {
+        "artist": "İmdat Beşikçi-Neuroacid",
+        "title": "İmdat Beşikçi-Neuroacid",
+        "time": "2026-12-29 08:11:31"
+    },
+    {
         "artist": "KATO, Jon",
         "title": "Turn The Lights Off (Extended)",
         "time": "2026-12-29 08:06:37"
@@ -33,20 +48,5 @@
         "artist": "Guy J",
         "title": "Roy Rosenfeld - New Life",
         "time": "2026-12-29 07:31:37"
-    },
-    {
-        "artist": "Dee (IN)",
-        "title": "Your Dream",
-        "time": "2026-12-29 07:24:22"
-    },
-    {
-        "artist": "Anyma, Chris Avantgarde",
-        "title": "Consciousness (Eric Prydz Remix)",
-        "time": "2026-12-29 07:20:24"
-    },
-    {
-        "artist": "8Bit Records",
-        "title": "Gorge - Veamos",
-        "time": "2026-12-29 07:13:13"
     }
 ]
