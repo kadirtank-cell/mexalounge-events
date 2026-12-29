@@ -1,5 +1,20 @@
 [
     {
+        "artist": "Anjunadeep, Durante, Ezequiel Arias",
+        "title": "Ezequiel Arias & Durante - Logical",
+        "time": "2026-12-29 23:27:53"
+    },
+    {
+        "artist": "Charlotte De Witte, David Robertson",
+        "title": "Roar",
+        "time": "2026-12-29 23:22:00"
+    },
+    {
+        "artist": "Ferry Corsten, Matt Fax",
+        "title": "Blueprint (Matt Fax Reprint)",
+        "time": "2026-12-29 23:17:13"
+    },
+    {
         "artist": "Paul Thomas, Ruben Karapetyan",
         "title": "Resurrection (Extended Mix)",
         "time": "2026-12-29 23:09:52"
@@ -33,20 +48,5 @@
         "artist": "Paul Thomas, Weird Sounding Dude",
         "title": "Summersault (Weird Sounding Dude Extended Remix)",
         "time": "2026-12-29 22:36:54"
-    },
-    {
-        "artist": "Noxxta",
-        "title": "Dok & Martin, Patrick Scuro - Dharma [Animarum Recordings]",
-        "time": "2026-12-29 22:30:39"
-    },
-    {
-        "artist": "Trance Music Dimlok",
-        "title": "Alper Cetin-Arcus Extended Mix (Suanda Base)",
-        "time": "2026-12-29 22:25:09"
-    },
-    {
-        "artist": "HAFT",
-        "title": "Aeryon",
-        "time": "2026-12-29 22:17:22"
     }
 ]
