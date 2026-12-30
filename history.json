@@ -1,5 +1,20 @@
 [
     {
+        "artist": "Charlotte De Witte, Comma Dee, Ryan Gomez",
+        "title": "The Heads That Know (Feat. Comma Dee)",
+        "time": "2026-12-30 23:24:23"
+    },
+    {
+        "artist": "Wigs",
+        "title": "Ascension",
+        "time": "2026-12-30 23:17:49"
+    },
+    {
+        "artist": "Eric Prydz, Empire Of The Sun",
+        "title": "We Are Mirage",
+        "time": "2026-12-30 23:11:48"
+    },
+    {
         "artist": "D.O.T",
         "title": "The Architect",
         "time": "2026-12-30 23:06:13"
@@ -33,20 +48,5 @@
         "artist": "D.O.T",
         "title": "The Call",
         "time": "2026-12-30 22:26:48"
-    },
-    {
-        "artist": "Roberto Technalli",
-        "title": "Supercell (Extended Mix)",
-        "time": "2026-12-30 22:20:13"
-    },
-    {
-        "artist": "Estiva",
-        "title": "Noo Tacchi (Extended Mix)",
-        "time": "2026-12-30 22:13:45"
-    },
-    {
-        "artist": "Halley Seidel",
-        "title": "Ab-Wu-Án",
-        "time": "2026-12-30 22:07:04"
     }
 ]
