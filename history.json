@@ -1,5 +1,15 @@
 [
     {
+        "artist": "Jackrock, Hristo Ivanov",
+        "title": "Generation X",
+        "time": "2026-12-30 00:28:49"
+    },
+    {
+        "artist": "Dari Dark",
+        "title": "Fortuna",
+        "time": "2026-12-30 00:22:50"
+    },
+    {
         "artist": "Dowden",
         "title": "Iris",
         "time": "2026-12-30 00:14:10"
@@ -38,15 +48,5 @@
         "artist": "Roman Adam",
         "title": "Cosmic Sounds",
         "time": "2026-12-29 23:41:22"
-    },
-    {
-        "artist": "Alper Cetin Musiclab",
-        "title": "Alper Cetin - Slifer (Extended Mix) [2Rock B Side]",
-        "time": "2026-12-29 23:35:16"
-    },
-    {
-        "artist": "Anjunadeep, Durante, Ezequiel Arias",
-        "title": "Ezequiel Arias & Durante - Logical",
-        "time": "2026-12-29 23:27:53"
     }
 ]
