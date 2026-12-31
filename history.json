@@ -1,5 +1,20 @@
 [
     {
+        "artist": "Lorenz.Audio",
+        "title": "Klangpilot 129",
+        "time": "2026-12-31 23:36:05"
+    },
+    {
+        "artist": "Avicii",
+        "title": "Levels (Original Mix)",
+        "time": "2026-12-31 23:30:35"
+    },
+    {
+        "artist": "Thω_Tσε75",
+        "title": "Guy J - Rise (Original Mix)",
+        "time": "2026-12-31 23:21:12"
+    },
+    {
         "artist": "Mihaela & Dj Nick",
         "title": "Ourframes | Franco Smith, Lautaro Ibañez - Master Control (Extended Mix)",
         "time": "2026-12-31 23:14:41"
@@ -33,20 +48,5 @@
         "artist": "Space 92",
         "title": "Orbit Motion",
         "time": "2026-12-31 22:38:42"
-    },
-    {
-        "artist": "SAMOH, Thomas Gruppen",
-        "title": "Fight For Your Right",
-        "time": "2026-12-31 22:31:35"
-    },
-    {
-        "artist": "Vinyl On Demand",
-        "title": "Bipolar Sunshine, Hardt Antoine, Nariman - Stay",
-        "time": "2026-12-31 22:27:23"
-    },
-    {
-        "artist": "Kobbertron69",
-        "title": "Space Motion, RIKO & GUGGA - Just Groove (Original Mix) [2026]",
-        "time": "2026-12-31 22:22:04"
     }
 ]
