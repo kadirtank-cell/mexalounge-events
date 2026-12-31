@@ -1,5 +1,15 @@
 [
     {
+        "artist": "John Summit, CLOVES",
+        "title": "Focus (Alok Remix)",
+        "time": "2026-12-31 11:58:18"
+    },
+    {
+        "artist": "Aly & Fila Feat. Jwaydan",
+        "title": "We Control The Sunlight (Original Mix) [Feat. Jwaydan]",
+        "time": "2026-12-31 11:50:02"
+    },
+    {
         "artist": "Jaydee (DE)",
         "title": "Haunted (Extended Mix)",
         "time": "2026-12-31 11:43:39"
@@ -38,15 +48,5 @@
         "artist": "Booka Shade",
         "title": "Your Command (Pig&Dan Remix)",
         "time": "2026-12-31 11:04:10"
-    },
-    {
-        "artist": "YABANCI",
-        "title": "Deep Fear",
-        "time": "2026-12-31 10:57:22"
-    },
-    {
-        "artist": "Armin Van Buuren， Glockenbach",
-        "title": "Sun Shines On Me",
-        "time": "2026-12-31 10:53:56"
     }
 ]
