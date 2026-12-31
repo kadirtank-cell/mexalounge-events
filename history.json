@@ -1,5 +1,25 @@
 [
     {
+        "artist": "Dynoro; Gigi D'agostino",
+        "title": "In My Mind",
+        "time": "2026-12-31 07:11:31"
+    },
+    {
+        "artist": "EXAMPLE",
+        "title": "Changed The Way You Kiss Me",
+        "time": "2026-12-31 07:08:22"
+    },
+    {
+        "artist": "ARTBAT, Benny Benassi",
+        "title": "Love Is Gonna Save Us",
+        "time": "2026-12-31 07:04:59"
+    },
+    {
+        "artist": "Durante, Emi Galván",
+        "title": "Durante & Emi Galvan - Lunar Circuit",
+        "time": "2026-12-31 07:00:44"
+    },
+    {
         "artist": "Djy Jaivane",
         "title": "Dj Jaivane X Zem_Sa - Ibele (Audio Visualizer)",
         "time": "2026-12-31 06:53:33"
@@ -28,25 +48,5 @@
         "artist": "Vetkuk, Mahoota, Mark Khoza, Candy Flow RSA, Druza, Jaiva Sox, Sheshy, Sino Ndofaya, Sportman Striker",
         "title": "Ibele (Feat. Druza, Jaiva Sox, Sheshy, Sino Ndofaya, Sportman Striker)",
         "time": "2026-12-31 06:34:09"
-    },
-    {
-        "artist": "Lizzo",
-        "title": "About Damn Time",
-        "time": "2026-12-31 06:31:04"
-    },
-    {
-        "artist": "Elderbrook; Emmit Fenn",
-        "title": "I’Ll Find My Way To You",
-        "time": "2026-12-31 06:26:48"
-    },
-    {
-        "artist": "Spanish Flow, Nikko Mad, Ronan, Ronan Esteban Portela, Adrian Ayerbe Chueca",
-        "title": "Moonlight (Instrumental Mix)",
-        "time": "2026-12-31 06:24:55"
-    },
-    {
-        "artist": "FRAMEWORKS, Matthew Brewer",
-        "title": "COLD",
-        "time": "2026-12-31 06:21:04"
     }
 ]
