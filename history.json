@@ -1,5 +1,15 @@
 [
     {
+        "artist": "HAFT",
+        "title": "Aeryon",
+        "time": "2026-12-31 00:06:22"
+    },
+    {
+        "artist": "Andrea Raffa",
+        "title": "Swift",
+        "time": "2026-12-31 00:00:41"
+    },
+    {
         "artist": "Sunbeam",
         "title": "Outside World (Bart Skils & Weska Extended Remix)",
         "time": "2026-12-30 23:54:21"
@@ -38,15 +48,5 @@
         "artist": "Eric Prydz, Empire Of The Sun",
         "title": "We Are Mirage",
         "time": "2026-12-30 23:11:48"
-    },
-    {
-        "artist": "D.O.T",
-        "title": "The Architect",
-        "time": "2026-12-30 23:06:13"
-    },
-    {
-        "artist": "Eoin Dj",
-        "title": "On Lilac Skies",
-        "time": "2026-12-30 22:59:41"
     }
 ]
