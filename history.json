@@ -1,5 +1,15 @@
 [
     {
+        "artist": "Global Deejays",
+        "title": "Shock Me",
+        "time": "2026-12-31 10:12:47"
+    },
+    {
+        "artist": "Empire Of The Sun",
+        "title": "Empire Of The Sun - We Are The People (Flicflac Remix)",
+        "time": "2026-12-31 10:05:10"
+    },
+    {
         "artist": "David Vendetta-Braek For Love",
         "title": "BREAK FOR LOVE",
         "time": "2026-12-31 09:55:04"
@@ -38,15 +48,5 @@
         "artist": "Chriss Jay",
         "title": "Situation Master",
         "time": "2026-12-31 09:17:50"
-    },
-    {
-        "artist": "Agwa (RU), Alex Macondo, CHERÖ",
-        "title": "Our Dreams (Extended Mix)",
-        "time": "2026-12-31 09:11:42"
-    },
-    {
-        "artist": "Esmaeili",
-        "title": "911",
-        "time": "2026-12-31 09:05:43"
     }
 ]
