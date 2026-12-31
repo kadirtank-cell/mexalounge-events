@@ -1,5 +1,15 @@
 [
     {
+        "artist": "Samm (BE), JUNO (DE)",
+        "title": "Heart Spin",
+        "time": "2026-12-31 12:55:00"
+    },
+    {
+        "artist": "YABANCI",
+        "title": "Fiesta Loca",
+        "time": "2026-12-31 12:51:38"
+    },
+    {
         "artist": "Kyau & Albert",
         "title": "Under My Skin (DJ Version)",
         "time": "2026-12-31 12:44:45"
@@ -38,15 +48,5 @@
         "artist": "Ilkay Sencan; Dynoro",
         "title": "Rockstar",
         "time": "2026-12-31 12:12:42"
-    },
-    {
-        "artist": "Kollektiv Turmstrasse",
-        "title": "Sorry I Am Late (Arthur Baker Remix)",
-        "time": "2026-12-31 12:06:13"
-    },
-    {
-        "artist": "John Summit, CLOVES",
-        "title": "Focus (Alok Remix)",
-        "time": "2026-12-31 11:58:18"
     }
 ]
