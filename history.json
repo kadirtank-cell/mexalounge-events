@@ -1,5 +1,20 @@
 [
     {
+        "artist": "Charlotte De Witte",
+        "title": "The World Inside 135",
+        "time": "2027-01-01 00:19:54"
+    },
+    {
+        "artist": "Omnia",
+        "title": "Omnia & UUFO  - Hello",
+        "time": "2027-01-01 00:16:16"
+    },
+    {
+        "artist": "Kamilo Sanclemente, Andre Moret, Beckers, D-Nox",
+        "title": "Spectre (D-Nox & Beckers Extended Mix)",
+        "time": "2027-01-01 00:09:50"
+    },
+    {
         "artist": "Vision Serpent",
         "title": "Inline - Endless (Original Mix) [VISE048]",
         "time": "2027-01-01 00:03:53"
@@ -33,20 +48,5 @@
         "artist": "Lorenz.Audio",
         "title": "Klangpilot 129",
         "time": "2026-12-31 23:36:05"
-    },
-    {
-        "artist": "Avicii",
-        "title": "Levels (Original Mix)",
-        "time": "2026-12-31 23:30:35"
-    },
-    {
-        "artist": "Thω_Tσε75",
-        "title": "Guy J - Rise (Original Mix)",
-        "time": "2026-12-31 23:21:12"
-    },
-    {
-        "artist": "Mihaela & Dj Nick",
-        "title": "Ourframes | Franco Smith, Lautaro Ibañez - Master Control (Extended Mix)",
-        "time": "2026-12-31 23:14:41"
     }
 ]
