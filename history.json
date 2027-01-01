@@ -1,5 +1,20 @@
 [
     {
+        "artist": "Guy J",
+        "title": "Rise",
+        "time": "2027-01-01 07:50:06"
+    },
+    {
+        "artist": "Calvin Harris, Clementine Douglas",
+        "title": "Blessings",
+        "time": "2027-01-01 07:46:32"
+    },
+    {
+        "artist": "Kyparis, Paul Anthonee, Contave",
+        "title": "Hit The Core",
+        "time": "2027-01-01 07:42:13"
+    },
+    {
         "artist": "Simon Vuarambon",
         "title": "Stamina",
         "time": "2027-01-01 07:37:24"
@@ -33,20 +48,5 @@
         "artist": "Lane 8",
         "title": "Atlas",
         "time": "2027-01-01 07:05:14"
-    },
-    {
-        "artist": "Paul Thomas, Weird Sounding Dude",
-        "title": "Summersault (Weird Sounding Dude Extended Remix)",
-        "time": "2027-01-01 06:58:17"
-    },
-    {
-        "artist": "Nando Fortunato Ft. Irina Los",
-        "title": "I Can T Live Without You (Ηοusenick Remix)",
-        "time": "2027-01-01 06:51:34"
-    },
-    {
-        "artist": "Jon Gurd, Reset Robot",
-        "title": "Five",
-        "time": "2027-01-01 06:48:22"
     }
 ]
