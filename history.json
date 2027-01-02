@@ -1,5 +1,20 @@
 [
     {
+        "artist": "Guy J",
+        "title": "Rise",
+        "time": "2027-01-02 09:35:47"
+    },
+    {
+        "artist": "Ilkan Gunuc & Osman Altun",
+        "title": "Flying (Official Video)",
+        "time": "2027-01-02 09:33:08"
+    },
+    {
+        "artist": "Monolink",
+        "title": "Otherside",
+        "time": "2027-01-02 09:27:00"
+    },
+    {
         "artist": "Paul Thomas, Weird Sounding Dude",
         "title": "Summersault (Weird Sounding Dude Extended Remix)",
         "time": "2027-01-02 09:20:42"
@@ -33,20 +48,5 @@
         "artist": "Anjunadeep, Durante, Ezequiel Arias",
         "title": "Ezequiel Arias & Durante - Logical",
         "time": "2027-01-02 08:50:07"
-    },
-    {
-        "artist": "Thω_Tσε75",
-        "title": "Kaufmann (DE) - Space Sheriff (Original Mix)",
-        "time": "2027-01-02 08:44:27"
-    },
-    {
-        "artist": "Imdat Beşikci",
-        "title": "Fındık Zamanı",
-        "time": "2027-01-02 08:41:25"
-    },
-    {
-        "artist": "Dowden",
-        "title": "Iris",
-        "time": "2027-01-02 08:32:45"
     }
 ]
